@@ -1,0 +1,630 @@
+﻿id,dataset,path,category,sha256
+UN001,naive,Soil Test/Soil Test/Black Soil/1.jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da
+UN002,naive,Soil Test/Soil Test/Black Soil/10.jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf
+UN003,naive,Soil Test/Soil Test/Black Soil/11.jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796
+UN004,naive,Soil Test/Soil Test/Black Soil/12.jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86
+UN005,naive,Soil Test/Soil Test/Black Soil/13.jpg,Black Soil,a9e18a3fe1eb6e958911843baef0b0e0e0333dc4d7ad1c66d80c914de1110aab
+UN006,naive,Soil Test/Soil Test/Black Soil/2.jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39
+UN007,naive,Soil Test/Soil Test/Black Soil/3.jpg,Black Soil,f88ed24b2b2cadd1e5a0bcd264ba57a33afa878b8edf9e5a50870d81dc768cbd
+UN008,naive,Soil Test/Soil Test/Black Soil/4.jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d
+UN009,naive,Soil Test/Soil Test/Black Soil/5.jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2
+UN010,naive,Soil Test/Soil Test/Black Soil/6.jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800
+UN011,naive,Soil Test/Soil Test/Black Soil/7.jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344
+UN012,naive,Soil Test/Soil Test/Black Soil/8.jpg,Black Soil,d25062aba6e68ead8ff609f49f57a9f63dfa9d89dfde71123a562cdb6359edc2
+UN013,naive,Soil Test/Soil Test/Black Soil/9.jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173
+UN014,naive,Soil Train/Soil Train/Black Soil/1.jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3
+UN015,naive,Soil Train/Soil Train/Black Soil/10.jpg,Black Soil,443a2732371510a23bd3e6ec4bf9198e20ca8c23dcf2b9c54adaf9b73e4601c0
+UN016,naive,Soil Train/Soil Train/Black Soil/11.jpg,Black Soil,da47b700e09993734714ac8fa0a65a2d05500262d38bb49481fd6cee430eaff9
+UN017,naive,Soil Train/Soil Train/Black Soil/12.jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d
+UN018,naive,Soil Train/Soil Train/Black Soil/13.jpg,Black Soil,5a9080affd11187d0637819c92563362f83294bfd87d02998b56dc10febd5bb6
+UN019,naive,Soil Train/Soil Train/Black Soil/14.jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39
+UN020,naive,Soil Train/Soil Train/Black Soil/15.jpg,Black Soil,f2acedcce0ddb1563681a99c2a4ee8c6b6b6178e2f1debf7111f32d6c7319a11
+UN021,naive,Soil Train/Soil Train/Black Soil/16.jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda
+UN022,naive,Soil Train/Soil Train/Black Soil/17.jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300
+UN023,naive,Soil Train/Soil Train/Black Soil/18.jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2
+UN024,naive,Soil Train/Soil Train/Black Soil/19.jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4
+UN025,naive,Soil Train/Soil Train/Black Soil/2.jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125
+UN026,naive,Soil Train/Soil Train/Black Soil/20.jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UN027,naive,Soil Train/Soil Train/Black Soil/21.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UN028,naive,Soil Train/Soil Train/Black Soil/22.jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UN029,naive,Soil Train/Soil Train/Black Soil/23.jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da
+UN030,naive,Soil Train/Soil Train/Black Soil/24.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UN031,naive,Soil Train/Soil Train/Black Soil/25.jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39
+UN032,naive,Soil Train/Soil Train/Black Soil/26.jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72
+UN033,naive,Soil Train/Soil Train/Black Soil/27.jpg,Black Soil,59e0e71b33c79ceeb27f2188f1b65d2a70a49ec03a06e896531da4041129cf52
+UN034,naive,Soil Train/Soil Train/Black Soil/28.jpg,Black Soil,032d6b4dadf6ec3e2afb5c9b5ded51cc2db95620e9dbf00550d9b5a013ca04f8
+UN035,naive,Soil Train/Soil Train/Black Soil/29.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UN036,naive,Soil Train/Soil Train/Black Soil/3.jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72
+UN037,naive,Soil Train/Soil Train/Black Soil/30.jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11
+UN038,naive,Soil Train/Soil Train/Black Soil/31.jpg,Black Soil,cefbba302e61575b5dc302b22d2a1b82c6aaa3eaa70a49255e26e4b509bda987
+UN039,naive,Soil Train/Soil Train/Black Soil/32.jpg,Black Soil,92db2b934345fc770304645d38c8f13030cb98c9838d523933cabcee1c3e9011
+UN040,naive,Soil Train/Soil Train/Black Soil/33.jpg,Black Soil,bfbd9068944d5d415f62de9bc80d31dae2b14b1b0338bf886800dea0293d0f3d
+UN041,naive,Soil Train/Soil Train/Black Soil/34.jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1
+UN042,naive,Soil Train/Soil Train/Black Soil/35.jpg,Black Soil,191f7fce7f8a3ad6324fbdd196e9005c1fb16550c69a78cabf6825110c6a3d66
+UN043,naive,Soil Train/Soil Train/Black Soil/36.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de
+UN044,naive,Soil Train/Soil Train/Black Soil/37.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd
+UN045,naive,Soil Train/Soil Train/Black Soil/38.jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UN046,naive,Soil Train/Soil Train/Black Soil/39.jpg,Black Soil,61f9112a8aa8d83eedd8e669f8708fb5ce96a77c5f4a72faf0ac9670b100d61c
+UN047,naive,Soil Train/Soil Train/Black Soil/4.jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41
+UN048,naive,Soil Train/Soil Train/Black Soil/40.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UN049,naive,Soil Train/Soil Train/Black Soil/41.jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UN050,naive,Soil Train/Soil Train/Black Soil/42.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de
+UN051,naive,Soil Train/Soil Train/Black Soil/43.jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa
+UN052,naive,Soil Train/Soil Train/Black Soil/44.jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212
+UN053,naive,Soil Train/Soil Train/Black Soil/45.jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec
+UN054,naive,Soil Train/Soil Train/Black Soil/46.jpg,Black Soil,855b928cd3a5efdc32ef0a218172afbab5efce0466b62b0150c7622456ac1226
+UN055,naive,Soil Train/Soil Train/Black Soil/47.jpg,Black Soil,d586611151f4d52d8039e90e88709c270e80177894a06049de4c3561c4d9f459
+UN056,naive,Soil Train/Soil Train/Black Soil/48.jpg,Black Soil,6bb1fab36164da0a4e063e5b81ca18a5710889f42e56eec6a1a9d47079b6cead
+UN057,naive,Soil Train/Soil Train/Black Soil/49.jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91
+UN058,naive,Soil Train/Soil Train/Black Soil/5.jpg,Black Soil,252869bab106725afe9aa2ee5053e5ef0de8c7a7b9bc3699e71237ad4cac788b
+UN059,naive,Soil Train/Soil Train/Black Soil/50.jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663
+UN060,naive,Soil Train/Soil Train/Black Soil/51.jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c
+UN061,naive,Soil Train/Soil Train/Black Soil/52.jpg,Black Soil,587684e1b9825a67c6abc8e6656009e64dba7a0495532897a48dd70326b4b411
+UN062,naive,Soil Train/Soil Train/Black Soil/53.jpg,Black Soil,665b2a378e852f57770c28aa8788ef7a6f4a4ce39b57d28ae1316e162649f1cb
+UN063,naive,Soil Train/Soil Train/Black Soil/54.jpg,Black Soil,e6045b6485011d2c7197ce783a5231bcf3619609bd9c2b4352989e25f563a3c4
+UN064,naive,Soil Train/Soil Train/Black Soil/55.jpg,Black Soil,1e26d6198f5b272a3d83b59ba967e777cd9dc5e4456da59ccaa688a56fdc6f83
+UN065,naive,Soil Train/Soil Train/Black Soil/6.jpg,Black Soil,033a86a9b547b0cf1c2a9c940fe99688425e416cb946238da7b53928fdbb79b2
+UN066,naive,Soil Train/Soil Train/Black Soil/7.jpg,Black Soil,278d9bb3ce5da9b0121741384ec772b1d57354099cc335c524da2330bad777ac
+UN067,naive,Soil Train/Soil Train/Black Soil/8.jpg,Black Soil,e805dda516629b6ddf6099da08d061253bc997ffee106c2e9c0a55d32257f273
+UN068,naive,Soil Train/Soil Train/Black Soil/9.jpg,Black Soil,2f061d67dbf77dc7dafa0aa45a93949ca123a818964a48b658de0a6a00d1b881
+UM001,multi,Soil types/Black Soil/BLACK (1).jpeg,Black Soil,3a048b4f2ae612163c886c5e7421d4cab3c27db1369fdfa7632f65df5fb6fd38
+UM002,multi,Soil types/Black Soil/BLACK (1).jpg,Black Soil,c50ca5303828b77f361054b4dc6d6304b777396060d735b2becec57be890377b
+UM003,multi,Soil types/Black Soil/BLACK (1).webp,Black Soil,cb6e3f5344352b5b131a920e88bb86a67dbc52bbf726e9a8b664715610b7abf8
+UM004,multi,Soil types/Black Soil/BLACK (10).jpg,Black Soil,599eb92aab57cb741ad4455e4288e83df9e7e6b7affa87e51218bf1bfbf3ff4c
+UM005,multi,Soil types/Black Soil/BLACK (100).jpg,Black Soil,d586611151f4d52d8039e90e88709c270e80177894a06049de4c3561c4d9f459
+UM006,multi,Soil types/Black Soil/BLACK (101).jpg,Black Soil,d586611151f4d52d8039e90e88709c270e80177894a06049de4c3561c4d9f459
+UM007,multi,Soil types/Black Soil/BLACK (102).jpg,Black Soil,6bb1fab36164da0a4e063e5b81ca18a5710889f42e56eec6a1a9d47079b6cead
+UM008,multi,Soil types/Black Soil/BLACK (103).jpg,Black Soil,6bb1fab36164da0a4e063e5b81ca18a5710889f42e56eec6a1a9d47079b6cead
+UM009,multi,Soil types/Black Soil/BLACK (104).jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da
+UM010,multi,Soil types/Black Soil/BLACK (105).jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da
+UM011,multi,Soil types/Black Soil/BLACK (106).jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39
+UM012,multi,Soil types/Black Soil/BLACK (107).jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39
+UM013,multi,Soil types/Black Soil/BLACK (108).jpg,Black Soil,a9e18a3fe1eb6e958911843baef0b0e0e0333dc4d7ad1c66d80c914de1110aab
+UM014,multi,Soil types/Black Soil/BLACK (109).jpg,Black Soil,a9e18a3fe1eb6e958911843baef0b0e0e0333dc4d7ad1c66d80c914de1110aab
+UM015,multi,Soil types/Black Soil/BLACK (11).jpg,Black Soil,5226c4eae566e31c5609ac0bb7d1ea8b5c67b760f6888e768b2c8299527c0920
+UM016,multi,Soil types/Black Soil/BLACK (110).jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72
+UM017,multi,Soil types/Black Soil/BLACK (111).jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72
+UM018,multi,Soil types/Black Soil/BLACK (112).jpg,Black Soil,f2acedcce0ddb1563681a99c2a4ee8c6b6b6178e2f1debf7111f32d6c7319a11
+UM019,multi,Soil types/Black Soil/BLACK (113).jpg,Black Soil,f2acedcce0ddb1563681a99c2a4ee8c6b6b6178e2f1debf7111f32d6c7319a11
+UM020,multi,Soil types/Black Soil/BLACK (114).jpg,Black Soil,59e0e71b33c79ceeb27f2188f1b65d2a70a49ec03a06e896531da4041129cf52
+UM021,multi,Soil types/Black Soil/BLACK (115).jpg,Black Soil,59e0e71b33c79ceeb27f2188f1b65d2a70a49ec03a06e896531da4041129cf52
+UM022,multi,Soil types/Black Soil/BLACK (116).jpg,Black Soil,61f9112a8aa8d83eedd8e669f8708fb5ce96a77c5f4a72faf0ac9670b100d61c
+UM023,multi,Soil types/Black Soil/BLACK (117).jpg,Black Soil,61f9112a8aa8d83eedd8e669f8708fb5ce96a77c5f4a72faf0ac9670b100d61c
+UM024,multi,Soil types/Black Soil/BLACK (118).jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91
+UM025,multi,Soil types/Black Soil/BLACK (119).jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91
+UM026,multi,Soil types/Black Soil/BLACK (12).jpg,Black Soil,684b1772c2332397e96bfc45cd6f0695d25b7c37f2051b5fbe7931db2226a2a7
+UM027,multi,Soil types/Black Soil/BLACK (120).jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663
+UM028,multi,Soil types/Black Soil/BLACK (121).jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663
+UM029,multi,Soil types/Black Soil/BLACK (122).jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c
+UM030,multi,Soil types/Black Soil/BLACK (123).jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c
+UM031,multi,Soil types/Black Soil/BLACK (124).jpg,Black Soil,f88ed24b2b2cadd1e5a0bcd264ba57a33afa878b8edf9e5a50870d81dc768cbd
+UM032,multi,Soil types/Black Soil/BLACK (125).jpg,Black Soil,f88ed24b2b2cadd1e5a0bcd264ba57a33afa878b8edf9e5a50870d81dc768cbd
+UM033,multi,Soil types/Black Soil/BLACK (126).jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d
+UM034,multi,Soil types/Black Soil/BLACK (127).jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d
+UM035,multi,Soil types/Black Soil/BLACK (128).jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2
+UM036,multi,Soil types/Black Soil/BLACK (129).jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2
+UM037,multi,Soil types/Black Soil/BLACK (13).jpg,Black Soil,7540576a80ebab8a3f6377d15da17a5e53de62e2ff738387d44e2795fe71d984
+UM038,multi,Soil types/Black Soil/BLACK (130).jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800
+UM039,multi,Soil types/Black Soil/BLACK (131).jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800
+UM040,multi,Soil types/Black Soil/BLACK (132).jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344
+UM041,multi,Soil types/Black Soil/BLACK (133).jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344
+UM042,multi,Soil types/Black Soil/BLACK (134).jpg,Black Soil,032d6b4dadf6ec3e2afb5c9b5ded51cc2db95620e9dbf00550d9b5a013ca04f8
+UM043,multi,Soil types/Black Soil/BLACK (135).jpg,Black Soil,d25062aba6e68ead8ff609f49f57a9f63dfa9d89dfde71123a562cdb6359edc2
+UM044,multi,Soil types/Black Soil/BLACK (136).jpg,Black Soil,d25062aba6e68ead8ff609f49f57a9f63dfa9d89dfde71123a562cdb6359edc2
+UM045,multi,Soil types/Black Soil/BLACK (137).jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173
+UM046,multi,Soil types/Black Soil/BLACK (138).jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173
+UM047,multi,Soil types/Black Soil/BLACK (139).jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf
+UM048,multi,Soil types/Black Soil/BLACK (14).jpg,Black Soil,55a9de641a29c685c2542a1b54c549f5053fa10d75059a95ea158c2359d9f0e0
+UM049,multi,Soil types/Black Soil/BLACK (140).jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf
+UM050,multi,Soil types/Black Soil/BLACK (141).jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796
+UM051,multi,Soil types/Black Soil/BLACK (142).jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796
+UM052,multi,Soil types/Black Soil/BLACK (143).jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86
+UM053,multi,Soil types/Black Soil/BLACK (144).jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86
+UM054,multi,Soil types/Black Soil/BLACK (145).jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3
+UM055,multi,Soil types/Black Soil/BLACK (146).jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3
+UM056,multi,Soil types/Black Soil/BLACK (147).jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125
+UM057,multi,Soil types/Black Soil/BLACK (148).jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125
+UM058,multi,Soil types/Black Soil/BLACK (149).jpg,Black Soil,5a9080affd11187d0637819c92563362f83294bfd87d02998b56dc10febd5bb6
+UM059,multi,Soil types/Black Soil/BLACK (15).jpg,Black Soil,48af89431fc364c08ab22f8006c57510accf23e50af4d3652a7ce5110586390a
+UM060,multi,Soil types/Black Soil/BLACK (150).jpg,Black Soil,5a9080affd11187d0637819c92563362f83294bfd87d02998b56dc10febd5bb6
+UM061,multi,Soil types/Black Soil/BLACK (151).jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UM062,multi,Soil types/Black Soil/BLACK (152).jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UM063,multi,Soil types/Black Soil/BLACK (153).jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11
+UM064,multi,Soil types/Black Soil/BLACK (154).jpg,Black Soil,cefbba302e61575b5dc302b22d2a1b82c6aaa3eaa70a49255e26e4b509bda987
+UM065,multi,Soil types/Black Soil/BLACK (155).jpg,Black Soil,9e899dc6927f39d1910d1968e2de9425b884437475d5102c4190e6fdd79c5220
+UM066,multi,Soil types/Black Soil/BLACK (156).jpg,Black Soil,92db2b934345fc770304645d38c8f13030cb98c9838d523933cabcee1c3e9011
+UM067,multi,Soil types/Black Soil/BLACK (157).jpg,Black Soil,bfbd9068944d5d415f62de9bc80d31dae2b14b1b0338bf886800dea0293d0f3d
+UM068,multi,Soil types/Black Soil/BLACK (158).jpg,Black Soil,191f7fce7f8a3ad6324fbdd196e9005c1fb16550c69a78cabf6825110c6a3d66
+UM069,multi,Soil types/Black Soil/BLACK (159).jpg,Black Soil,191f7fce7f8a3ad6324fbdd196e9005c1fb16550c69a78cabf6825110c6a3d66
+UM070,multi,Soil types/Black Soil/BLACK (16).jpg,Black Soil,0ac0a08e0fe33162c29ba6b7076e545b3eb827a31426421c64419b92c830e229
+UM071,multi,Soil types/Black Soil/BLACK (160).jpg,Black Soil,855b928cd3a5efdc32ef0a218172afbab5efce0466b62b0150c7622456ac1226
+UM072,multi,Soil types/Black Soil/BLACK (161).jpg,Black Soil,855b928cd3a5efdc32ef0a218172afbab5efce0466b62b0150c7622456ac1226
+UM073,multi,Soil types/Black Soil/BLACK (162).jpg,Black Soil,587684e1b9825a67c6abc8e6656009e64dba7a0495532897a48dd70326b4b411
+UM074,multi,Soil types/Black Soil/BLACK (163).jpg,Black Soil,587684e1b9825a67c6abc8e6656009e64dba7a0495532897a48dd70326b4b411
+UM075,multi,Soil types/Black Soil/BLACK (164).jpg,Black Soil,665b2a378e852f57770c28aa8788ef7a6f4a4ce39b57d28ae1316e162649f1cb
+UM076,multi,Soil types/Black Soil/BLACK (165).jpg,Black Soil,665b2a378e852f57770c28aa8788ef7a6f4a4ce39b57d28ae1316e162649f1cb
+UM077,multi,Soil types/Black Soil/BLACK (166).jpg,Black Soil,e6045b6485011d2c7197ce783a5231bcf3619609bd9c2b4352989e25f563a3c4
+UM078,multi,Soil types/Black Soil/BLACK (167).jpg,Black Soil,e6045b6485011d2c7197ce783a5231bcf3619609bd9c2b4352989e25f563a3c4
+UM079,multi,Soil types/Black Soil/BLACK (168).jpg,Black Soil,1e26d6198f5b272a3d83b59ba967e777cd9dc5e4456da59ccaa688a56fdc6f83
+UM080,multi,Soil types/Black Soil/BLACK (169).jpg,Black Soil,1e26d6198f5b272a3d83b59ba967e777cd9dc5e4456da59ccaa688a56fdc6f83
+UM081,multi,Soil types/Black Soil/BLACK (17).jpg,Black Soil,7e57fa9d53bba361126160d6915aea91010d2fcdc0312298a7932629c569b6de
+UM082,multi,Soil types/Black Soil/BLACK (170).jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41
+UM083,multi,Soil types/Black Soil/BLACK (171).jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41
+UM084,multi,Soil types/Black Soil/BLACK (172).jpg,Black Soil,252869bab106725afe9aa2ee5053e5ef0de8c7a7b9bc3699e71237ad4cac788b
+UM085,multi,Soil types/Black Soil/BLACK (173).jpg,Black Soil,252869bab106725afe9aa2ee5053e5ef0de8c7a7b9bc3699e71237ad4cac788b
+UM086,multi,Soil types/Black Soil/BLACK (174).jpg,Black Soil,033a86a9b547b0cf1c2a9c940fe99688425e416cb946238da7b53928fdbb79b2
+UM087,multi,Soil types/Black Soil/BLACK (175).jpg,Black Soil,033a86a9b547b0cf1c2a9c940fe99688425e416cb946238da7b53928fdbb79b2
+UM088,multi,Soil types/Black Soil/BLACK (176).jpg,Black Soil,6f43ee0aa1fe09623c59b3a2f556753ee425407f5185799e536d105c08fc7b67
+UM089,multi,Soil types/Black Soil/BLACK (177).jpg,Black Soil,6f43ee0aa1fe09623c59b3a2f556753ee425407f5185799e536d105c08fc7b67
+UM090,multi,Soil types/Black Soil/BLACK (178).jpg,Black Soil,ea3c24919a68da3b5d1f9494f870dd667cdcc068852ec2cc22ee7952fe3be464
+UM091,multi,Soil types/Black Soil/BLACK (179).jpg,Black Soil,ea3c24919a68da3b5d1f9494f870dd667cdcc068852ec2cc22ee7952fe3be464
+UM092,multi,Soil types/Black Soil/BLACK (18).jpg,Black Soil,380189817e4c066e045161f9e1402692ce23c6dbb38dd195e6aa4041de3b00a9
+UM093,multi,Soil types/Black Soil/BLACK (180).jpg,Black Soil,278d9bb3ce5da9b0121741384ec772b1d57354099cc335c524da2330bad777ac
+UM094,multi,Soil types/Black Soil/BLACK (181).jpg,Black Soil,278d9bb3ce5da9b0121741384ec772b1d57354099cc335c524da2330bad777ac
+UM095,multi,Soil types/Black Soil/BLACK (182).jpg,Black Soil,6170ce81f2df03bdf6cb331ee1fe8808fda81b6e525e1a0ec4184fb758a5ee49
+UM096,multi,Soil types/Black Soil/BLACK (183).jpg,Black Soil,6170ce81f2df03bdf6cb331ee1fe8808fda81b6e525e1a0ec4184fb758a5ee49
+UM097,multi,Soil types/Black Soil/BLACK (184).jpg,Black Soil,e805dda516629b6ddf6099da08d061253bc997ffee106c2e9c0a55d32257f273
+UM098,multi,Soil types/Black Soil/BLACK (185).jpg,Black Soil,e805dda516629b6ddf6099da08d061253bc997ffee106c2e9c0a55d32257f273
+UM099,multi,Soil types/Black Soil/BLACK (186).jpg,Black Soil,2f061d67dbf77dc7dafa0aa45a93949ca123a818964a48b658de0a6a00d1b881
+UM100,multi,Soil types/Black Soil/BLACK (187).jpg,Black Soil,2f061d67dbf77dc7dafa0aa45a93949ca123a818964a48b658de0a6a00d1b881
+UM101,multi,Soil types/Black Soil/BLACK (188).jpg,Black Soil,443a2732371510a23bd3e6ec4bf9198e20ca8c23dcf2b9c54adaf9b73e4601c0
+UM102,multi,Soil types/Black Soil/BLACK (189).jpg,Black Soil,443a2732371510a23bd3e6ec4bf9198e20ca8c23dcf2b9c54adaf9b73e4601c0
+UM103,multi,Soil types/Black Soil/BLACK (19).jpg,Black Soil,b180f73adcc02f32bbc05b6aeeb400826a538d705833f73152ec439308d4fb05
+UM104,multi,Soil types/Black Soil/BLACK (190).jpg,Black Soil,da47b700e09993734714ac8fa0a65a2d05500262d38bb49481fd6cee430eaff9
+UM105,multi,Soil types/Black Soil/BLACK (191).jpg,Black Soil,da47b700e09993734714ac8fa0a65a2d05500262d38bb49481fd6cee430eaff9
+UM106,multi,Soil types/Black Soil/BLACK (192).jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d
+UM107,multi,Soil types/Black Soil/BLACK (193).jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d
+UM108,multi,Soil types/Black Soil/BLACK (194).jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39
+UM109,multi,Soil types/Black Soil/BLACK (195).jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39
+UM110,multi,Soil types/Black Soil/BLACK (196).jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda
+UM111,multi,Soil types/Black Soil/BLACK (197).jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda
+UM112,multi,Soil types/Black Soil/BLACK (198).jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300
+UM113,multi,Soil types/Black Soil/BLACK (199).jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300
+UM114,multi,Soil types/Black Soil/BLACK (2).jpeg,Black Soil,3a048b4f2ae612163c886c5e7421d4cab3c27db1369fdfa7632f65df5fb6fd38
+UM115,multi,Soil types/Black Soil/BLACK (2).jpg,Black Soil,9e032def81df93eba353d999be8dd21d5545d6d30cb9887128a57dafd8d5e993
+UM116,multi,Soil types/Black Soil/BLACK (2).webp,Black Soil,cb6e3f5344352b5b131a920e88bb86a67dbc52bbf726e9a8b664715610b7abf8
+UM117,multi,Soil types/Black Soil/BLACK (20).jpg,Black Soil,804e50abf01568e7d2299c837c2c0b14cb6340caca5e769629013c92ba1d3709
+UM118,multi,Soil types/Black Soil/BLACK (200).jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1
+UM119,multi,Soil types/Black Soil/BLACK (201).jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2
+UM120,multi,Soil types/Black Soil/BLACK (202).jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2
+UM121,multi,Soil types/Black Soil/BLACK (203).jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4
+UM122,multi,Soil types/Black Soil/BLACK (204).jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4
+UM123,multi,Soil types/Black Soil/BLACK (205).jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376
+UM124,multi,Soil types/Black Soil/BLACK (206).jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd
+UM125,multi,Soil types/Black Soil/BLACK (207).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UM126,multi,Soil types/Black Soil/BLACK (208).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UM127,multi,Soil types/Black Soil/BLACK (209).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UM128,multi,Soil types/Black Soil/BLACK (21).jpg,Black Soil,6e31600c0cf5b588d5af9db5cc780b11faa3b2eb9bef64d253eeda40a855447c
+UM129,multi,Soil types/Black Soil/BLACK (210).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UM130,multi,Soil types/Black Soil/BLACK (211).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UM131,multi,Soil types/Black Soil/BLACK (212).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UM132,multi,Soil types/Black Soil/BLACK (213).jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de
+UM133,multi,Soil types/Black Soil/BLACK (214).jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa
+UM134,multi,Soil types/Black Soil/BLACK (215).jpg,Black Soil,86c93ccea91d44a45f303c94d5a0eafe83313d5b2059c3aadc98bfce388019a8
+UM135,multi,Soil types/Black Soil/BLACK (216).jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562
+UM136,multi,Soil types/Black Soil/BLACK (217).jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a
+UM137,multi,Soil types/Black Soil/BLACK (218).jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212
+UM138,multi,Soil types/Black Soil/BLACK (219).jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec
+UM139,multi,Soil types/Black Soil/BLACK (22).jpg,Black Soil,d1fe21697af1d33c811c0da3f22cdfcec01160dc9e55a59a8e9e5e3c080341cf
+UM140,multi,Soil types/Black Soil/BLACK (220).jpg,Black Soil,d586611151f4d52d8039e90e88709c270e80177894a06049de4c3561c4d9f459
+UM141,multi,Soil types/Black Soil/BLACK (221).jpg,Black Soil,6bb1fab36164da0a4e063e5b81ca18a5710889f42e56eec6a1a9d47079b6cead
+UM142,multi,Soil types/Black Soil/BLACK (222).jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da
+UM143,multi,Soil types/Black Soil/BLACK (223).jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39
+UM144,multi,Soil types/Black Soil/BLACK (224).jpg,Black Soil,a9e18a3fe1eb6e958911843baef0b0e0e0333dc4d7ad1c66d80c914de1110aab
+UM145,multi,Soil types/Black Soil/BLACK (225).jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72
+UM146,multi,Soil types/Black Soil/BLACK (226).jpg,Black Soil,f2acedcce0ddb1563681a99c2a4ee8c6b6b6178e2f1debf7111f32d6c7319a11
+UM147,multi,Soil types/Black Soil/BLACK (227).jpg,Black Soil,59e0e71b33c79ceeb27f2188f1b65d2a70a49ec03a06e896531da4041129cf52
+UM148,multi,Soil types/Black Soil/BLACK (228).jpg,Black Soil,61f9112a8aa8d83eedd8e669f8708fb5ce96a77c5f4a72faf0ac9670b100d61c
+UM149,multi,Soil types/Black Soil/BLACK (229).jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91
+UM150,multi,Soil types/Black Soil/BLACK (23).jpg,Black Soil,e853da84d5607950d2989b9799922051e305fd7f72dc23138e4e1e116ccca1d2
+UM151,multi,Soil types/Black Soil/BLACK (230).jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663
+UM152,multi,Soil types/Black Soil/BLACK (231).jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c
+UM153,multi,Soil types/Black Soil/BLACK (232).jpg,Black Soil,f88ed24b2b2cadd1e5a0bcd264ba57a33afa878b8edf9e5a50870d81dc768cbd
+UM154,multi,Soil types/Black Soil/BLACK (233).jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d
+UM155,multi,Soil types/Black Soil/BLACK (234).jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2
+UM156,multi,Soil types/Black Soil/BLACK (235).jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800
+UM157,multi,Soil types/Black Soil/BLACK (236).jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344
+UM158,multi,Soil types/Black Soil/BLACK (237).jpg,Black Soil,032d6b4dadf6ec3e2afb5c9b5ded51cc2db95620e9dbf00550d9b5a013ca04f8
+UM159,multi,Soil types/Black Soil/BLACK (238).jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173
+UM160,multi,Soil types/Black Soil/BLACK (239).jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf
+UM161,multi,Soil types/Black Soil/BLACK (24).jpg,Black Soil,44e7c41eb542d818a8b375bd69bd0c2006f7233b0f235b8f58f4e8e4878cd844
+UM162,multi,Soil types/Black Soil/BLACK (240).jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796
+UM163,multi,Soil types/Black Soil/BLACK (241).jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3
+UM164,multi,Soil types/Black Soil/BLACK (242).jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125
+UM165,multi,Soil types/Black Soil/BLACK (243).jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UM166,multi,Soil types/Black Soil/BLACK (244).jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11
+UM167,multi,Soil types/Black Soil/BLACK (245).jpg,Black Soil,cefbba302e61575b5dc302b22d2a1b82c6aaa3eaa70a49255e26e4b509bda987
+UM168,multi,Soil types/Black Soil/BLACK (246).jpg,Black Soil,9e899dc6927f39d1910d1968e2de9425b884437475d5102c4190e6fdd79c5220
+UM169,multi,Soil types/Black Soil/BLACK (247).jpg,Black Soil,92db2b934345fc770304645d38c8f13030cb98c9838d523933cabcee1c3e9011
+UM170,multi,Soil types/Black Soil/BLACK (248).jpg,Black Soil,bfbd9068944d5d415f62de9bc80d31dae2b14b1b0338bf886800dea0293d0f3d
+UM171,multi,Soil types/Black Soil/BLACK (249).jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1
+UM172,multi,Soil types/Black Soil/BLACK (25).jpg,Black Soil,6170ce81f2df03bdf6cb331ee1fe8808fda81b6e525e1a0ec4184fb758a5ee49
+UM173,multi,Soil types/Black Soil/BLACK (250).jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376
+UM174,multi,Soil types/Black Soil/BLACK (251).jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd
+UM175,multi,Soil types/Black Soil/BLACK (252).jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de
+UM176,multi,Soil types/Black Soil/BLACK (253).jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa
+UM177,multi,Soil types/Black Soil/BLACK (254).jpg,Black Soil,19272d73cc74c51d5eafac6d7b1d291a63ab72fb31e2ee228102502db5207615
+UM178,multi,Soil types/Black Soil/BLACK (255).jpg,Black Soil,86c93ccea91d44a45f303c94d5a0eafe83313d5b2059c3aadc98bfce388019a8
+UM179,multi,Soil types/Black Soil/BLACK (256).jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562
+UM180,multi,Soil types/Black Soil/BLACK (257).jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a
+UM181,multi,Soil types/Black Soil/BLACK (258).jpg,Black Soil,1d2f39b68b2a70eab4e0b0e518a50b4fe8737b8709e271c131555843c5f4fade
+UM182,multi,Soil types/Black Soil/BLACK (259).jpg,Black Soil,4f8a91e9643c8d1209ece7b5ed36a61f95614fdbfab0bb95a6624cf5094acb54
+UM183,multi,Soil types/Black Soil/BLACK (26).jpg,Black Soil,0bb0dc32325bee3fd1d434f73bd0e0647ba45c7bc502237de8bf50c5c93f27bc
+UM184,multi,Soil types/Black Soil/BLACK (260).jpg,Black Soil,120401d57a8c96523316af728a3685807d76acbe7472053b913667768336e510
+UM185,multi,Soil types/Black Soil/BLACK (261).jpg,Black Soil,046fd187eab843d966cb00a7d26ba6e76c19a63cf26bcd9f0c46f60a8d4e587e
+UM186,multi,Soil types/Black Soil/BLACK (262).jpg,Black Soil,6da04d8a1dbd8377258c348f6e6bbcd88980606592c7dfd49b52718e3cac4ea7
+UM187,multi,Soil types/Black Soil/BLACK (27).jpg,Black Soil,abbba60e8024441d8c6eea9e6a6d6c5137b65cf3acd89635bb280e8544769b09
+UM188,multi,Soil types/Black Soil/BLACK (28).jpg,Black Soil,3a1a7b0fadbd3d51297d73fdf92a1ea097b087c24b54b393fbd4318e1d746a39
+UM189,multi,Soil types/Black Soil/BLACK (29).jpg,Black Soil,e899e33c981a1e0ca3b6240644c4f3e44701d9211c400e4c97f83fefc5570ba5
+UM190,multi,Soil types/Black Soil/BLACK (3).jpeg,Black Soil,3a048b4f2ae612163c886c5e7421d4cab3c27db1369fdfa7632f65df5fb6fd38
+UM191,multi,Soil types/Black Soil/BLACK (3).jpg,Black Soil,cb7f74173a256c96b01e29d722f0ddccbcddb79c5eda07ff4b5c9cee17170d64
+UM192,multi,Soil types/Black Soil/BLACK (3).webp,Black Soil,cb6e3f5344352b5b131a920e88bb86a67dbc52bbf726e9a8b664715610b7abf8
+UM193,multi,Soil types/Black Soil/BLACK (30).jpg,Black Soil,c28f761f233e97df2d7ecba0c5661f7759c7941cd0995b948b7d4be75cfde7e0
+UM194,multi,Soil types/Black Soil/BLACK (31).jpg,Black Soil,95f5c7c00df54037e46f6eac2910887f683a4efa7a2b350e0b2bf8a05725bc09
+UM195,multi,Soil types/Black Soil/BLACK (32).jpg,Black Soil,6e5a5e7ece3b1b4b8bfe46c12b1c909169483ab1fdfda8efbfa304f73624978c
+UM196,multi,Soil types/Black Soil/BLACK (33).jpg,Black Soil,1d15389a4e8889b6471fc38c31a751ece52c50c5e00d27d9d94918492e43f27e
+UM197,multi,Soil types/Black Soil/BLACK (34).jpg,Black Soil,2495b210dbecc59fc0b2544727ba9bc8bfa4f930d2c551f6b5f2ffe2cffe121a
+UM198,multi,Soil types/Black Soil/BLACK (35).jpg,Black Soil,075abe938d0b37876a82f885536d09d0696cae33741fa0f64462e45f37760c12
+UM199,multi,Soil types/Black Soil/BLACK (36).jpg,Black Soil,771448982a8d7d73bc1ad8d529eb1ac73bb3de044aa0b893353c9452a6c7a865
+UM200,multi,Soil types/Black Soil/BLACK (37).jpg,Black Soil,047389bc9575c15a2166e9f0340a099a0fe621eb9de1b32150875dcf826899da
+UM201,multi,Soil types/Black Soil/BLACK (38).jpg,Black Soil,cec805a9bd952bd4f11f201a658198fb97c2b60d836b4e7737522ce24125ee23
+UM202,multi,Soil types/Black Soil/BLACK (39).jpg,Black Soil,fd7b5376d41b8d5e634c232b8bc57d919fec8ed2a29e363639c00bca3acdeafd
+UM203,multi,Soil types/Black Soil/BLACK (4).jpg,Black Soil,966b75f37683b5e7007bbe15bb9abcd29f7714b52403be27c2f20ac488b752c5
+UM204,multi,Soil types/Black Soil/BLACK (40).jpg,Black Soil,deed611bab2bd290234fc448d668f53ccf3ced0aa8f4e613378022a07a7f7475
+UM205,multi,Soil types/Black Soil/BLACK (41).jpg,Black Soil,930d29513b53c054a202772decfdf23a2ec0c8e6f73abfd7be48f06d4b0d33c8
+UM206,multi,Soil types/Black Soil/BLACK (42).jpg,Black Soil,c0c346fccc1de4e27f31aef9a4185b6b712af864e94128e7103bbe24f2ab0a93
+UM207,multi,Soil types/Black Soil/BLACK (43).jpg,Black Soil,084f7100d03c6ccdd2b4d91ef0d49510b57222f046a0acf10720750a60695f36
+UM208,multi,Soil types/Black Soil/BLACK (44).jpg,Black Soil,11cb1fd41c13e702ca24d4c9658a4a5a1f06ae539d21cf51e682a7323881092c
+UM209,multi,Soil types/Black Soil/BLACK (45).jpg,Black Soil,3d905bfa4a672a7ebc95af95efc05c5175f6453f2970fce5054b9993f9811618
+UM210,multi,Soil types/Black Soil/BLACK (46).jpg,Black Soil,2e6be3595d08ecdcf1d9bfcb7f8e006e1b4ec5d3b6c54b44d9bcfb85d9137009
+UM211,multi,Soil types/Black Soil/BLACK (47).jpg,Black Soil,1ac6b604f014eb2c7d6013824a7a493cf8af35125fed6b5f9037f9db910bc2a0
+UM212,multi,Soil types/Black Soil/BLACK (48).jpg,Black Soil,aab803189bc311b11d69589231a2cad908ae06fb0937c82d28db1f489937b141
+UM213,multi,Soil types/Black Soil/BLACK (49).jpg,Black Soil,9a789346b10aab7c78275c6966580a21860fdf6fc68e13719c70c25782aa7b6b
+UM214,multi,Soil types/Black Soil/BLACK (5).jpg,Black Soil,3fbc4203679b952a27d11176df03ab7348897a01d494a380570667e160c19ec4
+UM215,multi,Soil types/Black Soil/BLACK (50).jpg,Black Soil,3ac8f600e390fa4a5b84f82278639f3e2f3e41ba37531646c6fd396fa2a4b50a
+UM216,multi,Soil types/Black Soil/BLACK (51).jpg,Black Soil,35376dac3b8b905213747ee422f0609c392a2386a3747bc9779c62eb486be070
+UM217,multi,Soil types/Black Soil/BLACK (52).jpg,Black Soil,b6f314a21829b45bf0965ce99ad8cadfcae3be6d924d03a26b45d79222bbdc8b
+UM218,multi,Soil types/Black Soil/BLACK (53).jpg,Black Soil,e58e65b73a639ec57bb4f21b46285ed3502efe4fa5cdf6f5a8aff5250dbaf2f1
+UM219,multi,Soil types/Black Soil/BLACK (54).jpg,Black Soil,fc8eac0ee560dd476e5febd20f75776e90c9cb2c0d7ac246085dd9fc3c9dec39
+UM220,multi,Soil types/Black Soil/BLACK (55).jpg,Black Soil,d3c884aa04c2ac6e18f55dd223ca43b0ca06a77a575f1d71e9ed1b7b1c0a8f67
+UM221,multi,Soil types/Black Soil/BLACK (56).jpg,Black Soil,cc46b338a81a67126e7d1e1eb08ede291bb4978f01c403b73e190cecc78893bb
+UM222,multi,Soil types/Black Soil/BLACK (57).jpg,Black Soil,4603ccfaadb098fb0c0bfce452b26fcee9d41fc391b8e5257493c7a311169f1d
+UM223,multi,Soil types/Black Soil/BLACK (58).jpg,Black Soil,490c112cd0293ebbbf2404d13737674a5182f425bbd6bbee5755aac9047c6d6d
+UM224,multi,Soil types/Black Soil/BLACK (59).jpg,Black Soil,fff286d0fb86326eed30ebb624743b666d02c6b96f7e067fd4fe0ef18f02305a
+UM225,multi,Soil types/Black Soil/BLACK (6).jpg,Black Soil,cc86f6d83bf3ab24d961c21d699d4ab328c56bcf4a2f63bfeaf0895c6132c99e
+UM226,multi,Soil types/Black Soil/BLACK (60).jpg,Black Soil,f1f23f487a9e25c17128898ff9f8bacabb2d03bab0400240a74267d0fde18b26
+UM227,multi,Soil types/Black Soil/BLACK (61).jpg,Black Soil,86bdbf64be7385e5637a4f6742f02ffa2e14552b156a251ae16ebbb9abbd27dc
+UM228,multi,Soil types/Black Soil/BLACK (62).jpg,Black Soil,9b55154f310f003d232a7f076ba680bb6469999640fe6faee65a9aa811900591
+UM229,multi,Soil types/Black Soil/BLACK (63).jpg,Black Soil,2f17d9ccab8a28b29d881ee5f4f90922cb0650a8099ad565602d7853f73753c5
+UM230,multi,Soil types/Black Soil/BLACK (64).jpg,Black Soil,da31cb596fc34293c259cb6b101f5afece90f1994bf933f9b1286247f4008e5b
+UM231,multi,Soil types/Black Soil/BLACK (65).jpg,Black Soil,9a097e1b39babed2a2d26b77d7b0917c597f41c2c15b1dc4b8dd0a3f3be9eae0
+UM232,multi,Soil types/Black Soil/BLACK (66).jpg,Black Soil,586a67a430294c482f72135829c5f7a6ce29864f062845f0617b6180d7bd7850
+UM233,multi,Soil types/Black Soil/BLACK (67).jpg,Black Soil,1520ee0cb29cb6348cbf37d76afb54f59075e3b2e43cf81995fdd4903ab65be7
+UM234,multi,Soil types/Black Soil/BLACK (68).jpg,Black Soil,d283c70d116161404597e2dd726e9a7225580b4a992542952b4044849b173142
+UM235,multi,Soil types/Black Soil/BLACK (69).jpg,Black Soil,2088703c0d18bb83153ca035fa50a706b33da2bec870b2058752eed7e83e3266
+UM236,multi,Soil types/Black Soil/BLACK (7).jpg,Black Soil,3d905bfa4a672a7ebc95af95efc05c5175f6453f2970fce5054b9993f9811618
+UM237,multi,Soil types/Black Soil/BLACK (70).jpg,Black Soil,78a0beda778929ccf89e4fa4daddef460ada89b78a5c59e9d603597d6023e993
+UM238,multi,Soil types/Black Soil/BLACK (71).jpg,Black Soil,2379519a0aea1e1f9fce0483c55aa82506720bb55ca3d8cac526d808aa0cf470
+UM239,multi,Soil types/Black Soil/BLACK (72).jpg,Black Soil,027c1b2ae3b4436b8d7d8e055d5886827c37776100b33bed23c08f5c7aa36484
+UM240,multi,Soil types/Black Soil/BLACK (73).jpg,Black Soil,14116add5cc628c36338a6774f6aabc88112d139cf4e725acf1a28a7dcaacdd1
+UM241,multi,Soil types/Black Soil/BLACK (74).jpg,Black Soil,b67551d0cf42e6a74d5b1fa17b3a81e3632aabb4adecb377fb9ea8ef6ffa5897
+UM242,multi,Soil types/Black Soil/BLACK (75).jpg,Black Soil,e59b9333a3bef4a94ae42d8765faaad2ab3173d6c2d0f8c9431c1fca7fc6b699
+UM243,multi,Soil types/Black Soil/BLACK (76).jpg,Black Soil,b6076d55732273ae1bb1143c9e6bb7d129c9fe1010234e40607c2c54c0d17822
+UM244,multi,Soil types/Black Soil/BLACK (77).jpg,Black Soil,6d99632b562d1e7b8e529d71611bc5617a08cdec60c49794aaff80c0fc0132dd
+UM245,multi,Soil types/Black Soil/BLACK (78).jpg,Black Soil,e3acf74cc1cebc9002df4e78146c3b9c14d8172f4b50d264d3ddcc32b1f1565a
+UM246,multi,Soil types/Black Soil/BLACK (79).jpg,Black Soil,9f84163510dfad94248e86ebfc6194a23a24e764862097303a0a309f52bfc79e
+UM247,multi,Soil types/Black Soil/BLACK (8).jpg,Black Soil,ffeebd14ca5d00789a9a512b2700a3283a6d41b8b1a72166ed9fb395e0f46495
+UM248,multi,Soil types/Black Soil/BLACK (80).jpg,Black Soil,2e6fdb7fd0532f0e4c451079bc80cc26423eb34ac788d9096464e1b37c6ef5ff
+UM249,multi,Soil types/Black Soil/BLACK (81).jpg,Black Soil,bb5fc88d1a9f40bc1825ba4a31582e7a8888e487a5ef9bc91d26d4469e04e3b1
+UM250,multi,Soil types/Black Soil/BLACK (82).jpg,Black Soil,1cb83dbd0e9144a34948bcafbe3dc2ca55fdf38541ca0e890b6e87b1c1f75abc
+UM251,multi,Soil types/Black Soil/BLACK (83).jpg,Black Soil,49a143ac69c898f4f494955c450cb00113b739fbfaa1e79053f94f4888bd6bd3
+UM252,multi,Soil types/Black Soil/BLACK (84).jpg,Black Soil,ec08606a611eeb36ee32ae32bb82e39018758c641ba978b34bf4bafd76cd4739
+UM253,multi,Soil types/Black Soil/BLACK (85).jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd
+UM254,multi,Soil types/Black Soil/BLACK (86).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UM255,multi,Soil types/Black Soil/BLACK (87).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UM256,multi,Soil types/Black Soil/BLACK (88).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UM257,multi,Soil types/Black Soil/BLACK (89).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UM258,multi,Soil types/Black Soil/BLACK (9).jpg,Black Soil,5550aa7076c5d0f47161960d126ae58d815b0d544785193282e9ad3930858b51
+UM259,multi,Soil types/Black Soil/BLACK (90).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UM260,multi,Soil types/Black Soil/BLACK (91).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UM261,multi,Soil types/Black Soil/BLACK (92).jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de
+UM262,multi,Soil types/Black Soil/BLACK (93).jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa
+UM263,multi,Soil types/Black Soil/BLACK (94).jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562
+UM264,multi,Soil types/Black Soil/BLACK (95).jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a
+UM265,multi,Soil types/Black Soil/BLACK (96).jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212
+UM266,multi,Soil types/Black Soil/BLACK (97).jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212
+UM267,multi,Soil types/Black Soil/BLACK (98).jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec
+UM268,multi,Soil types/Black Soil/BLACK (99).jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec
+UF001,faisal,test/Black Soil/Black_1.jpg,Black Soil,cec805a9bd952bd4f11f201a658198fb97c2b60d836b4e7737522ce24125ee23
+UF002,faisal,test/Black Soil/Black_10.jpg,Black Soil,1ac6b604f014eb2c7d6013824a7a493cf8af35125fed6b5f9037f9db910bc2a0
+UF003,faisal,test/Black Soil/Black_11.jpg,Black Soil,aab803189bc311b11d69589231a2cad908ae06fb0937c82d28db1f489937b141
+UF004,faisal,test/Black Soil/Black_12.jpg,Black Soil,9a789346b10aab7c78275c6966580a21860fdf6fc68e13719c70c25782aa7b6b
+UF005,faisal,test/Black Soil/Black_13.jpg,Black Soil,3ac8f600e390fa4a5b84f82278639f3e2f3e41ba37531646c6fd396fa2a4b50a
+UF006,faisal,test/Black Soil/Black_16.jpg,Black Soil,e58e65b73a639ec57bb4f21b46285ed3502efe4fa5cdf6f5a8aff5250dbaf2f1
+UF007,faisal,test/Black Soil/Black_17.jpg,Black Soil,fc8eac0ee560dd476e5febd20f75776e90c9cb2c0d7ac246085dd9fc3c9dec39
+UF008,faisal,test/Black Soil/Black_18.jpg,Black Soil,d3c884aa04c2ac6e18f55dd223ca43b0ca06a77a575f1d71e9ed1b7b1c0a8f67
+UF009,faisal,test/Black Soil/Black_19.jpg,Black Soil,cc46b338a81a67126e7d1e1eb08ede291bb4978f01c403b73e190cecc78893bb
+UF010,faisal,test/Black Soil/Black_21.jpg,Black Soil,490c112cd0293ebbbf2404d13737674a5182f425bbd6bbee5755aac9047c6d6d
+UF011,faisal,test/Black Soil/Black_22.jpg,Black Soil,fff286d0fb86326eed30ebb624743b666d02c6b96f7e067fd4fe0ef18f02305a
+UF012,faisal,test/Black Soil/Black_23.jpg,Black Soil,f1f23f487a9e25c17128898ff9f8bacabb2d03bab0400240a74267d0fde18b26
+UF013,faisal,test/Black Soil/Black_24.jpg,Black Soil,86bdbf64be7385e5637a4f6742f02ffa2e14552b156a251ae16ebbb9abbd27dc
+UF014,faisal,test/Black Soil/Black_25.jpg,Black Soil,9b55154f310f003d232a7f076ba680bb6469999640fe6faee65a9aa811900591
+UF015,faisal,test/Black Soil/Black_26.jpg,Black Soil,2f17d9ccab8a28b29d881ee5f4f90922cb0650a8099ad565602d7853f73753c5
+UF016,faisal,test/Black Soil/Black_27.jpg,Black Soil,da31cb596fc34293c259cb6b101f5afece90f1994bf933f9b1286247f4008e5b
+UF017,faisal,test/Black Soil/Black_28.jpg,Black Soil,9a097e1b39babed2a2d26b77d7b0917c597f41c2c15b1dc4b8dd0a3f3be9eae0
+UF018,faisal,test/Black Soil/Black_29.jpg,Black Soil,586a67a430294c482f72135829c5f7a6ce29864f062845f0617b6180d7bd7850
+UF019,faisal,test/Black Soil/Black_30.jpg,Black Soil,1520ee0cb29cb6348cbf37d76afb54f59075e3b2e43cf81995fdd4903ab65be7
+UF020,faisal,test/Black Soil/Black_31.jpg,Black Soil,d283c70d116161404597e2dd726e9a7225580b4a992542952b4044849b173142
+UF021,faisal,test/Black Soil/Black_32.jpg,Black Soil,2088703c0d18bb83153ca035fa50a706b33da2bec870b2058752eed7e83e3266
+UF022,faisal,test/Black Soil/Black_33.jpg,Black Soil,78a0beda778929ccf89e4fa4daddef460ada89b78a5c59e9d603597d6023e993
+UF023,faisal,test/Black Soil/Black_35.jpg,Black Soil,027c1b2ae3b4436b8d7d8e055d5886827c37776100b33bed23c08f5c7aa36484
+UF024,faisal,test/Black Soil/Black_37.jpg,Black Soil,b67551d0cf42e6a74d5b1fa17b3a81e3632aabb4adecb377fb9ea8ef6ffa5897
+UF025,faisal,test/Black Soil/Black_5.jpg,Black Soil,c0c346fccc1de4e27f31aef9a4185b6b712af864e94128e7103bbe24f2ab0a93
+UF026,faisal,test/Black Soil/Black_6.jpg,Black Soil,084f7100d03c6ccdd2b4d91ef0d49510b57222f046a0acf10720750a60695f36
+UF027,faisal,test/Black Soil/Black_7.jpg,Black Soil,11cb1fd41c13e702ca24d4c9658a4a5a1f06ae539d21cf51e682a7323881092c
+UF028,faisal,test/Black Soil/Black_8.jpg,Black Soil,3d905bfa4a672a7ebc95af95efc05c5175f6453f2970fce5054b9993f9811618
+UF029,faisal,test/Black Soil/Black_9.jpg,Black Soil,2e6be3595d08ecdcf1d9bfcb7f8e006e1b4ec5d3b6c54b44d9bcfb85d9137009
+UF030,faisal,test/Black Soil/Copy of images397(1).jpg,Black Soil,5a9080affd11187d0637819c92563362f83294bfd87d02998b56dc10febd5bb6
+UF031,faisal,test/Black Soil/Copy of images398(1).jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UF032,faisal,test/Black Soil/Copy of images398.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UF033,faisal,test/Black Soil/Copy of images399.jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11
+UF034,faisal,test/Black Soil/Copy of images410(1).jpg,Black Soil,e6045b6485011d2c7197ce783a5231bcf3619609bd9c2b4352989e25f563a3c4
+UF035,faisal,test/Black Soil/Copy of images413(1).jpg,Black Soil,1e26d6198f5b272a3d83b59ba967e777cd9dc5e4456da59ccaa688a56fdc6f83
+UF036,faisal,test/Black Soil/Copy of images414(1).jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41
+UF037,faisal,test/Black Soil/Copy of images414.jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41
+UF038,faisal,test/Black Soil/Copy of images425(1).jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d
+UF039,faisal,test/Black Soil/Copy of images425.jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d
+UF040,faisal,test/Black Soil/Copy of images427(1).jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39
+UF041,faisal,test/Black Soil/Copy of images427.jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39
+UF042,faisal,test/Black Soil/Copy of images428(1).jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda
+UF043,faisal,test/Black Soil/Copy of images428.jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda
+UF044,faisal,test/Black Soil/Copy of images429(1).jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300
+UF045,faisal,test/Black Soil/Copy of images429.jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300
+UF046,faisal,test/Black Soil/Copy of images430.jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1
+UF047,faisal,test/Black Soil/Copy of images431(1).jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2
+UF048,faisal,test/Black Soil/Copy of images431.jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2
+UF049,faisal,test/Black Soil/Copy of images432(1).jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4
+UF050,faisal,test/Black Soil/Copy of images432.jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4
+UF051,faisal,test/Black Soil/Copy of images433.jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376
+UF052,faisal,test/Black Soil/Copy of images434.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd
+UF053,faisal,test/Black Soil/Copy of images435(1).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UF054,faisal,test/Black Soil/images393.jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796
+UF055,faisal,test/Black Soil/images395.jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3
+UF056,faisal,test/Black Soil/images396.jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125
+UF057,faisal,test/Black Soil/images398.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d
+UF058,faisal,test/Black Soil/images399.jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11
+UF059,faisal,test/Black Soil/images400.jpg,Black Soil,cefbba302e61575b5dc302b22d2a1b82c6aaa3eaa70a49255e26e4b509bda987
+UF060,faisal,test/Black Soil/images401.jpg,Black Soil,9e899dc6927f39d1910d1968e2de9425b884437475d5102c4190e6fdd79c5220
+UF061,faisal,test/Black Soil/images403.jpg,Black Soil,92db2b934345fc770304645d38c8f13030cb98c9838d523933cabcee1c3e9011
+UF062,faisal,test/Black Soil/images404.jpg,Black Soil,bfbd9068944d5d415f62de9bc80d31dae2b14b1b0338bf886800dea0293d0f3d
+UF063,faisal,test/Black Soil/images430.jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1
+UF064,faisal,test/Black Soil/images433.jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376
+UF065,faisal,test/Black Soil/images434.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd
+UF066,faisal,test/Black Soil/indian-soils-6.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de
+UF067,faisal,train_data/Black Soil/Black_38.jpg,Black Soil,e59b9333a3bef4a94ae42d8765faaad2ab3173d6c2d0f8c9431c1fca7fc6b699
+UF068,faisal,train_data/Black Soil/Black_40.jpg,Black Soil,6d99632b562d1e7b8e529d71611bc5617a08cdec60c49794aaff80c0fc0132dd
+UF069,faisal,train_data/Black Soil/Black_41.jpg,Black Soil,e3acf74cc1cebc9002df4e78146c3b9c14d8172f4b50d264d3ddcc32b1f1565a
+UF070,faisal,train_data/Black Soil/Black_42.jpg,Black Soil,9f84163510dfad94248e86ebfc6194a23a24e764862097303a0a309f52bfc79e
+UF071,faisal,train_data/Black Soil/Black_43.jpg,Black Soil,2e6fdb7fd0532f0e4c451079bc80cc26423eb34ac788d9096464e1b37c6ef5ff
+UF072,faisal,train_data/Black Soil/Black_44.jpg,Black Soil,bb5fc88d1a9f40bc1825ba4a31582e7a8888e487a5ef9bc91d26d4469e04e3b1
+UF073,faisal,train_data/Black Soil/Black_45.jpg,Black Soil,1cb83dbd0e9144a34948bcafbe3dc2ca55fdf38541ca0e890b6e87b1c1f75abc
+UF074,faisal,train_data/Black Soil/Black_46.jpg,Black Soil,49a143ac69c898f4f494955c450cb00113b739fbfaa1e79053f94f4888bd6bd3
+UF075,faisal,train_data/Black Soil/Black_47.jpg,Black Soil,ec08606a611eeb36ee32ae32bb82e39018758c641ba978b34bf4bafd76cd4739
+UF076,faisal,train_data/Black Soil/Copy of Copy of images435(1).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UF077,faisal,train_data/Black Soil/Copy of Copy of images436.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UF078,faisal,train_data/Black Soil/Copy of Sample4.30.jpg,Black Soil,86c93ccea91d44a45f303c94d5a0eafe83313d5b2059c3aadc98bfce388019a8
+UF079,faisal,train_data/Black Soil/Copy of Sample7.0.jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562
+UF080,faisal,train_data/Black Soil/Copy of Sample7.30.jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a
+UF081,faisal,train_data/Black Soil/Copy of images267(1).jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec
+UF082,faisal,train_data/Black Soil/Copy of images337(1).jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91
+UF083,faisal,train_data/Black Soil/Copy of images347(1).jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663
+UF084,faisal,train_data/Black Soil/Copy of images347.jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663
+UF085,faisal,train_data/Black Soil/Copy of images350.jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c
+UF086,faisal,train_data/Black Soil/Copy of images375(1).jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344
+UF087,faisal,train_data/Black Soil/Copy of images391.jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173
+UF088,faisal,train_data/Black Soil/Copy of images394(1).jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86
+UF089,faisal,train_data/Black Soil/Copy of images394.jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86
+UF090,faisal,train_data/Black Soil/Copy of images395(1).jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3
+UF091,faisal,train_data/Black Soil/Copy of images435.jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9
+UF092,faisal,train_data/Black Soil/Copy of images436(1).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UF093,faisal,train_data/Black Soil/Copy of images436.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6
+UF094,faisal,train_data/Black Soil/Copy of images437(1).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UF095,faisal,train_data/Black Soil/Copy of images437.jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09
+UF096,faisal,train_data/Black Soil/Copy of indian-soils-6.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de
+UF097,faisal,train_data/Black Soil/Copy of kalimitti2.jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa
+UF098,faisal,train_data/Black Soil/black-earth-background-natural-soil-260nw-2068346966.jpg,Black Soil,e8e93f3d99c35a89e9d5f60cf2782ed389d9b10d946632482be491e81a1943a5
+UF099,faisal,train_data/Black Soil/black-ground-background-close-260nw-184414499.jpg,Black Soil,8a810b0506cd037d2f977c604848f2555114f93ac00828a248d162adcf1c9c97
+UF100,faisal,train_data/Black Soil/black-land-plant-background-top-260nw-1689095212.jpg,Black Soil,a30d985d48be7dd613b69dad3e7e5da55f7e3a8634f72d1ce5f5791be7610070
+UF101,faisal,train_data/Black Soil/black-land-plant-background-top-260nw-1690801567.jpg,Black Soil,a7739803f48516c0cfeffa188a7af03c5f25c1829f300277330e40c0c2daed14
+UF102,faisal,train_data/Black Soil/black-land-plant-background-top-260nw-1693525414.jpg,Black Soil,a253314c373aee94c8be0dd9c07c604ac0a0db288736026c0d1d75fe008468c1
+UF103,faisal,train_data/Black Soil/black-land-plant-background-top-260nw-1715884504.jpg,Black Soil,d82b04adfc880ed47e27e667268dda19fa69b9e2b5d4f24c76e6e90a90ed33db
+UF104,faisal,train_data/Black Soil/black-land-plant-background-top-260nw-1846519978.jpg,Black Soil,a365af4c4173b0f43b29278490179bb85cbe2bf0e6fedf3758e65f707678985c
+UF105,faisal,train_data/Black Soil/black-land-plant-background-top-260nw-1927364714.jpg,Black Soil,6882d2857c6c50b1dc6f0a9c9b66bbb788ca70934162614c611164022acb82bb
+UF106,faisal,train_data/Black Soil/black-land-plant-background-top-260nw-1932861188.jpg,Black Soil,43e5a6ebea5f63e61dd84bb066d5aeb2a0e93a0682fea699777173dd8d83002f
+UF107,faisal,train_data/Black Soil/black-land-plant-isolated-on-260nw-1724620477.jpg,Black Soil,f61a7715ddc85f5c4bfc7406644a65cf3451dcf4184f48c79335395f3165546a
+UF108,faisal,train_data/Black Soil/black-land-plant-isolated-on-260nw-1931330783.jpg,Black Soil,52bd26516864287f6db5cbfafb37b64043878fb6dcba9d2a481e3c70665c54f9
+UF109,faisal,train_data/Black Soil/black-sand-beach-macro-photography-260nw-1598238682.jpg,Black Soil,ef0ba0b2f90580a01b76c26cfa2d23b63a45ad3a991e5f7ed65c81b93289eabe
+UF110,faisal,train_data/Black Soil/black-sand-texture-dark-soil-260nw-430890610.jpg,Black Soil,b24a04034dbdd4f95d4b104c16bc155a9370cfdf7ba386652e9f152e86edeec8
+UF111,faisal,train_data/Black Soil/black-soil-close-up-agriculture-260nw-1167313222.jpg,Black Soil,02510aa2011d6c4fea0977d81d101a68305fad8f5643cdb5543fd12f18935850
+UF112,faisal,train_data/Black Soil/black-soil-plowed-field-earth-260nw-796045561.jpg,Black Soil,f385cc19957744222f8a036913ac817c4bd65935c4f90af88d9483d0d88d5381
+UF113,faisal,train_data/Black Soil/black-soil-texture-260nw-79173829.jpg,Black Soil,56eeff7ca799a9c96f181e1b92e3fbb11cb5c265904e3d62caae28d6698179fb
+UF114,faisal,train_data/Black Soil/black-soil-texture-background-260nw-298884596.jpg,Black Soil,cc41f5e5e24f345ef79a26f4d71526762bd39bb574e5ad6409a0ec05ae8d8e45
+UF115,faisal,train_data/Black Soil/black-soil-texture-background-gardening-ideas-idea-planting-gardeners-171739558.jpg,Black Soil,5935fe09008c28e5a9e6ed108ca48d1322355e6a19096b905367fc1dc78151dd
+UF116,faisal,train_data/Black Soil/brown-soil-texture-background-cultivated-260nw-1898667757.jpg,Black Soil,179cf4c89cb05d903173981d834c91f6b1338c95db00e0dbf9a992a5b1b93448
+UF117,faisal,train_data/Black Soil/clean-soil-cultivation-potting-peat-260nw-1526246774.jpg,Black Soil,08bf9bd216931f6ba9437cb60e310aaf763de4aeb198bdb6c78d32d4d9f1dad5
+UF118,faisal,train_data/Black Soil/close-black-soil-background-pattern-260nw-371224735.jpg,Black Soil,af6976b544e0e4513a497b0473a2c33a3d7e139ef9dc172ad27c68a2c6698dc8
+UF119,faisal,train_data/Black Soil/closeup-black-color-soil-texture-260nw-570892720.jpg,Black Soil,e50b2b76950fb06e068eb41c3a084a0522197fae86f61e4414382963f30c9a9f
+UF120,faisal,train_data/Black Soil/closeup-plowed-field-fertile-black-260nw-1831062274.jpg,Black Soil,2e3c3fb34a20fad021a046f462847773d3d896e5c8b59eb54330ba5b6a81be32
+UF121,faisal,train_data/Black Soil/closeup-plowed-field-fertile-black-600w-1831062274.jpg,Black Soil,95b8d98ad322605db2a1719dc81fd19f35e052dda0857c15f03d37730601e0c3
+UF122,faisal,train_data/Black Soil/cotton-black-soil-farm-india-260nw-1761431900.jpg,Black Soil,53766d8fb822b2ad4ad5493c32e422635cf8e7c4325fa9dc505a41b272dab074
+UF123,faisal,train_data/Black Soil/d-field-indian-farm-full-of-organic-soil-in-which-sowing-has-been-1760541305.jpg,Black Soil,e83dfd7d446a5974b00b56a1fcb6e24450a676352d88778d1d3992b47252e7c6
+UF124,faisal,train_data/Black Soil/dark-black-soil-texture-background-260nw-2203815427.jpg,Black Soil,f858440ac299fe39d122d4deb01e6068e49b14889f569a588fdc0595759aa582
+UF125,faisal,train_data/Black Soil/dark-black-soil-texture-blackground-260nw-1140149915.jpg,Black Soil,01b852e4959e9b0fad6fd41ca169d55115e0c208485b8d1ea8162722fa754ad9
+UF126,faisal,train_data/Black Soil/depositphotos_113297290-stock-photo-black-soil-texture.jpg,Black Soil,5f95018709ccca5f22933762c67364d119dc459bf6240cd0873012752c3b10b4
+UF127,faisal,train_data/Black Soil/fertil-soil-background-texture-close-260nw-613800197.jpg,Black Soil,5f9a7e97c5490a7fccb8fb4703af84c623cc4c48f1a9b24cc06fbd96002d367d
+UF128,faisal,train_data/Black Soil/footprint-on-ground-soil-green-260nw-1989753302.jpg,Black Soil,9f236f01548dcc5fd0488c6c09a57b64f982509586cff3a14b8d55b0e61d33a3
+UF129,faisal,train_data/Black Soil/fresh-green-sprouts-maize-spring-260nw-640948591.jpg,Black Soil,6525c624abf06559e7dc28978a2d41f6baa2b4acc385fc11ea1f387423b5b1a6
+UF130,faisal,train_data/Black Soil/fresh-soil-gardening-background-top-260nw-1471704209.jpg,Black Soil,45217eac7cd09e3f2390727cae3c29015f0365b00c86c3386d3478b761bd48d6
+UF131,faisal,train_data/Black Soil/ginkgo-leaf-on-ground-black-260nw-380461555.jpg,Black Soil,4e08da0ecda1c5bb3f61767a7839a398e920928a704ee4fb8025490e47049a84
+UF132,faisal,train_data/Black Soil/images258.jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212
+UF133,faisal,train_data/Black Soil/images267.jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec
+UF134,faisal,train_data/Black Soil/images363.jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d
+UF135,faisal,train_data/Black Soil/images365.jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2
+UF136,faisal,train_data/Black Soil/images371.jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800
+UF137,faisal,train_data/Black Soil/images375.jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344
+UF138,faisal,train_data/Black Soil/images386.jpg,Black Soil,032d6b4dadf6ec3e2afb5c9b5ded51cc2db95620e9dbf00550d9b5a013ca04f8
+UF139,faisal,train_data/Black Soil/images391.jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173
+UF140,faisal,train_data/Black Soil/images392.jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf
+UF141,faisal,train_data/Black Soil/peat-moss-isolaetd-on-white-260nw-1935587986.jpg,Black Soil,6cf1cc7afadeb7efcd6b859cd5d76d8783959dd95375385e0be3edefbdd6a16f
+UF142,faisal,train_data/Black Soil/selective-focus-on-little-seedling-260nw-390382129.jpg,Black Soil,f0840521576ebc04ee3c49888d103a8153e13038dc953c24ef3487efafd6b777
+UF143,faisal,train_data/Black Soil/single-young-plant-emerging-black-260nw-389823625.jpg,Black Soil,17a2c868bf28cc1cae9809a5d0bc1eb60606fcbcf7fb6221f0954b295e89ec53
+UF144,faisal,train_data/Black Soil/soil-260nw-41206792.jpg,Black Soil,a854e2534663fe8974789bfb820c7920e7ea72bf2d83ee63b8b5f351f354e645
+UF145,faisal,train_data/Black Soil/soil-background-260nw-157471400.jpg,Black Soil,f4256fdd0d60e9411282b45ea4f50c8e5cb191662f8ee651976be75bfbddfc16
+UF146,faisal,train_data/Black Soil/soil-surface-background-260nw-141203386.jpg,Black Soil,831f2d6a24028b38f3b2ceb6749038ca2947b613e5e197c5bd1f2e1894bd8951
+UF147,faisal,train_data/Black Soil/soil-texture-background-260nw-1065530900.jpg,Black Soil,69e3d2e5dbd99d2f2bb41682d2494400fff28fcb71063ab2301c0d504c5ce31a
+UF148,faisal,train_data/Black Soil/soil-texture-background-fertile-planting-260nw-1903239241.jpg,Black Soil,b477291bfdb37ff200f172364f5bde1ff6cd57be126438702a65e9307892ddf4
+UF149,faisal,train_data/Black Soil/soil-texture-background-seen-above-260nw-1345246001.jpg,Black Soil,ae3fc08d2f6f0ec00984e793944a434a1ef4fcc585f5a22b7cce73a322551fb7
+UF150,faisal,train_data/Black Soil/textured-fertile-soil-background-gardening-260nw-1411995191.jpg,Black Soil,0f8147ed1f21cb55474efdea99df8d6b300341bb3c1c38c14544bdba2c99c082
+UF151,faisal,train_data/Black Soil/textured-fertile-soil-background-gardening-260nw-1413270422.jpg,Black Soil,65bb20a99b42bf751acb3d581b61f05407290bbc2e53b5d22203cf83cdd7ebe6
+UF152,faisal,train_data/Black Soil/top-view-closeup-organic-black-260nw-1730742160.jpg,Black Soil,487d8f4982a56da984c2bb7a7b63d0f2ddda3358c8525cff00956baadd59e98d
+UF153,faisal,train_data/Black Soil/usually-growth-plant-contained-within-260nw-1761444233.jpg,Black Soil,7cb1ee5bcd4b0e8aa2ede637dd78f8c9b8228b2f5de91717dbe61190dea4d647
+UF154,faisal,train_data/Black Soil/usually-growth-plant-contained-within-600w-1761444233.jpg,Black Soil,40e67750abbc2c635ebfccfda4fc5210c22db29c0e5555952d8e2b72a0bd041e
+US001,sahda,Jenis Tanah/06-Laterit/laterit-001.jpg,Laterite Soil,ddb38988511cc800383b66c8f22a4b919c79ce7d362d3c3a25f94b75645dcb8d
+US002,sahda,Jenis Tanah/06-Laterit/laterit-002.jpg,Laterite Soil,bb71ccd6d83ffaba78bddce46b7381240eccc0486ed7934daa4f02dfbab0243e
+US003,sahda,Jenis Tanah/06-Laterit/laterit-003.jpg,Laterite Soil,bb55d5ec78940332478a5c08d452a561045f656c40da4b1b52ea6dbf7d0e86a0
+US004,sahda,Jenis Tanah/06-Laterit/laterit-004.jpg,Laterite Soil,af22d9240d28107b61ed4fb325871112a6e206493cad2e1465543226802d95e6
+US005,sahda,Jenis Tanah/06-Laterit/laterit-005.jpg,Laterite Soil,f67ec062484ab091498cfecc38048f0d5eb7ee6a9f297f8630dbef6c39d4cf0b
+US006,sahda,Jenis Tanah/06-Laterit/laterit-006.jpg,Laterite Soil,aacacae12221e1804b11cc728d9773f36b6aea3a68c05e291b15ed9f21e0cbd0
+US007,sahda,Jenis Tanah/06-Laterit/laterit-007.jpg,Laterite Soil,670697ebb870c56422efc3ff0c957b3067f2009d92f31127094a07787e884b1d
+US008,sahda,Jenis Tanah/06-Laterit/laterit-008.jpg,Laterite Soil,59e6f3e569dc28f18b6942e663c90132601da429663bae44009be8b0e3637bcb
+US009,sahda,Jenis Tanah/06-Laterit/laterit-009.jpg,Laterite Soil,ce8297d9dde01eac0784c4468f809ad79bc701940b55f9845324fc9748685f56
+US010,sahda,Jenis Tanah/06-Laterit/laterit-010.jpg,Laterite Soil,48b05f7625e993e237500767a214d868b6b71819694825e482c1d6d380e1c73c
+US011,sahda,Jenis Tanah/06-Laterit/laterit-011.jpg,Laterite Soil,8adbf3ba9097154faef825204820f23edf904563377a135d2402ae898dc5772c
+US012,sahda,Jenis Tanah/06-Laterit/laterit-012.jpg,Laterite Soil,a2f1e26af6c9dbcf1ba11d9bcf8045480c66e9725890341213710599ce8bf54d
+US013,sahda,Jenis Tanah/06-Laterit/laterit-013.jpg,Laterite Soil,bd79caa9ead2a16187d388154bc4ef855b07926332d41c1b98ba4baa52ccbae3
+US014,sahda,Jenis Tanah/06-Laterit/laterit-014.jpg,Laterite Soil,7db6441433ad1e17edbbd3f04c564ffec2444e34eb5031a0b01e08a9dcf970a7
+US015,sahda,Jenis Tanah/06-Laterit/laterit-015.jpg,Laterite Soil,f3302e899849480d424bd3264b879a13afe138aed579410630874cca96cbc6fb
+US016,sahda,Jenis Tanah/06-Laterit/laterit-016.jpg,Laterite Soil,8e8aeabb34d8d101bd4a9624aa5d5fbcd165500eb254e5fb2a4cd9a28d3bf774
+US017,sahda,Jenis Tanah/06-Laterit/laterit-017.jpg,Laterite Soil,975593005e7f71bd82b37963ebe0feb9edb400bdff3c6b100a514b09e31f22f4
+US018,sahda,Jenis Tanah/06-Laterit/laterit-018.jpg,Laterite Soil,a91e7cae8cb8dc7588145a9906d986bba66ef6c9a2e9a90d86f214ddc0d5c80d
+US019,sahda,Jenis Tanah/06-Laterit/laterit-019.jpg,Laterite Soil,712e650464bcb11636ba936688f9beef3c6e62355f1e84e1ef03ce000a9804d2
+US020,sahda,Jenis Tanah/06-Laterit/laterit-020.jpg,Laterite Soil,73775da9ffcb8b0a1f16b1df9ec0eab093313dcc843087fe6c947c597a42aa14
+US021,sahda,Jenis Tanah/06-Laterit/laterit-021.jpg,Laterite Soil,723cee9935408bbe69397695f4e02efe6ea3676615a88572c119619ca940a024
+US022,sahda,Jenis Tanah/06-Laterit/laterit-022.jpg,Laterite Soil,0cec9d1fb36b70641c8301f01ede108879c89af02f3a3bd13e6f7542189b7368
+US023,sahda,Jenis Tanah/06-Laterit/laterit-023.jpg,Laterite Soil,219bc3069dba9648669104724c3663e8d4f294d225bc732c5e338fba37d024a6
+US024,sahda,Jenis Tanah/06-Laterit/laterit-024.jpg,Laterite Soil,86efec169cecdd932626a2ec425e2dc3e1111f7bddd39a47892f0d5956f41a6d
+US025,sahda,Jenis Tanah/06-Laterit/laterit-025.jpg,Laterite Soil,5f7c3862fe1bedd3348813b5c3e7a6d63698cc6759ef219228a84411f13cf246
+US026,sahda,Jenis Tanah/06-Laterit/laterit-026.jpg,Laterite Soil,18224a0318a8ef3c3383ffa0c33c7ffeea2e2a57a8a1449abd7f2fdec0ecf636
+US027,sahda,Jenis Tanah/06-Laterit/laterit-027.jpg,Laterite Soil,3afcb44130b1314b6f634cdf09d325f1308dac58ee0250bbc196d2e5fa264928
+US028,sahda,Jenis Tanah/06-Laterit/laterit-028.jpg,Laterite Soil,392c0bbfb3ec9efa7f0d8038f6a0ec8e890c859f244e8e2f9c1446b95b75a4e0
+US029,sahda,Jenis Tanah/06-Laterit/laterit-029.jpg,Laterite Soil,3cdf06c921b6403dd6cb97eb69a7f16b99eb5d7a9c2c5710f45df04fd62a5637
+US030,sahda,Jenis Tanah/06-Laterit/laterit-030.jpg,Laterite Soil,1d257ff218c5941e964f117f8119187c4e65a6db732c3e4e9d1deeba1bcff53f
+US031,sahda,Jenis Tanah/06-Laterit/laterit-031.jpg,Laterite Soil,bf146c8be7716935da8683639b3d25a798d8638ff3a176d0650a358fb6dda5cb
+US032,sahda,Jenis Tanah/06-Laterit/laterit-032.jpg,Laterite Soil,c3996ee8eed0f52f0387c886ac9d0b496b36978426ff9ee8ec261925ad2a2461
+US033,sahda,Jenis Tanah/06-Laterit/laterit-033.jpg,Laterite Soil,ed70cf9806b6e9141a5c0c8288d40c54df9eec431ec969d8af45ee5f9a7da051
+US034,sahda,Jenis Tanah/06-Laterit/laterit-034.jpg,Laterite Soil,32a7d8cc32500a67db3aa3b00000782520f3ba3b4e721c68e01b258561b06658
+US035,sahda,Jenis Tanah/06-Laterit/laterit-035.jpg,Laterite Soil,fa4114a0fea7869a30b2b39a1e5ed123359b4fc4f8ebf00ad209612dabbea2cd
+US036,sahda,Jenis Tanah/06-Laterit/laterit-036.jpg,Laterite Soil,a71c3bf9dc103d3f36deedcda676f487ae060591dd28c6feb5edd5d6b7242f16
+US037,sahda,Jenis Tanah/06-Laterit/laterit-037.jpg,Laterite Soil,d10d85c6d07c255b6cd1abccc9de5ee3d2e6b7e5a7171cb0a82955e3d27ad497
+US038,sahda,Jenis Tanah/06-Laterit/laterit-038.jpg,Laterite Soil,ded638667e7d864416823cda320d9e979b683ec1d71535efbaecb284ffce44f8
+US039,sahda,Jenis Tanah/06-Laterit/laterit-039.jpg,Laterite Soil,186f74beaedaed47a384f737baf3a159a67d45d2d99a17722053f54fbadc6427
+US040,sahda,Jenis Tanah/06-Laterit/laterit-040.jpg,Laterite Soil,dc7ca9606a55da67fa4cbfc5df7e5bbad93b4cd36d630cda1e5d48b09ac93092
+US041,sahda,Jenis Tanah/06-Laterit/laterit-041.jpg,Laterite Soil,535bd92cbb10b78f7377f8e926edee5338b6326019fd7870020e2859b6a7d26f
+US042,sahda,Jenis Tanah/06-Laterit/laterit-042.jpg,Laterite Soil,b71aed88052a445319a5bf525ebfcce5c101b58e00e52b2e49493667748cea67
+US043,sahda,Jenis Tanah/06-Laterit/laterit-043.jpg,Laterite Soil,886bcec8bb3f722f659bedb5658ffec30c279e343d6c380ffc50fe56a49c8abd
+US044,sahda,Jenis Tanah/06-Laterit/laterit-044.jpg,Laterite Soil,da6427faeede8569d5abac9f9f1fa196c80d628a0147d62cce064cf6cca32adb
+US045,sahda,Jenis Tanah/06-Laterit/laterit-045.jpg,Laterite Soil,e2e25f0aa85e90b2f7f25f2f6c4ccad6d669f91648e2ac1f3805f26390485231
+US046,sahda,Jenis Tanah/06-Laterit/laterit-046.jpg,Laterite Soil,5dae61a8154dbce91e439d57ce9c39c37082aab5391ddc5d99c4a1a801cae5a6
+US047,sahda,Jenis Tanah/06-Laterit/laterit-047.jpg,Laterite Soil,9bed5bdcb634026628965c8c818a1a86a8860b55e3ff2574acb430e4d839c0f9
+US048,sahda,Jenis Tanah/06-Laterit/laterit-048.jpg,Laterite Soil,4ea15efd2646a8ad25dedf5ba2278135605fac1f31ba2364d17e1e750e2118a8
+US049,sahda,Jenis Tanah/06-Laterit/laterit-049.jpg,Laterite Soil,11ecbdab40cd809e1e6652be77b397730ddcac2f4a8562ad1c38a9477b1be89f
+US050,sahda,Jenis Tanah/06-Laterit/laterit-050.jpg,Laterite Soil,378f200fc6b0f63b50d1acdf84ab9235942b8bb332b9d9e44bdc2bfd6f902484
+US051,sahda,Jenis Tanah/06-Laterit/laterit-051.jpg,Laterite Soil,71399c5a9ff36312912bd90e4b23637f8ca35c316808f7c9e43f8914cef70fb1
+US052,sahda,Jenis Tanah/06-Laterit/laterit-052.jpg,Laterite Soil,fa53b95acbd783fa2e15ab470cc7247e4eeae08695f39afd085db457c8f273ed
+US053,sahda,Jenis Tanah/06-Laterit/laterit-053.jpg,Laterite Soil,b311fd2a47ee5d97a0a85d942171322bd90ff592a87d0d444f31fdb2fab629cd
+US054,sahda,Jenis Tanah/06-Laterit/laterit-054.jpg,Laterite Soil,cab0108d16bf13e9572a10b5487f63375de34a081265fb59dc02c1fb3fc94651
+US055,sahda,Jenis Tanah/06-Laterit/laterit-055.jpg,Laterite Soil,de838bd4d30cba476781290d3ca1e1a41ff19055631fcb45410e7d6865cf99c7
+US056,sahda,Jenis Tanah/06-Laterit/laterit-056.jpg,Laterite Soil,4a2ab7cc53abba093b6d4254be26fefe728879bc2cfe84798bba53f6e61a6f7c
+US057,sahda,Jenis Tanah/06-Laterit/laterit-057.jpg,Laterite Soil,869e5c5ee60977c7f6b61dfd1981e59d4c53011c8dc32166fde3fa25d1719035
+US058,sahda,Jenis Tanah/06-Laterit/laterit-058.jpg,Laterite Soil,3aaac42c20c634207266bbf4fdf2a87494b3508ea8e8a10b0e078ba8d1b2fc9f
+US059,sahda,Jenis Tanah/06-Laterit/laterit-059.jpg,Laterite Soil,7a5f30ea57169a38cb0a5f182d2027744f2979f7b40d289bf64bb64f2168d67f
+US060,sahda,Jenis Tanah/06-Laterit/laterit-060.jpg,Laterite Soil,caadce9d93502e449f6432b2cdc37caa46ebc1f687f77b59b00ea6f23b4719e3
+US061,sahda,Jenis Tanah/06-Laterit/laterit-061.jpg,Laterite Soil,e09fdc44598b460d9b88fc674f593d057466eb2fe167d434b6ed1dd544730b1b
+US062,sahda,Jenis Tanah/06-Laterit/laterit-062.jpg,Laterite Soil,7e8b355252802081aab5bc13ec2d3e1534f79c6c3b8223d2b928385d208427e2
+US063,sahda,Jenis Tanah/06-Laterit/laterit-063.jpg,Laterite Soil,30681c0b96e5659d445506f86a2dbbab7e4009aa00b6b281d2dd55f3eeb39c32
+US064,sahda,Jenis Tanah/06-Laterit/laterit-064.jpg,Laterite Soil,fd427d6282a21bfdd911683a4b1a61fee4f143688d0a3b266cf6e361c744eb64
+US065,sahda,Jenis Tanah/06-Laterit/laterit-065.jpg,Laterite Soil,f96eca364a1e291ca8b9d682b2543256e1f9d163bde714eb81c41d9c4f346370
+US066,sahda,Jenis Tanah/06-Laterit/laterit-066.jpg,Laterite Soil,81b2024b5ea278eec5cf8c682f071e097e203e53782dfe177f1bff797093edc9
+US067,sahda,Jenis Tanah/06-Laterit/laterit-067.jpg,Laterite Soil,576967327affce6b2edb7772b95331d41fa3b841fec9957918a721b8c893ff4a
+US068,sahda,Jenis Tanah/06-Laterit/laterit-068.jpg,Laterite Soil,d3fac58b4517bde37193737df7cb4a7db609a238db305ffa340d712cc69187ab
+US069,sahda,Jenis Tanah/06-Laterit/laterit-069.jpg,Laterite Soil,b704b7e1ac42bd6911f4a68d1d5be3ee978059e4074aeb72aaac8b1d7554ee9a
+US070,sahda,Jenis Tanah/06-Laterit/laterit-070.jpg,Laterite Soil,4b41185a479517a1ccf159b9c127df82e9107ab975627233dbee41f519451c31
+US071,sahda,Jenis Tanah/06-Laterit/laterit-071.jpg,Laterite Soil,86a94243e37ae06eda4e25eb5b0f19c45f84a99281ce6f8942a4cd5f260d50c0
+US072,sahda,Jenis Tanah/06-Laterit/laterit-072.jpg,Laterite Soil,4470688c5a616ba61c2350e2afd958ae7273c6807ce62391263b4a077bebf510
+US073,sahda,Jenis Tanah/06-Laterit/laterit-073.jpg,Laterite Soil,dc4de78cfda8b862cc522de624e6c265b33baa02c0f2b16cc2e13a1c072eb36b
+US074,sahda,Jenis Tanah/06-Laterit/laterit-074.jpg,Laterite Soil,d021bd79e69a50960a596b25dc081c0e9b24dc76aaf644b6712377210f946a14
+US075,sahda,Jenis Tanah/06-Laterit/laterit-075.jpg,Laterite Soil,fa905931773a4c72195d4b59b2fcdfe38eb587bb884955406375e22a4241127b
+US076,sahda,Jenis Tanah/06-Laterit/laterit-076.jpg,Laterite Soil,7134515a58f45be569f34f88ce1db1504dedb0c602f8dd8a622dd9d35a86c75e
+US077,sahda,Jenis Tanah/06-Laterit/laterit-077.jpg,Laterite Soil,52689ed56d5ce4a58516438b29f5f68a4bc36cd5f251001582bc8385f2f8324c
+US078,sahda,Jenis Tanah/06-Laterit/laterit-078.jpg,Laterite Soil,04b98c8d0233c6b65dcd1a02fe2e210fc34d11a1b084d8294542b2cd69ef76d0
+US079,sahda,Jenis Tanah/06-Laterit/laterit-079.jpg,Laterite Soil,344606a85956e66accf087135b5a4158face9283ddca4b413373408e505ed3af
+US080,sahda,Jenis Tanah/06-Laterit/laterit-080.jpg,Laterite Soil,2a9d3c431cedddd6528480ebdd18cd36333b88d5bd0f29531eac7a33b0ad5b4e
+US081,sahda,Jenis Tanah/06-Laterit/laterit-081.jpg,Laterite Soil,d6a7c2a8c0c3095fd9249ff7efb9694b27e126579beeaa34c0b12a08c159c2ea
+US082,sahda,Jenis Tanah/06-Laterit/laterit-082.jpg,Laterite Soil,d2be13baf55087e99652d93962b669e033db2bbb9c20a445eaccd6df69ed95b9
+US083,sahda,Jenis Tanah/06-Laterit/laterit-083.jpg,Laterite Soil,5ff3fd4636393f327f3eb2dcc3c3106c8eb460c3081b881eb728254413190f5c
+US084,sahda,Jenis Tanah/06-Laterit/laterit-084.jpg,Laterite Soil,7ad5b2ba7e98c71ba23cef63abefbc38f9987fb1944dee34bf29642bd2bbcd4f
+US085,sahda,Jenis Tanah/06-Laterit/laterit-085.jpg,Laterite Soil,c5abfd38e37322fcb3df9676097564d2f9d3cfdf3ef1a1d2d0a66c19e8e1c0bb
+US086,sahda,Jenis Tanah/06-Laterit/laterit-086.jpg,Laterite Soil,3c1b36a73684c5ec511a43eeb3459ad7e8a199522a824e8f43bda7013eb11ea2
+US087,sahda,Jenis Tanah/06-Laterit/laterit-087.jpg,Laterite Soil,388498218591391eae908d59adedfc5ace2749e9ac50eeb3a8ab51293a145126
+US088,sahda,Jenis Tanah/06-Laterit/laterit-088.jpg,Laterite Soil,f321c77c3e3502e5af0c0a0e9461b0dd3e0bf6778a0066d3f22dc415d054c47f
+US089,sahda,Jenis Tanah/06-Laterit/laterit-089.jpg,Laterite Soil,9e8df127c7e4d0e8d50ac659a5db788a3c59ccbd0690bd1190b52f810e5828b9
+US090,sahda,Jenis Tanah/06-Laterit/laterit-090.jpg,Laterite Soil,7637a5574387ca1cc4e0e58d40a8fcd99732a0f67a66adf82e14672f703a0006
+US091,sahda,Jenis Tanah/06-Laterit/laterit-091.jpg,Laterite Soil,d305ec450754f0b29933ac0def59e46fcfa483b262c271557b2a86d841aac104
+US092,sahda,Jenis Tanah/06-Laterit/laterit-092.jpg,Laterite Soil,257e8ebf6a4a2a4f39ac8dd89f3ea3d4bcff92f752be320808532a9e7b2f3722
+US093,sahda,Jenis Tanah/06-Laterit/laterit-093.jpg,Laterite Soil,3226dd4344a4a2ff403a97404497f2f3ac264dbfba17c7666b1d180e6a3dfaae
+US094,sahda,Jenis Tanah/06-Laterit/laterit-094.jpg,Laterite Soil,0bbc3f696676e0d13992aa732e3d218b9b05406566d62cd78354b57211fc9785
+US095,sahda,Jenis Tanah/06-Laterit/laterit-095.jpg,Laterite Soil,71646e15859269c89a3c7afd538f14efd29daa2ad0154de789edda1f6ae61957
+US096,sahda,Jenis Tanah/06-Laterit/laterit-096.jpg,Laterite Soil,add2e74ebf289aa65b01d5ea1563dc076bfd8a1944bdee93f4f5784da5c16450
+US097,sahda,Jenis Tanah/06-Laterit/laterit-097.jpg,Laterite Soil,ea6bf53e4c85abff1d67b766c2b1cd8f7e3c4c60a669024972e6bc6b0b0d46c8
+US098,sahda,Jenis Tanah/06-Laterit/laterit-098.jpg,Laterite Soil,8ee6cd1360fa489f9cbbf291920fb8f18ffac6c8281bcc26222f69a6c1f50bb3
+US099,sahda,Jenis Tanah/06-Laterit/laterit-099.jpg,Laterite Soil,25af28ce88115371133d0e8ac8f49da8cc0ce6d1396130fa3a1bcc9a54782ebd
+US100,sahda,Jenis Tanah/06-Laterit/laterit-100.jpg,Laterite Soil,802c9c8664f9b7585c58c1eff87c74552238aa07255ce59105af9d818271253c
+US101,sahda,Jenis Tanah/06-Laterit/laterit-101.jpg,Laterite Soil,c738b5517fe42e24e01d53e31c8e8db3926d83d46cd60d214646083a671a93b7
+US102,sahda,Jenis Tanah/06-Laterit/laterit-102.jpg,Laterite Soil,a9d2d2f1de8b26335da5d86d4bde684c8bdbb475f56d3cca12b62f028ad53713
+US103,sahda,Jenis Tanah/06-Laterit/laterit-103.jpg,Laterite Soil,a28c02be5a48b15a1256e6cc9884e84f04213e18298a3e4e3e1c995f294277e8
+US104,sahda,Jenis Tanah/06-Laterit/laterit-104.jpg,Laterite Soil,a7a703da24f58aae526c74fdb2695237e613bd636ec793660eb77655f133bf80
+US105,sahda,Jenis Tanah/06-Laterit/laterit-105.jpg,Laterite Soil,83a803f110482f85330843d366bc5760c4c7ca3c985e69b4d81d5d1bc3a0b6d5
+US106,sahda,Jenis Tanah/06-Laterit/laterit-106.jpg,Laterite Soil,45cdf5d22ce45bdd023d25d451651f7ac25287dd9c4fad7f45cb4f8cc7932cd5
+US107,sahda,Jenis Tanah/06-Laterit/laterit-107.jpg,Laterite Soil,60275ee0d68ac5546716bb16a2d6fd6dadcf5ebf29f6b4234622b70b6c037485
+US108,sahda,Jenis Tanah/06-Laterit/laterit-108.jpg,Laterite Soil,498129759b55134b5a5192501d2076165835da663f237a0a216d4519c13ac9b2
+US109,sahda,Jenis Tanah/06-Laterit/laterit-109.jpg,Laterite Soil,ab4dda77a6a6f77aa6004c5476128a2203b974fdd1f73c60edc7175cd171c266
+US110,sahda,Jenis Tanah/06-Laterit/laterit-110.jpg,Laterite Soil,4f78a675fc180d82071f301c6aa523a112024839e193188269e90e8d76535aa5
+UR001,mat,Soil Types/Laterite soil/laterite 1.png,Laterite Soil,cb36e887875d10cd4da38dc2633e03b7ffa8eb308657fa36d2c8677919eba86a
+UR002,mat,Soil Types/Laterite soil/laterite 10.png,Laterite Soil,ad957c70f15be9160bbcf4614ee552dac3e6dec33ee47f758b508bfd336ed171
+UR003,mat,Soil Types/Laterite soil/laterite 11.png,Laterite Soil,a32fb2c94532f38a40e1d9063e01823891b9c6b923edc8ae039b4039042b6f9a
+UR004,mat,Soil Types/Laterite soil/laterite 13.png,Laterite Soil,5596242821dbd07ea7a7e1865ab88af89650fdd8774a19982715c4538b37939a
+UR005,mat,Soil Types/Laterite soil/laterite 14.png,Laterite Soil,fc25e0af18a3ff405d914d0a24e6871abb8e8484376beff5fcace955e6c447c4
+UR006,mat,Soil Types/Laterite soil/laterite 15.png,Laterite Soil,15e319e1d48ec0af6ba13f72341c1805825115d5108e7c8871b66f979dbb7762
+UR007,mat,Soil Types/Laterite soil/laterite 16.png,Laterite Soil,4eca2fba8a5e2b5bfee35e567e45da1a05eed410faf1fde019d030cace529191
+UR008,mat,Soil Types/Laterite soil/laterite 17.png,Laterite Soil,cde99177d0d44b2299db5230bd1cbd02ec81470bdf795262406deae96690d7db
+UR009,mat,Soil Types/Laterite soil/laterite 18.png,Laterite Soil,dab8e41a71439f0c8e7972cb4f9fa03cb1295d2574d513a2a0dc3fa55de10d18
+UR010,mat,Soil Types/Laterite soil/laterite 19.png,Laterite Soil,0e077ac8d285d4ec8af30a67bc8d8bf04907eae5371990a59b9033ae649b9a24
+UR011,mat,Soil Types/Laterite soil/laterite 2.png,Laterite Soil,32e6d12b9c229edf66ef8e102f784e6ddfa7b19013677c28648c1b3e7325cb87
+UR012,mat,Soil Types/Laterite soil/laterite 20.png,Laterite Soil,a498478c8a1f68f3bfb89575c5b3fb9ef52a728518e34579faae29d99ccbdcd5
+UR013,mat,Soil Types/Laterite soil/laterite 22.png,Laterite Soil,2513110af08f258c866727ea798cd0e55f525065c2b39a64c2dcd37865a17bc8
+UR014,mat,Soil Types/Laterite soil/laterite 23.png,Laterite Soil,d2122b5ebdb4d7a1f27d287c4f8c86ded05230f630440c6b4f300faa61b51c03
+UR015,mat,Soil Types/Laterite soil/laterite 24.png,Laterite Soil,4bb840313efa85ad5129e0961c74314707a9301e5f5e3c3a99b0ee44ae515093
+UR016,mat,Soil Types/Laterite soil/laterite 25.png,Laterite Soil,c48c817e9da9c8e8112f62b7d57e1856a50ff12d869cc26cac03ecd0c0537b57
+UR017,mat,Soil Types/Laterite soil/laterite 26.png,Laterite Soil,e08982d2152891bd55539f4b7f877613523d334fad8631fdbc1e5a8483dd3b10
+UR018,mat,Soil Types/Laterite soil/laterite 27.png,Laterite Soil,c0f838d3fe29bd1fdc46cbd2e15a03eee3dcd19ef9c2ddbe9422b6d00d863726
+UR019,mat,Soil Types/Laterite soil/laterite 28.png,Laterite Soil,7a5e3befce94ffbf36aa94d627e222a8c87163fa52e10e200ef29d1a9dfc7655
+UR020,mat,Soil Types/Laterite soil/laterite 29.png,Laterite Soil,5b7f0ffc4968becbfed9cbc6d75d58b2c4771ee12f9c450d9bfd2b7f9f3c1342
+UR021,mat,Soil Types/Laterite soil/laterite 3.png,Laterite Soil,c05553ac87c435a5f845719ccb6f293099d4753de057674ecba56217c2ef0232
+UR022,mat,Soil Types/Laterite soil/laterite 30.png,Laterite Soil,9c88028ed57f2de539ec1a72b37ca0ac322cc75485daebb6e6441c3eb5f79d8e
+UR023,mat,Soil Types/Laterite soil/laterite 31.png,Laterite Soil,32ec00d707926511fd547bc4e17a50a5935d728e131de324ee5b460586478b1a
+UR024,mat,Soil Types/Laterite soil/laterite 4.png,Laterite Soil,b1cd9872500d8d15217d8528ecfe7e8d1c3fc379d35f8b014ecb56074c915193
+UR025,mat,Soil Types/Laterite soil/laterite 5.png,Laterite Soil,3ed412d4b50b10efa78fdf03f196900b150a2e080d85a6f32fb915df9cf10cdf
+UR026,mat,Soil Types/Laterite soil/laterite 6.png,Laterite Soil,661ede5f6047ee7ac320f9103d6e89fbd7180d33aeacf2644e664778ebb6bed4
+UR027,mat,Soil Types/Laterite soil/laterite 7.png,Laterite Soil,a498478c8a1f68f3bfb89575c5b3fb9ef52a728518e34579faae29d99ccbdcd5
+UR028,mat,Soil Types/Laterite soil/laterite 8.png,Laterite Soil,09f577d8097e51dc8f7aecabe98129ae9491c5fb41019b7206e3bf3579562ad8
+UR029,mat,Soil Types/Laterite soil/laterite 9.png,Laterite Soil,8ad72858d8520d3adf14967648406afc0cf186027dd5a16d1c839a4722530a4a

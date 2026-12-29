@@ -1,0 +1,15 @@
+{
+  "device": "mps",
+  "n": 149,
+  "same_class": 149,
+  "correct": 145,
+  "feature_max_abs": {
+    "hist": 0.0,
+    "css_emb": 3.401716939799293e-07,
+    "css_m83mean": 0.0,
+    "css_lastmean": 0.0,
+    "sd3_m83mean": 0.0,
+    "sd3_lastmean": 0.0
+  },
+  "score_max_abs": 2.7879483022186236e-07
+}

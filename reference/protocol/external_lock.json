@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-29T15:40:55.242763+08:00",
+  "purpose": "外部分类之前的方案、模型及比较清单摘要。仅为本地实验记录。",
+  "hashes": {
+    "protocol/locked.md": "7b1fc7c277a24b6fa2ff72526e05a4724ac728895f173ae413c480093a1025f0",
+    "protocol/lighting.md": "538b8e0d1fac91fc3a7c5c8131f9d511711cc9a5e9c709e950dab243eea991b7",
+    "protocol/external.csv": "caa60b3acf17531ee35928ef8b2b2305fdc1a363c59748b35170df03c54d6c8b",
+    "protocol/proxy.csv": "3ff2e31bb62c619410952f390b56ab644d5714da133d590917f9125dcc44f571",
+    "protocol/manifest.csv": "490ef7db6b9b8b263a0a9805350f76953a35c53e07db3acb8f4a011a1a271b17",
+    "protocol/prompts.json": "9efa39cd9a1218ae14e26c168ef5db336d72080136afda7d20c45e7f3651f956",
+    "protocol/audit/links.csv": "d1cb38e2f0b716e7c5effa4ae823c03dfea6efef5951cb6d69f6725214f9ecb0",
+    "cache/course.npz": "7d7ffd3eb06305cfd581ab0a917982812aa0afec5cf087f5dc732ebdae41b3ee",
+    "cache/text.npz": "20c6bccc7f6f5ce681bd34fd414d7159166394fa4fc65efe5790714f46f9a75c",
+    "cache/external.npz": "e6feadbbedb5dfe98627020ad69bca4060861662a1cb6cdcbfbfc9b806764663",
+    "cache/proxy.npz": "af7ab3c50f46dacc6fbabb89437d7405689a5a9ebcaea091da3937dd5a91cf47",
+    "models/all.npz": "d230d7489f65085181ab44ac8586e07cffcd5a285f1ffe4254781e44fc77c898",
+    "models/light_all.npz": "53a778652665193df9d64a42861dd8ae92ff36fa5a76948b432222f17ed7139e"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "machine": "Apple M5",
+  "device": "mps",
+  "sample_size": 24,
+  "median_seconds": {
+    "v2": 19.758641374995932,
+    "v3": 10.122530583990738
+  },
+  "speedup": 1.9519468191328717,
+  "time_saved": 0.4876909605333215,
+  "weight_bytes_v2": 1064616048,
+  "weight_bytes_v3": 714315984,
+  "relative_saving": 0.3290388724254888,
+  "head_bytes_v2": 469662,
+  "head_bytes_v3": 1113846,
+  "hint_bank_bytes": 877704
+}

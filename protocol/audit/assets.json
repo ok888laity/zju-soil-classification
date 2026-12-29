@@ -1,0 +1,23 @@
+{
+  "ls": {
+    "name": "nailym151dsy1329/jenis-jenis-tanah",
+    "download": "https://api.kaggle.com/v1/datasets/download/nailym151dsy1329/jenis-jenis-tanah?datasetVersionNumber=1",
+    "sha256": "fce6b32115a9906e3756eec80c87c29124fa9e8787c48e585db76c7875ddc2cb",
+    "bytes": 243060205,
+    "version": 1
+  },
+  "jh": {
+    "name": "jhislainematchouath/soil-types-dataset",
+    "download": "https://api.kaggle.com/v1/datasets/download/jhislainematchouath/soil-types-dataset?datasetVersionNumber=1",
+    "sha256": "4b821a319c42e1788a8995b6e37ce6103ed3d70c6fb581cf69e5307914817602",
+    "bytes": 207384505,
+    "version": 1
+  },
+  "sim": {
+    "name": "simham228/soil-dataset",
+    "download": "https://api.kaggle.com/v1/datasets/download/simham228/soil-dataset?datasetVersionNumber=1",
+    "sha256": "b4d332c4930cc8d82ce2016dc26509fd355a76ee120d5a345ccc01afd2b9b472",
+    "bytes": 20863817,
+    "version": 1
+  }
+}

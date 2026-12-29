@@ -1,0 +1,32 @@
+{
+  "naive": {
+    "dataset": "naivedatamodel/soil-dataset",
+    "version": 2,
+    "size": 44566601,
+    "sha256": "e0d980eab4c3edc9f798ad981415265765f91eb70a3d02b63cb62fd2bcf36ebe"
+  },
+  "multi": {
+    "dataset": "colabsss/multiclass-soil-image-dataset",
+    "version": 1,
+    "size": 127134504,
+    "sha256": "b6707fc64a49d10701d53c58fec5f24086f0a33c236416fea84fa3af4ecb9318"
+  },
+  "faisal": {
+    "dataset": "faisalkhaan/soil-image-classification",
+    "version": 1,
+    "size": 60302324,
+    "sha256": "1f8b4d4821de31a4c6d5ea8d48dc6170b4df70e6324dc7b1070b576f7e678d0c"
+  },
+  "sahda": {
+    "dataset": "sahdahuwaidah/jenis-tanah",
+    "version": 1,
+    "size": 237971019,
+    "sha256": "6923a3f44c670361846a89ae5883f13ceb7c729b2225ab7ec506bcd5a8688aee"
+  },
+  "mat": {
+    "dataset": "matshidiso/soil-types",
+    "version": 1,
+    "size": 80558460,
+    "sha256": "8cbdfb96c6c73a2a09d4ea7dc61c5d08e51e9a0ef6f31f7a527d0e8adbb0d583"
+  }
+}

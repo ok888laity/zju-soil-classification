@@ -1,0 +1,32 @@
+{
+  "terms": [
+    [
+      "dark fertile black garden topsoil",
+      "coarse volcanic cinder gravel for planting",
+      "red laterite soil rich in iron",
+      "brown fibrous organic peat soil",
+      "ochre yellow clay soil"
+    ],
+    [
+      "rich dark topsoil",
+      "porous black and red lava rock granules",
+      "orange-red mineral soil",
+      "loose fibrous sphagnum peat moss",
+      "yellow sandy earth"
+    ],
+    [
+      "black agricultural soil",
+      "horticultural cinder for rose plants",
+      "reddish brown laterite ground",
+      "brown peat substrate for gardening",
+      "yellow ochre dirt"
+    ]
+  ],
+  "templates": [
+    "a photo of {}.",
+    "a close-up photo of {}.",
+    "a texture of {}.",
+    "a sample of {}.",
+    "{}"
+  ]
+}

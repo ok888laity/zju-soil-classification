@@ -1,0 +1,55 @@
+[
+  {
+    "layer": 1,
+    "path": "patch_embed.proj",
+    "weight": [
+      768,
+      3,
+      16,
+      16
+    ],
+    "output": [
+      768,
+      16,
+      16
+    ],
+    "channels": [
+      446,
+      24,
+      269
+    ]
+  },
+  {
+    "layer": 2,
+    "path": "blocks.0.norm1",
+    "weight": [
+      768
+    ],
+    "output": [
+      256,
+      768
+    ],
+    "channels": [
+      213,
+      56,
+      555
+    ]
+  },
+  {
+    "layer": 3,
+    "path": "blocks.0.attn.qkv",
+    "weight": [
+      2304,
+      768
+    ],
+    "output": [
+      256,
+      2304
+    ],
+    "channels": [
+      351,
+      1776,
+      1734
+    ]
+  }
+]

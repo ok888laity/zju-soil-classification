@@ -1,0 +1,38 @@
+{
+  "css": {
+    "id": "timm/vit_base_patch16_siglip_256.v2_webli",
+    "revision": "ac4cc431026674dcac29e34a00d3bd2048390eb3",
+    "size": 371736256,
+    "sha256": "13ab9d238865f89b14005c5e92a099add04cbfab331a64245acab813509cb2b0"
+  },
+  "sd3": {
+    "id": "timm/vit_base_patch16_dinov3.lvd1689m",
+    "revision": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+    "size": 342579728,
+    "sha256": "1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332"
+  },
+  "dinocn": {
+    "id": "timm/convnext_base.dinov3_lvd1689m",
+    "revision": "8e953102486d832f58e073cb4080f04001bb71ca",
+    "size": 350300064,
+    "sha256": "afa69ae6094b5b04a48810de78c52c92d4cbb6d9436462f07bf36defb09e26c1"
+  },
+  "d2": {
+    "id": "timm/vit_base_patch14_dinov2.lvd142m",
+    "revision": "4685c99dabffe5affac90bd99dbffd25801ae58d",
+    "size": 346334872,
+    "sha256": "55cbb5d887b336d430e649c277b85a1429e724871f9d02ac16203235886d8c7b"
+  },
+  "sgtog": {
+    "id": "google/siglip2-base-patch16-256",
+    "revision": "3f9f96cb90da5dbc758b01813f2f6f1aee24c1ab",
+    "size": 1500985224,
+    "sha256": "6125cacc01fa93bdc98a0c5101cefcd69b2ed1f8ab4f38d86f4ad5984f5dc863"
+  },
+  "PEB": {
+    "id": "timm/vit_pe_core_base_patch16_224.fb",
+    "revision": "0f9fb1eea04d135faa1f15af05734fb996fcaf94",
+    "size": 374711304,
+    "sha256": "802a8c86fed61c32573767f5b64c2476151fdb5c36f1ec0f2c9d0540c075530c"
+  }
+}

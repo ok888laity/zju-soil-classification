@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-29T15:50:39.822793+08:00",
+  "purpose": "额外来源的分类前记录。629 张中保留 133 张，始终使用全部五个候选类别，三种方案均报告。",
+  "hashes": {
+    "protocol/transfer.md": "2079919c70bee615b1202ccbf034722435f0daf375aedbf1c8d022330d528de8",
+    "protocol/extra/groups.csv": "3decc92cfa2d7b10feb4c10e8ccc09a40e9a6685a766d19e13d1f33c0d22b716",
+    "protocol/extra/links.csv": "8c6485fbea37b3060a72d6503b4e6700037f6a8050fc811a57c3a9d3bd5be2c2",
+    "protocol/extra/inventory.csv": "8ee2732a30c8da363285132a26073e789f4615434f9fae946609d73db6b6bdf1",
+    "protocol/extra/manual.csv": "0f32b229feedb53ff56bfb640bf9fe68f52319fb3707e332c4e25ce9622ea761",
+    "protocol/extra/nearest_extra.csv": "dd2f8e8cb1a042c0a02477d0a8b4814dcef664272c96110bd729390bc40d2cae",
+    "protocol/extra/assets.json": "844e8f7eda79d4d6285678e8ce0b7f1f9645b6b2c46474aa6874d25f76404f88",
+    "cache/fresh.npz": "b7e11d46e15a8fd6f8ed2fa3efc99305849aee384924f8077f8c688ff81d4eff",
+    "models/all.npz": "d230d7489f65085181ab44ac8586e07cffcd5a285f1ffe4254781e44fc77c898",
+    "models/light_all.npz": "53a778652665193df9d64a42861dd8ae92ff36fa5a76948b432222f17ed7139e",
+    "models/joint_440.npz": "22da1a12bf3d512294b01e4caa2462f965c91b43f5a46eb8a8c25839278cfb24"
+  }
+}

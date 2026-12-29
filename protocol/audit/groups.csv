@@ -1,0 +1,698 @@
+﻿id,dataset,path,category,sha256,readable,status,lead,aliases,reference
+NLS0001,ls,picture_dataset/Tanah Gambut/Image_1.jpg,Peat Soil,05240d70433aea6b76df19e6e5b3444c72d8be4e8d06476bdc9c14c091f3dc7f,1,kept,NLS0001,NLS0001 NLS0097,
+NLS0002,ls,picture_dataset/Tanah Gambut/Image_10.png,Peat Soil,ebcbe94ea81ccfacb0e9f3de32ab4752a963564f6c3417ab8fe959aa5e7aa521,1,kept,NLS0002,NLS0002,
+NLS0003,ls,picture_dataset/Tanah Gambut/Image_100.jpg,Peat Soil,a83c8a0247b0870a92cdb3c1bff2afa187e981a3a6d810304a23ed3406149c4d,1,kept,NLS0003,NLS0003,
+NLS0004,ls,picture_dataset/Tanah Gambut/Image_101.png,Peat Soil,ae9f72d4c2ee83955ec534504e56fdb95bacb4896d8872fa6b68a31f51c0b64f,1,kept,NLS0004,NLS0004,
+NLS0005,ls,picture_dataset/Tanah Gambut/Image_102.jpg,Peat Soil,5d5a2533c48c6dae2e240cb82f07fb796b4c57c1a3016858d6c7dc3434831cf6,1,kept,NLS0005,NLS0005,
+NLS0006,ls,picture_dataset/Tanah Gambut/Image_103.jpg,Peat Soil,2d4f38905a1cc251b122027aad0a313e3237c34898fa787a3dbb71c2afdffddf,1,kept,NLS0006,NLS0006,
+NLS0007,ls,picture_dataset/Tanah Gambut/Image_104.jpg,Peat Soil,dac223f7a6df9dc49b2163f492861ce4463e1767f76536837d0e67ef22a39429,1,kept,NLS0007,NLS0007,
+NLS0008,ls,picture_dataset/Tanah Gambut/Image_105.png,Peat Soil,ae6c952b9973753c77ab11801b5ca4ff2fbd603c77a9a5923574d564f11ad800,1,kept,NLS0008,NLS0008,
+NLS0009,ls,picture_dataset/Tanah Gambut/Image_106.jpg,Peat Soil,fbaf2d5587b2f99395eed579f586402e13ea6048c7a829e8c7f12fccb465fd52,1,kept,NLS0009,NLS0009,
+NLS0010,ls,picture_dataset/Tanah Gambut/Image_107.jpg,Peat Soil,c7a4940b9183ca450bb13825d70a9ef65ec86b2d29eb250f667e4ade60f83e0a,1,kept,NLS0010,NLS0010,
+NLS0011,ls,picture_dataset/Tanah Gambut/Image_108.jpg,Peat Soil,2c1e40d4cdcc3c4a016f4cbb7ce18e72d4869381e93b7733b8d6b3eacd6d5ffa,1,kept,NLS0011,NLS0011 NLS0074,
+NLS0012,ls,picture_dataset/Tanah Gambut/Image_109.jpg,Peat Soil,ddfd9b1ff1fbf8f16c2915d42935e76f798b368dab303a4a1a2e4ce4adcb45e9,1,kept,NLS0012,NLS0012 NLS0093,
+NLS0013,ls,picture_dataset/Tanah Gambut/Image_11.jpg,Peat Soil,bf33e13f3d05f88e63ca12d7d636db7274d7a8c4d4332559be3d12fd06fcff91,1,kept,NLS0013,NLS0013 NLS0053,
+NLS0014,ls,picture_dataset/Tanah Gambut/Image_110.jpg,Peat Soil,838bf8c953528b2f92377f79212835415fc2b2a58155834b7767694965303af0,1,kept,NLS0014,NLS0014 NLS0037,
+NLS0015,ls,picture_dataset/Tanah Gambut/Image_111.jpg,Peat Soil,f78ca9068688cebf84fa6a47c1a121cae2696c9d1bf52b0c89c0d78ab611762f,1,kept,NLS0015,NLS0015 NLS0028 NLS0076,
+NLS0016,ls,picture_dataset/Tanah Gambut/Image_112.jpg,Peat Soil,d093e582a5c5ba1314c78e08e54b4d6bd9efee25f588dcfd0d7d9dae6b2dcc49,1,kept,NLS0016,NLS0016 NLS0082,
+NLS0017,ls,picture_dataset/Tanah Gambut/Image_113.jpg,Peat Soil,453934200aa3c63bac2a4ef62c4ee896f0d9432cd5151ed38c616da30cb92c55,1,kept,NLS0017,NLS0017 NLS0024 NLS0063 NLS0092,
+NLS0018,ls,picture_dataset/Tanah Gambut/Image_114.jpg,Peat Soil,ffeffb2d25159774c78f35620683b2b01d732de96f07e29538a5d45de6c91dfc,1,kept,NLS0018,NLS0018 NLS0042 NLS0091,
+NLS0019,ls,picture_dataset/Tanah Gambut/Image_115.jpg,Peat Soil,343c22e08d70f928db91f329605fd56e91215f3f73acdb10efa37b7288ff1d76,1,kept,NLS0019,NLS0019,
+NLS0020,ls,picture_dataset/Tanah Gambut/Image_116.jpg,Peat Soil,3e17999917884ffc46141619150df7e80458f2771f909fa019c8267eb109e658,1,kept,NLS0020,NLS0020,
+NLS0021,ls,picture_dataset/Tanah Gambut/Image_117.jpg,Peat Soil,514d9c0400c312c34af9a07b981aaeba0eb79f62cd9014cec775655b12ca974b,1,kept,NLS0021,NLS0021,
+NLS0022,ls,picture_dataset/Tanah Gambut/Image_118.png,Peat Soil,e40efc769572f429147174245293b1057e12c010ed4b91284a2e15d04979ad86,1,kept,NLS0022,NLS0022,
+NLS0023,ls,picture_dataset/Tanah Gambut/Image_119.jpg,Peat Soil,4147483712c41dc8ad1c22f939714a1abdc75a60a1919b36c98d24ff7b302080,1,kept,NLS0023,NLS0023,
+NLS0024,ls,picture_dataset/Tanah Gambut/Image_12.jpg,Peat Soil,d899735252d620365753ca48d09765146caf4200fe6bcb0685ed7c942ee5dfea,1,redundant,NLS0017,NLS0017 NLS0024 NLS0063 NLS0092,
+NLS0025,ls,picture_dataset/Tanah Gambut/Image_120.jpg,Peat Soil,1b380be1b23de421e86236a299f43097e2f7504f3be1fcdbcfaa13a4cd11920c,1,kept,NLS0025,NLS0025 NLS0055,
+NLS0026,ls,picture_dataset/Tanah Gambut/Image_13.jpg,Peat Soil,4d7b51a85efd3c8f24cfd71151af754138afb8acd24b8ca8b08ec1386ecfaac1,1,kept,NLS0026,NLS0026 NLS0078,
+NLS0027,ls,picture_dataset/Tanah Gambut/Image_14.jpg,Peat Soil,9ae65a419b05d2cf5861d8fecd83bf1edaddf28f60b0abf21c1caea9bd3bf627,1,kept,NLS0027,NLS0027,
+NLS0028,ls,picture_dataset/Tanah Gambut/Image_15.jpg,Peat Soil,8df81cf866f4101479baa2d7ecb4244d6a7139be01c77037f42a3266a131a6cc,1,redundant,NLS0015,NLS0015 NLS0028 NLS0076,
+NLS0029,ls,picture_dataset/Tanah Gambut/Image_16.jpg,Peat Soil,3f921bcb4bc2b1a2d9b580a56eb01751908acadbebf764b05d394d7e509a2ecd,1,kept,NLS0029,NLS0029 NLS0075,
+NLS0030,ls,picture_dataset/Tanah Gambut/Image_17.jpg,Peat Soil,89c7795c549da0d5e813c12bf082593b5145fcd6ce708f6085becb1ac7a9a8c0,1,kept,NLS0030,NLS0030,
+NLS0031,ls,picture_dataset/Tanah Gambut/Image_18.png,Peat Soil,f9da501472357ac2fa13695d152dbc0b708197aa77443b48ef0057ff43781b7f,1,kept,NLS0031,NLS0031 NLS0100,
+NLS0032,ls,picture_dataset/Tanah Gambut/Image_19.jpg,Peat Soil,d7331c2dcea37c18d6adcd7f9cd29ef5a0209d41743ce9bdd98a820f7a7b5db6,1,kept,NLS0032,NLS0032,
+NLS0033,ls,picture_dataset/Tanah Gambut/Image_2.jpg,Peat Soil,7fa8b89142f16db0485061a4bdb853f5eb36ba1cdb10f2f8df644e3df7cbc225,1,kept,NLS0033,NLS0033,
+NLS0034,ls,picture_dataset/Tanah Gambut/Image_20.jpg,Peat Soil,b0c3b840d4fa416783e74fad6c1ad84f94fe9d018d7620937d8fb86d58012a0b,1,kept,NLS0034,NLS0034 NLS0079,
+NLS0035,ls,picture_dataset/Tanah Gambut/Image_21.jpg,Peat Soil,0504368b681abde5d585f4be13472712bf791179e9472586623b32bb3657e070,1,kept,NLS0035,NLS0035,
+NLS0036,ls,picture_dataset/Tanah Gambut/Image_22.jpg,Peat Soil,54c09ee8195fe3cb44507b3569bc515bc0061e60bac1af1113af6f2effa8da18,1,kept,NLS0036,NLS0036,
+NLS0037,ls,picture_dataset/Tanah Gambut/Image_23.jpg,Peat Soil,be8bda3cab29e9b2e120c73f4c4de8496fd2bd8ca486e24955759341ebd1b563,1,redundant,NLS0014,NLS0014 NLS0037,
+NLS0038,ls,picture_dataset/Tanah Gambut/Image_24.jpg,Peat Soil,66ef11b8968027214240b2afefc6a8fa6d471e98261719d538ea74b647757c65,1,kept,NLS0038,NLS0038,
+NLS0039,ls,picture_dataset/Tanah Gambut/Image_25.jpg,Peat Soil,4f93c66c1363045318627038763a38df1578199dba6342c723bec41628468f26,1,kept,NLS0039,NLS0039,
+NLS0040,ls,picture_dataset/Tanah Gambut/Image_26.jpg,Peat Soil,c0782934ac101238a58d5ebc617c73a07811325a87df52665a904d794843574b,1,kept,NLS0040,NLS0040,
+NLS0041,ls,picture_dataset/Tanah Gambut/Image_27.jpg,Peat Soil,3ea8e37758f722effcb4723d7411d57d550024c058650978904f57850e34adc5,1,kept,NLS0041,NLS0041,
+NLS0042,ls,picture_dataset/Tanah Gambut/Image_28.jpg,Peat Soil,d62baf86836e9057ac9cbf9a6cbedcdd0447fbad74a26bcdd5c1b9c89030acd4,1,redundant,NLS0018,NLS0018 NLS0042 NLS0091,
+NLS0043,ls,picture_dataset/Tanah Gambut/Image_29.jpg,Peat Soil,a035dc94cd9e5f20ecebeeb44e7bab247e188d470978bffddd277ff7f53a64c9,1,kept,NLS0043,NLS0043,
+NLS0044,ls,picture_dataset/Tanah Gambut/Image_3.png,Peat Soil,32c658d1a5235c6f9015b82d3bde65ce87a691805f38dbcda2d13d3742384b27,1,kept,NLS0044,NLS0044 NLS0062 NLS0066,
+NLS0045,ls,picture_dataset/Tanah Gambut/Image_30.jpg,Peat Soil,d3abeac7db08e01ef06f0bc6cd9c8caba08315f1c7f19b7a1b06d602bb19468c,1,kept,NLS0045,NLS0045 NLS0077,
+NLS0046,ls,picture_dataset/Tanah Gambut/Image_31.jpg,Peat Soil,b9fe980f1d7b8456240ca014c29d7e3f3408c0f8c35c796360001102977c76f1,1,kept,NLS0046,NLS0046,
+NLS0047,ls,picture_dataset/Tanah Gambut/Image_32.jpg,Peat Soil,5e6a136ea06b9b66721669b012aabfe6ac1943c7bf70a441467fac22821c0c35,1,kept,NLS0047,NLS0047,
+NLS0048,ls,picture_dataset/Tanah Gambut/Image_33.jpg,Peat Soil,3bd7e735eb44fef640286bcadc5fe69d2d8265434d30f00a900a804c201969fa,1,kept,NLS0048,NLS0048,
+NLS0049,ls,picture_dataset/Tanah Gambut/Image_34.jpg,Peat Soil,aa0757148a22381fe7b081bd7151e65d3885be7052b81f2a6fd278d1416368f4,1,kept,NLS0049,NLS0049 NLS0119,
+NLS0050,ls,picture_dataset/Tanah Gambut/Image_35.jpg,Peat Soil,b54f279dba534d680b81a1b9308f67a0d2fd6bdc7db699f5e5c4dcdda45338e6,1,kept,NLS0050,NLS0050,
+NLS0051,ls,picture_dataset/Tanah Gambut/Image_36.jpg,Peat Soil,8d59a3923183a7187cb92f1cec040388dd802949f374eee182cfcd2e832465ed,1,kept,NLS0051,NLS0051,
+NLS0052,ls,picture_dataset/Tanah Gambut/Image_37.JPG,Peat Soil,a9664fa7bb52185b18ef2193190db3dd962149dcd4f1b904b294d3f0a1ac294b,1,kept,NLS0052,NLS0052,
+NLS0053,ls,picture_dataset/Tanah Gambut/Image_38.jpg,Peat Soil,15913447830080d5b511bdd194d92d1c3b5577b8327ed22e2e86f0027b6866cf,1,redundant,NLS0013,NLS0013 NLS0053,
+NLS0054,ls,picture_dataset/Tanah Gambut/Image_39.jpg,Peat Soil,571d989dcea3713c2efc16998f153815493acdb3ea83137bddef776ea22cdd8a,1,kept,NLS0054,NLS0054,
+NLS0055,ls,picture_dataset/Tanah Gambut/Image_4.jpg,Peat Soil,247dd626f39eb2423acb1f7fade4e349b2eaf8b2b95ca6a79f66fc4ccebd12f9,1,redundant,NLS0025,NLS0025 NLS0055,
+NLS0056,ls,picture_dataset/Tanah Gambut/Image_40.jpg,Peat Soil,641a4aa40876eec44ce169263b2ee80a7109c4c7b4932ba0cbd54981be0e9a86,1,kept,NLS0056,NLS0056,
+NLS0057,ls,picture_dataset/Tanah Gambut/Image_41.png,Peat Soil,aed94214f1a59a19a67bc7535c5ec36f4519735ae359931567596bb1a224c1f2,1,kept,NLS0057,NLS0057,
+NLS0058,ls,picture_dataset/Tanah Gambut/Image_42.png,Peat Soil,cf00c7d7fe109626d92b463a7dff40ee54d2c13e1f049737b63a7708ab5ceab7,1,kept,NLS0058,NLS0058,
+NLS0059,ls,picture_dataset/Tanah Gambut/Image_43.jpg,Peat Soil,dd88b4c0e86ebd8d51b97c63272a716dfd4d18cdeb78d8db9f677eb64c5afde5,1,kept,NLS0059,NLS0059,
+NLS0060,ls,picture_dataset/Tanah Gambut/Image_44.jpg,Peat Soil,8efe1d1528466e40722e996f1fe0d29176d06db99f6b66e5db492eaea55a0a50,1,kept,NLS0060,NLS0060 NLS0088,
+NLS0061,ls,picture_dataset/Tanah Gambut/Image_45.jpg,Peat Soil,f06b331c1689e1614b066bb9344b14b50012176522838377e9a505421dbe489c,1,kept,NLS0061,NLS0061 NLS0110,
+NLS0062,ls,picture_dataset/Tanah Gambut/Image_46.png,Peat Soil,8035a10a4f6287999438d51058b04efbdb7be599d38066f34e42f9c2f8ff7cbc,1,redundant,NLS0044,NLS0044 NLS0062 NLS0066,
+NLS0063,ls,picture_dataset/Tanah Gambut/Image_47.jpg,Peat Soil,f4348040a05c17b4dc9b50d6ab8084edb56eed22f3053a4a807151da38bfe6a4,1,redundant,NLS0017,NLS0017 NLS0024 NLS0063 NLS0092,
+NLS0064,ls,picture_dataset/Tanah Gambut/Image_48.jpg,Peat Soil,4af6a1d20ac8c1d36e35b047fb22eeae48095f9c2e1fd44f55288cdbd3180324,1,kept,NLS0064,NLS0064,
+NLS0065,ls,picture_dataset/Tanah Gambut/Image_49.jpg,Peat Soil,120d480f79660c841a6b909fda46ed79084f73177461b4562a992c4e89fe7ed3,1,kept,NLS0065,NLS0065,
+NLS0066,ls,picture_dataset/Tanah Gambut/Image_5.png,Peat Soil,4cb29d2c5355194993673c26c347c4869aa4cdf87a8e068cce89fb6da7acb265,1,redundant,NLS0044,NLS0044 NLS0062 NLS0066,
+NLS0067,ls,picture_dataset/Tanah Gambut/Image_50.jpg,Peat Soil,6d9f40b0b68153f21bf4eae16a6b0499de23e4ab1fa1d42382862f99b6528c1e,1,kept,NLS0067,NLS0067,
+NLS0068,ls,picture_dataset/Tanah Gambut/Image_51.jpg,Peat Soil,23c918ddbae6a9736cf5b70be2146aab105e7fdd48a75a2066799cd73a29127b,1,kept,NLS0068,NLS0068,
+NLS0069,ls,picture_dataset/Tanah Gambut/Image_52.jpg,Peat Soil,06064eff475fa07e6ddda4f5fd6f2ee99a3a6abc231b5665e51a9947b30637e0,1,kept,NLS0069,NLS0069,
+NLS0070,ls,picture_dataset/Tanah Gambut/Image_53.jpg,Peat Soil,dfdfcabff3b9f152bc9e4a8c9afa0f8ba1019a8f470826eb399f5bd2ab380cb9,1,kept,NLS0070,NLS0070,
+NLS0071,ls,picture_dataset/Tanah Gambut/Image_54.jpg,Peat Soil,f56c9af1f0c284020fd5b3843aba51cfdac7d15496a183b4418a19321c948d0f,1,kept,NLS0071,NLS0071,
+NLS0072,ls,picture_dataset/Tanah Gambut/Image_55.png,Peat Soil,126c5920e2bd304bf334e33e2b9a20b295a7e0befe8cbc4c403c8da35a464a81,1,kept,NLS0072,NLS0072,
+NLS0073,ls,picture_dataset/Tanah Gambut/Image_56.jpg,Peat Soil,a611a108e3141daee58c3137d2fecaa5a4314e073db7a47d51edc8c1fe70c6ad,1,kept,NLS0073,NLS0073,
+NLS0074,ls,picture_dataset/Tanah Gambut/Image_57.jpg,Peat Soil,7aa4937ee9783a00d0b9e22d2ae46d5e4fff02f6f5f3bb24f78799b126147883,1,redundant,NLS0011,NLS0011 NLS0074,
+NLS0075,ls,picture_dataset/Tanah Gambut/Image_58.jpg,Peat Soil,dac31d48049fb85ccf82f2ee3dfd9dce269ef4a557ed926002aa572caa95dc26,1,redundant,NLS0029,NLS0029 NLS0075,
+NLS0076,ls,picture_dataset/Tanah Gambut/Image_59.jpg,Peat Soil,956543544d3a35afe2704e084899c61ad63a8dc2e065b0dd1c887f0e0229475e,1,redundant,NLS0015,NLS0015 NLS0028 NLS0076,
+NLS0077,ls,picture_dataset/Tanah Gambut/Image_6.jpg,Peat Soil,170823a4558df2dd167b5b7aa7c171fe02f413fccdc4fa551e2eb251c3d51887,1,redundant,NLS0045,NLS0045 NLS0077,
+NLS0078,ls,picture_dataset/Tanah Gambut/Image_60.jpg,Peat Soil,c5e7a64646959cf97190418302dd89eda2e2c9ed24c3c1a67f1b5af7dfc6bbb8,1,redundant,NLS0026,NLS0026 NLS0078,
+NLS0079,ls,picture_dataset/Tanah Gambut/Image_61.jpg,Peat Soil,4833a686bb906b08dca291ff6293226c86051b616a8e25b849e838be09da6128,1,redundant,NLS0034,NLS0034 NLS0079,
+NLS0080,ls,picture_dataset/Tanah Gambut/Image_62.jpg,Peat Soil,14e2a09759aa2f53b841f58b4d669726c2b42f115e8d6787c8d9cbbc9fe18100,1,kept,NLS0080,NLS0080,
+NLS0081,ls,picture_dataset/Tanah Gambut/Image_63.png,Peat Soil,67cb726892039fbc84f2337517d83d31df8091cb2f73a6388272554196e698a7,1,kept,NLS0081,NLS0081,
+NLS0082,ls,picture_dataset/Tanah Gambut/Image_64.jpg,Peat Soil,f2b8f554300154ffe2944638a9d63233c57aaa24d47e397f64376ad75a01f860,1,redundant,NLS0016,NLS0016 NLS0082,
+NLS0083,ls,picture_dataset/Tanah Gambut/Image_65.jpg,Peat Soil,782006d4f3ae5953412e56d11ce42980af0a6427f96791791176967e24b664f6,1,kept,NLS0083,NLS0083,
+NLS0084,ls,picture_dataset/Tanah Gambut/Image_66.JPG,Peat Soil,0add24faa89a0e73ee23a92d3eb96519c79eab7ff56de0e6a7cc406ad3496917,1,kept,NLS0084,NLS0084,
+NLS0085,ls,picture_dataset/Tanah Gambut/Image_67.JPG,Peat Soil,89ee2bb09860a8778f08367ec19814c0d4d212c3c09ecc35da89e91d680d4d9a,1,kept,NLS0085,NLS0085,
+NLS0086,ls,picture_dataset/Tanah Gambut/Image_68.jpg,Peat Soil,e63c8fd26b8e44eb63e0b1ddb951e13492a211b5ef966ec3b0aedd491679feda,1,kept,NLS0086,NLS0086,
+NLS0087,ls,picture_dataset/Tanah Gambut/Image_69.jpg,Peat Soil,99a260d92b69aec97452b76f74459b13e5d0183902f976ac3cfd0e6b8357b7af,1,kept,NLS0087,NLS0087,
+NLS0088,ls,picture_dataset/Tanah Gambut/Image_7.jpg,Peat Soil,3ce52bcc492b9e189ed0a3acae04858d16b5be40433ce441af50c27a16588b5e,1,redundant,NLS0060,NLS0060 NLS0088,
+NLS0089,ls,picture_dataset/Tanah Gambut/Image_70.jpg,Peat Soil,8d8d8d143d785669763ee34d1c742ae77f4e53ce40a50d797227b0bf588954b2,1,kept,NLS0089,NLS0089,
+NLS0090,ls,picture_dataset/Tanah Gambut/Image_71.jpg,Peat Soil,9c7e7c9c6ab31e8771eefca0ef936028debbb6cb84c8afcacac2758e74d2cc2b,1,kept,NLS0090,NLS0090,
+NLS0091,ls,picture_dataset/Tanah Gambut/Image_72.jpg,Peat Soil,aedab354900fed5c1af4cb6b7588d0c4e86b0a5f6c2326d2e6db18edf79ca45f,1,redundant,NLS0018,NLS0018 NLS0042 NLS0091,
+NLS0092,ls,picture_dataset/Tanah Gambut/Image_73.jpg,Peat Soil,1d4cc33f6c516843155dd5a3bc0bd0b7c667d1d90d510a93422442ebc7d551ee,1,redundant,NLS0017,NLS0017 NLS0024 NLS0063 NLS0092,
+NLS0093,ls,picture_dataset/Tanah Gambut/Image_74.jpg,Peat Soil,fd1340365478604bc3850e76b200ef9229d1a629988ec9d3e3f8574a14239dae,1,redundant,NLS0012,NLS0012 NLS0093,
+NLS0094,ls,picture_dataset/Tanah Gambut/Image_75.jpg,Peat Soil,1acc8f4f231885f4ffb0d40ebc393c986b11d218a40b968e3f70a66e598bb49b,1,kept,NLS0094,NLS0094,
+NLS0095,ls,picture_dataset/Tanah Gambut/Image_76.jpg,Peat Soil,c2ea3e1013c86387c07440054fc4fd76b25506e0ca3cf994516670fc6d5dbf6c,1,kept,NLS0095,NLS0095,
+NLS0096,ls,picture_dataset/Tanah Gambut/Image_77.jpg,Peat Soil,46e214f53bad14ab17cb16be9d45617be5dce23e402c695d513f75c614fdcdf4,1,kept,NLS0096,NLS0096,
+NLS0097,ls,picture_dataset/Tanah Gambut/Image_78.jpg,Peat Soil,1f56e800f1c88a86906c7ad5661c06d0558cad6b111b96c0b80b7651da18dcc3,1,redundant,NLS0001,NLS0001 NLS0097,
+NLS0098,ls,picture_dataset/Tanah Gambut/Image_79.jpg,Peat Soil,cbcc7fd12835dba39e41a13c82495ee4ed7e86361750a74b2e4f8f0001fb6f14,1,kept,NLS0098,NLS0098,
+NLS0099,ls,picture_dataset/Tanah Gambut/Image_8.jpg,Peat Soil,9da8328b61489c4a60239804fe92ed7a3988f6ae667a353d2e037c87681ef766,1,kept,NLS0099,NLS0099,
+NLS0100,ls,picture_dataset/Tanah Gambut/Image_80.png,Peat Soil,aad5ba8bda9e7a4d8d36f25b9ac095d422ad42ed359694a6729204bcf0e5dfcf,1,redundant,NLS0031,NLS0031 NLS0100,
+NLS0101,ls,picture_dataset/Tanah Gambut/Image_81.jpg,Peat Soil,876968b04d01bdcefbb203b88b11927121bc0b618f55dd38b174c130b8b8fced,1,kept,NLS0101,NLS0101,
+NLS0102,ls,picture_dataset/Tanah Gambut/Image_82.jpg,Peat Soil,6efb3cb6a026ab9d9624290e54bb40ee3d5f0fccccb456ece083e7635e94f90d,1,kept,NLS0102,NLS0102,
+NLS0103,ls,picture_dataset/Tanah Gambut/Image_83.jpg,Peat Soil,614050ee6c7c7684d6319ae7b9f9b79d2dd7cd6af04158877b1f49243cd6e60c,1,kept,NLS0103,NLS0103,
+NLS0104,ls,picture_dataset/Tanah Gambut/Image_84.jpg,Peat Soil,d699ba1c9b4d216d1d0a986e6681339c8374b82fc7e140077733b0fe43dada15,1,kept,NLS0104,NLS0104,
+NLS0105,ls,picture_dataset/Tanah Gambut/Image_85.jpg,Peat Soil,66ca3dd0c4b1e3ecb12023f4158f28992a89b57bacb69cf8d281178fa961df74,1,kept,NLS0105,NLS0105,
+NLS0106,ls,picture_dataset/Tanah Gambut/Image_86.png,Peat Soil,96a2a0424fc8e8ea482cf2afce2944462e2a6c05a61e15bcc72a17745fc9cb0c,1,kept,NLS0106,NLS0106,
+NLS0107,ls,picture_dataset/Tanah Gambut/Image_87.jpg,Peat Soil,ee734caea70098c5dff25387ad36bc7df962f528007b1cb5014c3bd6f1cc808c,1,kept,NLS0107,NLS0107,
+NLS0108,ls,picture_dataset/Tanah Gambut/Image_88.jpg,Peat Soil,aa7596a57fa185b708a2b4763056f355caffe5c28ac691f37c6ea28f933ddd78,1,conflict,NLS0108,NLS0108 NLS0222,
+NLS0109,ls,picture_dataset/Tanah Gambut/Image_89.JPG,Peat Soil,6d6b52352422044dc154e5cd2c61223936b2882320bd011f782f1c9fb42f1c0c,1,kept,NLS0109,NLS0109,
+NLS0110,ls,picture_dataset/Tanah Gambut/Image_9.jpg,Peat Soil,d7aef0eeca9e022537eb39b3f753d8dba2a8eadb331b8e1b750938063afdd519,1,redundant,NLS0061,NLS0061 NLS0110,
+NLS0111,ls,picture_dataset/Tanah Gambut/Image_90.jpg,Peat Soil,c4acc940e32445097f49645e0cefeefaa519ea0b5ff9791fb0f798d5b8a8b163,1,kept,NLS0111,NLS0111,
+NLS0112,ls,picture_dataset/Tanah Gambut/Image_91.jpg,Peat Soil,bbd01832622902d0b5720e0a8948a5b30b7917c3c7282305ca6cc22cfb4b5f37,1,kept,NLS0112,NLS0112,
+NLS0113,ls,picture_dataset/Tanah Gambut/Image_92.jpg,Peat Soil,04dc71b9d95d61876a62085453e3313f042a4e87e07165cfd1e6c21938098fb0,1,kept,NLS0113,NLS0113,
+NLS0114,ls,picture_dataset/Tanah Gambut/Image_93.JPG,Peat Soil,5c56a7a6f613c72797ec5188274c7342cc1d47eceef62b4f19d6f6b8c0e41bfe,1,kept,NLS0114,NLS0114,
+NLS0115,ls,picture_dataset/Tanah Gambut/Image_94.jpg,Peat Soil,d1ca32d1aac0867a8160d2a4b875e1979e7d471dcb5c767aa57670ee8f79af4c,1,kept,NLS0115,NLS0115,
+NLS0116,ls,picture_dataset/Tanah Gambut/Image_95.jpg,Peat Soil,246d565c71360ca7e5d526a5b6110155d678471bf9bff2f73a35a29674df2878,1,kept,NLS0116,NLS0116,
+NLS0117,ls,picture_dataset/Tanah Gambut/Image_96.jpg,Peat Soil,1e5aad0e2116684147eac57d809871d8dbc4f082edc839a889cd0524a355cbce,1,kept,NLS0117,NLS0117,
+NLS0118,ls,picture_dataset/Tanah Gambut/Image_97.jpeg,Peat Soil,eeedfcbc39b13ceac4b09d4629a2f2d612018fa0604064d3297473294cc1cee0,1,kept,NLS0118,NLS0118,
+NLS0119,ls,picture_dataset/Tanah Gambut/Image_98.jpg,Peat Soil,431c06f07a751c1606c7c682163728c77e50cb4ad8d77659cd7ee4ebd1759fd0,1,redundant,NLS0049,NLS0049 NLS0119,
+NLS0120,ls,picture_dataset/Tanah Gambut/Image_99.jpg,Peat Soil,a8cf8e80537b781b09266992e0ec2c9f55bda1a7cdafc2d4ff8dfef54aafb8b5,1,kept,NLS0120,NLS0120,
+NLS0121,ls,picture_dataset/Tanah Laterit/Image_1.jpg,Laterite Soil,648ca63c6e641e04a037efa9966503798f6d381ecac23a838b5df507412933b0,1,overlap,US001,NLS0121 NLS0170,US001 US002 US003 US004 US027 US028 US029 US030 US031 US032 US033 US034 US035 US036 US037 US038
+NLS0122,ls,picture_dataset/Tanah Laterit/Image_10.jpg,Laterite Soil,31e6106ae7828821cd9527956cf543b0e7ce0a4ce54491feeca3b7bb051e437c,1,kept,NLS0122,NLS0122 NLS0189 NLS0200 NLS0239,
+NLS0123,ls,picture_dataset/Tanah Laterit/Image_100.jpg,Laterite Soil,decd4adb3de7d12c4514869b32e04a3cc5e4d3f92a2852b914a68cfe1670145b,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0124,ls,picture_dataset/Tanah Laterit/Image_101.jpg,Laterite Soil,a4a48434f4ee9d5fa0019fdc8445f00d5d6491acc50b271c86e96dcaa289e92b,1,kept,NLS0124,NLS0124 NLS0144 NLS0190 NLS0217,
+NLS0125,ls,picture_dataset/Tanah Laterit/Image_102.jpg,Laterite Soil,6cf975fca718cbb8950468a2681cd32cca7de6c99597db6547193bcaf404c2b5,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0126,ls,picture_dataset/Tanah Laterit/Image_103.jpg,Laterite Soil,19bc51f7b2703865e177f0a3e149778c9f9e347a6d48cad64a97d77abcf187ab,1,overlap,US060,NLS0126 NLS0175 NLS0181 NLS0218,US060 US062
+NLS0127,ls,picture_dataset/Tanah Laterit/Image_104.JPG,Laterite Soil,7cd0d41d6015af9403302f5b67eff641651bce805a85c053a37e6f0f095c3625,1,kept,NLS0127,NLS0127 NLS0166,
+NLS0128,ls,picture_dataset/Tanah Laterit/Image_105.JPG,Laterite Soil,ac99ad0d6ead8102531a7394052285abd8b0682dde52392239d548d0a25d6eb3,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0129,ls,picture_dataset/Tanah Laterit/Image_106.jpg,Laterite Soil,ad79ed8220a246d9a82aefd71d3f1265375936db9e6e71403f866e9c26687e55,1,overlap,US017,NLS0129 NLS0165,US017 US075 US076 US077 US078 US079
+NLS0130,ls,picture_dataset/Tanah Laterit/Image_107.jpg,Laterite Soil,4a639cef244b409f3da91b63d369a374a412a4fcd7413825adbe743647e93f51,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0131,ls,picture_dataset/Tanah Laterit/Image_108.png,Laterite Soil,cc1d0375677035ca3ff9bb4f06b94a86cff5888e8a0db3c24de1e012e9245dbe,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0132,ls,picture_dataset/Tanah Laterit/Image_109.jpg,Laterite Soil,197fe65fd8404005915a4637c7d3bc7c6c57601dc65737f07261f8f1e059f362,1,kept,NLS0132,NLS0132 NLS0192,
+NLS0133,ls,picture_dataset/Tanah Laterit/Image_11.jpg,Laterite Soil,255b3a032c846d07c03018fd7d0ef0b2dd11218fe69849be1c520e36f6589cf9,1,kept,NLS0133,NLS0133,
+NLS0134,ls,picture_dataset/Tanah Laterit/Image_110.jpg,Laterite Soil,d514443df21ff68ac4cc9bd22801dddcf3252b128f3e0ff74c1c0e84cbf7ca94,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0135,ls,picture_dataset/Tanah Laterit/Image_111.JPG,Laterite Soil,e4fbd7ca9c929e1fbc23bde728f28c7276a819f7b245fa4896d573f59f9e3fd6,1,kept,NLS0135,NLS0135,
+NLS0136,ls,picture_dataset/Tanah Laterit/Image_112.png,Laterite Soil,d9a93d8d212d52bfde96b4bfbae1aa3b06c36fac2cef18cf9e80b6e91ceb2a7f,1,overlap,L21,NLS0136 NLS0182 NSIM0072 NSIM0073,L21 EL008
+NLS0137,ls,picture_dataset/Tanah Laterit/Image_113.jpg,Laterite Soil,de4ebd6b6c921f1924097fc2e763a9eb79b002b53abbfa3a867789b50b8d7696,1,kept,NLS0137,NLS0137,
+NLS0138,ls,picture_dataset/Tanah Laterit/Image_114.jpg,Laterite Soil,6de0c3c49b6b4ac0fc3def1d7546dea938e047c44bc1f9ed87ffe921c301729a,1,kept,NLS0138,NLS0138,
+NLS0139,ls,picture_dataset/Tanah Laterit/Image_115.jpg,Laterite Soil,c41c35fdf2b5748c3994243931712be3efce08f527ccbca7ebec024cc9aa3394,1,kept,NLS0139,NLS0139 NLS0183,
+NLS0140,ls,picture_dataset/Tanah Laterit/Image_116.jpg,Laterite Soil,50e9531c67b0f5fcc25517eb663e8641f1704153da54f7d7d8789d0499eccaf5,1,kept,NLS0140,NLS0140 NLS0174,
+NLS0141,ls,picture_dataset/Tanah Laterit/Image_117.jpg,Laterite Soil,90da60ad9dda69c1fa01e7f429e71380f668e7697825c4710b58b3d080a12dac,1,kept,NLS0141,NLS0141 NLS0152,
+NLS0142,ls,picture_dataset/Tanah Laterit/Image_118.jpg,Laterite Soil,dc4452bf477454e76f51b714423222edab89470579cb3545cdc3706d21560540,1,kept,NLS0142,NLS0142 NLS0207 NLS0236,
+NLS0143,ls,picture_dataset/Tanah Laterit/Image_119.jpg,Laterite Soil,992b43427ca92107dd89b96d063aa993eca9407f5ad49bf9d5bfdc8be223c7d4,1,kept,NLS0143,NLS0143 NLS0167,
+NLS0144,ls,picture_dataset/Tanah Laterit/Image_12.jpg,Laterite Soil,c8bc8f07439ff8eb00a4947620f7ddae435407d75cc98430d03e8d386b93b365,1,redundant,NLS0124,NLS0124 NLS0144 NLS0190 NLS0217,
+NLS0145,ls,picture_dataset/Tanah Laterit/Image_120.jpg,Laterite Soil,d5410e02e6891c5bad48db4a68c7181bafb9305117d3d17f5668fba97ee01425,1,overlap,US021,NLS0145 NLS0148 NLS0155 NLS0199 NLS0215 NLS0216 NLS0240,US021 US087 US088 US089
+NLS0146,ls,picture_dataset/Tanah Laterit/Image_13.jpg,Laterite Soil,fab83ebb554c7f739e346dd3b50d9e6b23ff7934b1b28c2655520703a6362fab,1,kept,NLS0146,NLS0146,
+NLS0147,ls,picture_dataset/Tanah Laterit/Image_14.JPG,Laterite Soil,79bc7a6037231f246ddb5c1aa59ce0d132c2e616943c3a2780de16d024e08c84,1,kept,NLS0147,NLS0147,
+NLS0148,ls,picture_dataset/Tanah Laterit/Image_15.JPG,Laterite Soil,15a9cbce8c4d78d581cad226616dc6e94990470a8bfb78e3ca9880a33dd2f522,1,overlap,US021,NLS0145 NLS0148 NLS0155 NLS0199 NLS0215 NLS0216 NLS0240,US021 US087 US088 US089
+NLS0149,ls,picture_dataset/Tanah Laterit/Image_16.jpg,Laterite Soil,768a2da0e43db40845d569c38245b4851023da6dea1619cc6071dd80c5c9d964,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0150,ls,picture_dataset/Tanah Laterit/Image_17.jpg,Laterite Soil,454617bae79b2beeeed4a2ed6f597b4ec171a161f0abbd127cea262f035eedb2,1,kept,NLS0150,NLS0150,
+NLS0151,ls,picture_dataset/Tanah Laterit/Image_18.jpg,Laterite Soil,b844e4eb1b766ee3479dc96ed3626002169696e60a51c250bfdc0f6baa5d98df,1,kept,NLS0151,NLS0151,
+NLS0152,ls,picture_dataset/Tanah Laterit/Image_19.jpg,Laterite Soil,405c431626a23b3727067ed06cdf848713d1a492981dcaf68ea0bc2fbb3c38e2,1,redundant,NLS0141,NLS0141 NLS0152,
+NLS0153,ls,picture_dataset/Tanah Laterit/Image_2.png,Laterite Soil,cc1d0375677035ca3ff9bb4f06b94a86cff5888e8a0db3c24de1e012e9245dbe,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0154,ls,picture_dataset/Tanah Laterit/Image_20.JPG,Laterite Soil,f036e43abb38c4b405bd5688833ff6fd25c49de2fab4b9f4275661d5bff30da5,1,kept,NLS0154,NLS0154 NLS0214,
+NLS0155,ls,picture_dataset/Tanah Laterit/Image_21.jpg,Laterite Soil,ff47577975616637e12701ae4ab8b021394887409ac5b1148a795468084356c1,1,overlap,US021,NLS0145 NLS0148 NLS0155 NLS0199 NLS0215 NLS0216 NLS0240,US021 US087 US088 US089
+NLS0156,ls,picture_dataset/Tanah Laterit/Image_22.PNG,Laterite Soil,433c5941a7c5cb708e60be15c5fed1deb3b807751dee5d44ae299f1e3d802d47,1,kept,NLS0156,NLS0156 NLS0162 NLS0169,
+NLS0157,ls,picture_dataset/Tanah Laterit/Image_23.jpg,Laterite Soil,a4977951623dd1cffb5466ce75e542b3e1edb97c6af21f9847ddc3aadb68cb64,1,kept,NLS0157,NLS0157,
+NLS0158,ls,picture_dataset/Tanah Laterit/Image_24.jpg,Laterite Soil,d3babe0a900f0a97bcb8ddfb4bf2f6dfb8c3c56cef8f98f90386420dbd99683f,1,overlap,EL028,NLS0158 NLS0197,EL028 EL066
+NLS0159,ls,picture_dataset/Tanah Laterit/Image_25.jpg,Laterite Soil,dfa4f3aa868b03d0c15bdf2eaad0b2a01ea5c25035bb730fc696b4065f3b179d,1,kept,NLS0159,NLS0159,
+NLS0160,ls,picture_dataset/Tanah Laterit/Image_26.jpg,Laterite Soil,c38e78ed255fc0b5d821e5e705e8ac96b60c133448b2c7b55fb3f0a438b30476,1,kept,NLS0160,NLS0160,
+NLS0161,ls,picture_dataset/Tanah Laterit/Image_27.jpg,Laterite Soil,94cbfeb488f97bf99fb85d45c4040e38bebf3947798b1d8cbfa50e4d56e55dfa,1,kept,NLS0161,NLS0161,
+NLS0162,ls,picture_dataset/Tanah Laterit/Image_28.jpg,Laterite Soil,6ac4cb74a2fee9cf404f15b0439375f7dec7cf8eab9b5a5f3be1558037c04785,1,redundant,NLS0156,NLS0156 NLS0162 NLS0169,
+NLS0163,ls,picture_dataset/Tanah Laterit/Image_29.jpg,Laterite Soil,8d118653a60b9f1f605e4cc338ea161dae7c2d50c99ab6611390054ea6397da6,1,overlap,US025,NLS0163 NLS0173,US025 US026 US099 US100 US101 US102 US103 US104
+NLS0164,ls,picture_dataset/Tanah Laterit/Image_3.jpg,Laterite Soil,8e97bc72d7ae290bdcde58afdf12fa0411cb40e41e016173f203f36d07a81dcb,1,kept,NLS0164,NLS0164 NLS0172 NLS0198,
+NLS0165,ls,picture_dataset/Tanah Laterit/Image_30.jpg,Laterite Soil,e2de16ae1138b24cc11bb859762bf2c1bd6438965d52e9ac9310681498ad57c6,1,overlap,US017,NLS0129 NLS0165,US017 US075 US076 US077 US078 US079
+NLS0166,ls,picture_dataset/Tanah Laterit/Image_31.JPG,Laterite Soil,b81c4d796baa81b4b8303c0cf293930fa9f10028dfa43554090f687f9f59fa2e,1,redundant,NLS0127,NLS0127 NLS0166,
+NLS0167,ls,picture_dataset/Tanah Laterit/Image_32.jpg,Laterite Soil,f8527bde91033882ca272b4192cad4de86d278aee0ac6e7bdb2c335cafc2a661,1,redundant,NLS0143,NLS0143 NLS0167,
+NLS0168,ls,picture_dataset/Tanah Laterit/Image_33.jpg,Laterite Soil,ffd36d41cea1df01c8fbf888305b6cf030d43f68e014c548085fd6f2bd8ce54f,1,overlap,EL063,NLS0168,EL063
+NLS0169,ls,picture_dataset/Tanah Laterit/Image_34.jpg,Laterite Soil,b0d1881cc3147374a82ad41279062b870c18ef80721e4d40bc0eb232d7f7698f,1,redundant,NLS0156,NLS0156 NLS0162 NLS0169,
+NLS0170,ls,picture_dataset/Tanah Laterit/Image_35.jpg,Laterite Soil,83376e2e7f149a8100ae701aef3befd0e092dec0522fd47e8ad8b0bc60fb3a10,1,overlap,US001,NLS0121 NLS0170,US001 US002 US003 US004 US027 US028 US029 US030 US031 US032 US033 US034 US035 US036 US037 US038
+NLS0171,ls,picture_dataset/Tanah Laterit/Image_36.jpg,Laterite Soil,80599d9c6a95a32fbac6e4aede162e9df49d581166ab959eef1a41125de54424,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0172,ls,picture_dataset/Tanah Laterit/Image_37.jpg,Laterite Soil,4274e71db6874d80030acf013c15ad2d325613c54c242246e8ca546fea460c1f,1,redundant,NLS0164,NLS0164 NLS0172 NLS0198,
+NLS0173,ls,picture_dataset/Tanah Laterit/Image_38.jpg,Laterite Soil,8d118653a60b9f1f605e4cc338ea161dae7c2d50c99ab6611390054ea6397da6,1,overlap,US025,NLS0163 NLS0173,US025 US026 US099 US100 US101 US102 US103 US104
+NLS0174,ls,picture_dataset/Tanah Laterit/Image_39.jpg,Laterite Soil,50e9531c67b0f5fcc25517eb663e8641f1704153da54f7d7d8789d0499eccaf5,1,redundant,NLS0140,NLS0140 NLS0174,
+NLS0175,ls,picture_dataset/Tanah Laterit/Image_4.jpg,Laterite Soil,d7cbc1461650ef2d24beab0a9a894e69a09e38e3d6e9dee0823d517075862879,1,overlap,US060,NLS0126 NLS0175 NLS0181 NLS0218,US060 US062
+NLS0176,ls,picture_dataset/Tanah Laterit/Image_40.png,Laterite Soil,c1305fded95680f8a9644c15e5801cb5b6e2db0882bc969227e7e4d3bba95ce8,1,kept,NLS0176,NLS0176,
+NLS0177,ls,picture_dataset/Tanah Laterit/Image_41.jpg,Laterite Soil,d0a754dabb32c5dced7cd73c12b088401ead17684d21df883c90d313fd2cc529,1,kept,NLS0177,NLS0177,
+NLS0178,ls,picture_dataset/Tanah Laterit/Image_42.jpg,Laterite Soil,22b64df88e5e3f43f89f36a419a4c5f27b6bf2c70c2d92f702b64448eb6b7bdf,1,kept,NLS0178,NLS0178,
+NLS0179,ls,picture_dataset/Tanah Laterit/Image_43.jpg,Laterite Soil,d224b6e8d2f8101e05adc8a016f86702e42a91337535bcc0fee12ea3f9c2ba2d,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0180,ls,picture_dataset/Tanah Laterit/Image_44.jpg,Laterite Soil,7882f3a6bf7815a880271db33c165d0926bc8f645da36c1342bd7f2ffe45e2a7,1,overlap,US073,NLS0180 NLS0208,US073
+NLS0181,ls,picture_dataset/Tanah Laterit/Image_45.jpg,Laterite Soil,d65d4185cda18ae30a53eff2640b5ab5b764a1edb1eef0f38b6e1301850e6c92,1,overlap,US060,NLS0126 NLS0175 NLS0181 NLS0218,US060 US062
+NLS0182,ls,picture_dataset/Tanah Laterit/Image_46.jpg,Laterite Soil,5b8285dea61a1e892636fb502c39c65b489da09c8f7a49f132820c939103c975,1,overlap,L21,NLS0136 NLS0182 NSIM0072 NSIM0073,L21 EL008
+NLS0183,ls,picture_dataset/Tanah Laterit/Image_47.jpg,Laterite Soil,5ecfe97d0cd79bae960251c8c014449d43f328247916a141cda168531519baad,1,redundant,NLS0139,NLS0139 NLS0183,
+NLS0184,ls,picture_dataset/Tanah Laterit/Image_48.jpg,Laterite Soil,1c43c02989866e978bb2d546562c209a85beb25137f405454ed6809a3c85e422,1,kept,NLS0184,NLS0184,
+NLS0185,ls,picture_dataset/Tanah Laterit/Image_49.jpg,Laterite Soil,c7f6c6cc18b1f07c33089c3bde383520bb7e909752e1f797c3730f2407b53a9f,1,kept,NLS0185,NLS0185,
+NLS0186,ls,picture_dataset/Tanah Laterit/Image_5.jpg,Laterite Soil,c632a3cc3c9136cc6b5c3f5e94b9ae98d72e35d48063312a87ba07ea9842bfa5,1,kept,NLS0186,NLS0186 NLS0234 NLS0238,
+NLS0187,ls,picture_dataset/Tanah Laterit/Image_50.jpg,Laterite Soil,69b772935266e4ed793456836672748da79979f3262f19194fca56bd657f9d6d,1,kept,NLS0187,NLS0187,
+NLS0188,ls,picture_dataset/Tanah Laterit/Image_51.jpg,Laterite Soil,0bdb538bbfeb18ac0f4370efe83f7216b96d2436ff6eda125796b2c1c723b6fd,1,kept,NLS0188,NLS0188,
+NLS0189,ls,picture_dataset/Tanah Laterit/Image_52.jpg,Laterite Soil,d99b7c59cf319e17f18f0995526d5f46fbe163ad4c67d7dc89537fa88f25ca91,1,redundant,NLS0122,NLS0122 NLS0189 NLS0200 NLS0239,
+NLS0190,ls,picture_dataset/Tanah Laterit/Image_53.jpg,Laterite Soil,8c026284c67d13e95ea775055b5b0ce2ae77df8ed2388c28ced09b761a74d0e0,1,redundant,NLS0124,NLS0124 NLS0144 NLS0190 NLS0217,
+NLS0191,ls,picture_dataset/Tanah Laterit/Image_54.jpg,Laterite Soil,52ae43c99ef1a338e1d9a59b2ec3cc7decd01b5cae4ca9aa51c6f02454a7ab7a,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0192,ls,picture_dataset/Tanah Laterit/Image_55.jpg,Laterite Soil,04ff5f9545afca17e65f3279c42709ba7bad2ad5d9b935132a5fe002e40cc2d7,1,redundant,NLS0132,NLS0132 NLS0192,
+NLS0193,ls,picture_dataset/Tanah Laterit/Image_56.jpg,Laterite Soil,9e37107f14ffc5b0bbeb46ee8c75a1f702181e4100944088e366618bd80fea74,1,kept,NLS0193,NLS0193,
+NLS0194,ls,picture_dataset/Tanah Laterit/Image_57.jpg,Laterite Soil,f187bef371eb2f151a2c94c5cc7a6f920937b146fd903016f59188ba83acf5db,1,kept,NLS0194,NLS0194,
+NLS0195,ls,picture_dataset/Tanah Laterit/Image_58.jpg,Laterite Soil,eb18a26eb75f5cb00f341df449a41693564b16048add502e2658adac34d7feb7,1,kept,NLS0195,NLS0195,
+NLS0196,ls,picture_dataset/Tanah Laterit/Image_59.jpg,Laterite Soil,179ac16237ff8a9c78e38b93ceb28060445215c985865c48fef25db028595202,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0197,ls,picture_dataset/Tanah Laterit/Image_6.jpg,Laterite Soil,dfdd2aa7f45e19d5763f3f5ad1c07aa7ff9e59483214b6a99ffcdf8577071872,1,overlap,EL028,NLS0158 NLS0197,EL028 EL066
+NLS0198,ls,picture_dataset/Tanah Laterit/Image_60.jpg,Laterite Soil,858ad4c83ac608e4cb657eacbf92c6b868bf2a73f3773145d0b54b400464c988,1,redundant,NLS0164,NLS0164 NLS0172 NLS0198,
+NLS0199,ls,picture_dataset/Tanah Laterit/Image_61.jpg,Laterite Soil,fd07ee253493cf81628cb44b5abae6e0e85ccea710a309ed69640b42feebabd8,1,overlap,US021,NLS0145 NLS0148 NLS0155 NLS0199 NLS0215 NLS0216 NLS0240,US021 US087 US088 US089
+NLS0200,ls,picture_dataset/Tanah Laterit/Image_62.jpg,Laterite Soil,4dbd9a36b554354691fe02f66a6356fa758b6671f10eaa67627f9a5971d7b54d,1,redundant,NLS0122,NLS0122 NLS0189 NLS0200 NLS0239,
+NLS0201,ls,picture_dataset/Tanah Laterit/Image_63.jpg,Laterite Soil,c2f9b710052e59660062f21749c7d27946f8839d94071d2add17594229009ef5,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0202,ls,picture_dataset/Tanah Laterit/Image_64.jpg,Laterite Soil,2afbfb41130f36c1501ae870bf580d7435f78e292e2e9eec5077a3f1d1faa356,1,kept,NLS0202,NLS0202,
+NLS0203,ls,picture_dataset/Tanah Laterit/Image_65.jpg,Laterite Soil,90ac8e988473a3acaa79baa15600a9482e6265f113c668ac1030240c720db347,1,kept,NLS0203,NLS0203,
+NLS0204,ls,picture_dataset/Tanah Laterit/Image_66.jpg,Laterite Soil,a75ea02eb833292c75232b9f0f461708b9bce1247cda87ccdc2eaed9c1fedc2a,1,kept,NLS0204,NLS0204,
+NLS0205,ls,picture_dataset/Tanah Laterit/Image_67.jpg,Laterite Soil,1295dac32b0d629cc3b87a7e68d64e454068b7759ce4cf0b9230b51c8f06acf4,1,kept,NLS0205,NLS0205,
+NLS0206,ls,picture_dataset/Tanah Laterit/Image_68.jpg,Laterite Soil,dd6bb530541c65f5cd384117015ddfd2378d1476333f3a1803e6b8dc29c31288,1,kept,NLS0206,NLS0206,
+NLS0207,ls,picture_dataset/Tanah Laterit/Image_69.jpg,Laterite Soil,75b07e79c700f5ea2ee87b5fc5b5e349969f98f3cd1f4278caa94a8b5867211c,1,redundant,NLS0142,NLS0142 NLS0207 NLS0236,
+NLS0208,ls,picture_dataset/Tanah Laterit/Image_7.jpg,Laterite Soil,a46cb33da89089cfcc9ac469c56108cea4fda623c416298634b8861494063539,1,overlap,US073,NLS0180 NLS0208,US073
+NLS0209,ls,picture_dataset/Tanah Laterit/Image_70.jpg,Laterite Soil,fb7f5f13f826a8d2d849dc2f4b190b51999dca77a508014124d1aec0b73ea050,1,kept,NLS0209,NLS0209,
+NLS0210,ls,picture_dataset/Tanah Laterit/Image_71.jpg,Laterite Soil,28af9620153c0b4d5f91c2424cadfeba9f5c22da1ab21ec3adaca12940408f27,1,kept,NLS0210,NLS0210,
+NLS0211,ls,picture_dataset/Tanah Laterit/Image_72.png,Laterite Soil,e126d925f241c7dce4dcb9ce299eb220e71ec5696e1f8807926e2b4bdcbac261,1,kept,NLS0211,NLS0211,
+NLS0212,ls,picture_dataset/Tanah Laterit/Image_73.jpg,Laterite Soil,d7eedbaf6f9864410717e9f39a7862ace92cafc5030dd37c9d9d45f0ce838e08,1,kept,NLS0212,NLS0212,
+NLS0213,ls,picture_dataset/Tanah Laterit/Image_74.png,Laterite Soil,121369912f0a66700801ef09d3f5081b209e5f68bf2212dc24d695b9783f39a0,1,overlap,US007,NLS0125 NLS0130 NLS0131 NLS0134 NLS0153 NLS0171 NLS0196 NLS0201 NLS0213,US007 US008 US009 US010 US011 US045 US046 US047 US048 US049 US050 US051 US052 US053 US054 US055 US056 US057 US058 US059
+NLS0214,ls,picture_dataset/Tanah Laterit/Image_75.JPG,Laterite Soil,04aa423dc1df4d86b229ad2dba9af4fbc4218ba9e561abdbd91afdedafc9bbb4,1,redundant,NLS0154,NLS0154 NLS0214,
+NLS0215,ls,picture_dataset/Tanah Laterit/Image_76.jpg,Laterite Soil,91342e8d9b6c33c753a1fa813ab32a67a3ae10b587ed17f4daeff0872562c622,1,overlap,US021,NLS0145 NLS0148 NLS0155 NLS0199 NLS0215 NLS0216 NLS0240,US021 US087 US088 US089
+NLS0216,ls,picture_dataset/Tanah Laterit/Image_77.jpg,Laterite Soil,ea0bda119cead4d481f375ef5bbcea42c3ce5eaf6a615fda6cc8208d3b0134d2,1,overlap,US021,NLS0145 NLS0148 NLS0155 NLS0199 NLS0215 NLS0216 NLS0240,US021 US087 US088 US089
+NLS0217,ls,picture_dataset/Tanah Laterit/Image_78.jpg,Laterite Soil,4498ec369e1618a2004a84cd383e352295256b492ea09cab6bc5540c2d16ea0a,1,redundant,NLS0124,NLS0124 NLS0144 NLS0190 NLS0217,
+NLS0218,ls,picture_dataset/Tanah Laterit/Image_79.jpg,Laterite Soil,4b5e03177fe33fb520834c45c74748bac950c8bcdfce137262dd439849b7ba22,1,overlap,US060,NLS0126 NLS0175 NLS0181 NLS0218,US060 US062
+NLS0219,ls,picture_dataset/Tanah Laterit/Image_8.jpg,Laterite Soil,39904c84f89baac4f57e183491cc40e88e3ccb670d506fdb845e007956f1daf3,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0220,ls,picture_dataset/Tanah Laterit/Image_80.jpg,Laterite Soil,8fa1369ab09a9826599e676f75b78a5a437be381b9d17e77f68ed3358f25b997,1,kept,NLS0220,NLS0220,
+NLS0221,ls,picture_dataset/Tanah Laterit/Image_81.jpg,Laterite Soil,d984fc90a39eceee775ad132649d15ef652110aa284edf894db53d4d7df1df61,1,kept,NLS0221,NLS0221,
+NLS0222,ls,picture_dataset/Tanah Laterit/Image_82.jpg,Laterite Soil,050981545b13fca34be4b5887f66722c67a19c8fec14038b4daf61a16cc499d2,1,conflict,NLS0108,NLS0108 NLS0222,
+NLS0223,ls,picture_dataset/Tanah Laterit/Image_83.jpg,Laterite Soil,25dbcecbfdb46dbf084a2e41becbe3eef1b4c12ac3c03838ccf6b8a7ef71b2bf,1,kept,NLS0223,NLS0223,
+NLS0224,ls,picture_dataset/Tanah Laterit/Image_84.jpg,Laterite Soil,170c35cc46fd0293e325b3ea8615568eeb9f29b078417bc60fb00b10c036299b,1,kept,NLS0224,NLS0224,
+NLS0225,ls,picture_dataset/Tanah Laterit/Image_85.jpg,Laterite Soil,67a4bba67359e216cc1e6caf498f6155dd0834a68f07d7f61d05d442001445c4,1,kept,NLS0225,NLS0225,
+NLS0226,ls,picture_dataset/Tanah Laterit/Image_86.jpg,Laterite Soil,aac18a7077917f5628513a18a9c0ba745e1c79cbc545fa277214afaaa6e35c38,1,kept,NLS0226,NLS0226,
+NLS0227,ls,picture_dataset/Tanah Laterit/Image_87.jpg,Laterite Soil,bc29acfa39a2ef2210437955aa630f6dda518f08d2bd1fd3062ce3fd17141f20,1,kept,NLS0227,NLS0227,
+NLS0228,ls,picture_dataset/Tanah Laterit/Image_88.jpg,Laterite Soil,58b77691de9091cffea307e8256a4f7dd7fc1aca303a00faae07bfcdd09bd72e,1,kept,NLS0228,NLS0228,
+NLS0229,ls,picture_dataset/Tanah Laterit/Image_89.jpg,Laterite Soil,446893de4fdf14a00d4e14f515a0136b95cd395d614eeb21705772c1f9f978db,1,kept,NLS0229,NLS0229,
+NLS0230,ls,picture_dataset/Tanah Laterit/Image_9.jpg,Laterite Soil,d65dd9b247bbc390499cbc8929f2f5d9dc230312879e73fab3a8e12e484c08c5,1,kept,NLS0230,NLS0230,
+NLS0231,ls,picture_dataset/Tanah Laterit/Image_90.jpg,Laterite Soil,09e580b85f9ba20a2649873fe5e56fc33fcc14c521dd224dd9c86213736f7283,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0232,ls,picture_dataset/Tanah Laterit/Image_91.jpg,Laterite Soil,f551b1056604f8a7620d69f0e3b935b1e518a3a8d0ea5ed227c14d9ad3b5ce47,1,kept,NLS0232,NLS0232,
+NLS0233,ls,picture_dataset/Tanah Laterit/Image_92.jpg,Laterite Soil,8b52113ac3788cd6a0472e04b8897bca12560c965d0532f2e169901b2d65c478,1,kept,NLS0233,NLS0233,
+NLS0234,ls,picture_dataset/Tanah Laterit/Image_93.jpg,Laterite Soil,90cf34c04df30e17f7b774d9c46ed8826446db20766bd5eefb42665083972dca,1,redundant,NLS0186,NLS0186 NLS0234 NLS0238,
+NLS0235,ls,picture_dataset/Tanah Laterit/Image_94.jpg,Laterite Soil,96d0f0f66f1250badbf934fac772358b91c0241200a2765f18f762d82da20a59,1,kept,NLS0235,NLS0235,
+NLS0236,ls,picture_dataset/Tanah Laterit/Image_95.jpg,Laterite Soil,7e9b22d902f0ec43b94221a2f2985eb556282ba028396b6eac09e327e6b5718f,1,redundant,NLS0142,NLS0142 NLS0207 NLS0236,
+NLS0237,ls,picture_dataset/Tanah Laterit/Image_96.jpg,Laterite Soil,26c53c916555e298fab570c87d6c81c60f8a5c6f13bb0bb446a6ea28a2c45ad1,1,overlap,US022,NLS0123 NLS0128 NLS0149 NLS0179 NLS0191 NLS0219 NLS0231 NLS0237,US022 US023 US024 US090 US091 US092 US093 US094 US095 US096 US097 US098
+NLS0238,ls,picture_dataset/Tanah Laterit/Image_97.jpg,Laterite Soil,e4959fde7dc23930bc93cb637a4f1d38f5517f7b11df92e1c49f82a8096584ad,1,redundant,NLS0186,NLS0186 NLS0234 NLS0238,
+NLS0239,ls,picture_dataset/Tanah Laterit/Image_98.jpg,Laterite Soil,5ea79d8a1ddedcded2e2e6795d27d89983a1724e78d50b34b8de6afadffe9fd0,1,redundant,NLS0122,NLS0122 NLS0189 NLS0200 NLS0239,
+NLS0240,ls,picture_dataset/Tanah Laterit/Image_99.jpg,Laterite Soil,ae47d28a023ce0b994da589241c9d8d2f9f1f400adc259a79c5a176c12853501,1,overlap,US021,NLS0145 NLS0148 NLS0155 NLS0199 NLS0215 NLS0216 NLS0240,US021 US087 US088 US089
+NJH0001,jh,Dataset/Train/Black Soil/Black_1.jpg,Black Soil,cec805a9bd952bd4f11f201a658198fb97c2b60d836b4e7737522ce24125ee23,1,overlap,UM201,NJH0001 NJH0229,UM201
+NJH0002,jh,Dataset/Train/Black Soil/Black_10.jpg,Black Soil,1ac6b604f014eb2c7d6013824a7a493cf8af35125fed6b5f9037f9db910bc2a0,1,overlap,UM211,NJH0002 NJH0230,UM211
+NJH0003,jh,Dataset/Train/Black Soil/Black_11.jpg,Black Soil,aab803189bc311b11d69589231a2cad908ae06fb0937c82d28db1f489937b141,1,overlap,UM212,NJH0003 NJH0231,UM212
+NJH0004,jh,Dataset/Train/Black Soil/Black_12.jpg,Black Soil,9a789346b10aab7c78275c6966580a21860fdf6fc68e13719c70c25782aa7b6b,1,overlap,UM213,NJH0004 NJH0232,UM213
+NJH0005,jh,Dataset/Train/Black Soil/Black_13.jpg,Black Soil,3ac8f600e390fa4a5b84f82278639f3e2f3e41ba37531646c6fd396fa2a4b50a,1,overlap,UM215,NJH0005 NJH0233,UM215
+NJH0006,jh,Dataset/Train/Black Soil/Black_14.jpg,Black Soil,35376dac3b8b905213747ee422f0609c392a2386a3747bc9779c62eb486be070,1,overlap,UM216,NJH0006 NJH0234,UM216
+NJH0007,jh,Dataset/Train/Black Soil/Black_15.jpg,Black Soil,b6f314a21829b45bf0965ce99ad8cadfcae3be6d924d03a26b45d79222bbdc8b,1,overlap,UM217,NJH0007 NJH0235,UM217
+NJH0008,jh,Dataset/Train/Black Soil/Black_16.jpg,Black Soil,e58e65b73a639ec57bb4f21b46285ed3502efe4fa5cdf6f5a8aff5250dbaf2f1,1,overlap,UM218,NJH0008 NJH0236,UM218
+NJH0009,jh,Dataset/Train/Black Soil/Black_17.jpg,Black Soil,fc8eac0ee560dd476e5febd20f75776e90c9cb2c0d7ac246085dd9fc3c9dec39,1,overlap,UM219,NJH0009 NJH0237,UM219
+NJH0010,jh,Dataset/Train/Black Soil/Black_18.jpg,Black Soil,d3c884aa04c2ac6e18f55dd223ca43b0ca06a77a575f1d71e9ed1b7b1c0a8f67,1,overlap,UM220,NJH0010 NJH0238,UM220
+NJH0011,jh,Dataset/Train/Black Soil/Black_19.jpg,Black Soil,cc46b338a81a67126e7d1e1eb08ede291bb4978f01c403b73e190cecc78893bb,1,overlap,UM221,NJH0011 NJH0239,UM221
+NJH0012,jh,Dataset/Train/Black Soil/Black_2.jpg,Black Soil,fd7b5376d41b8d5e634c232b8bc57d919fec8ed2a29e363639c00bca3acdeafd,1,overlap,UM202,NJH0012 NJH0240,UM202
+NJH0013,jh,Dataset/Train/Black Soil/Black_20.jpg,Black Soil,4603ccfaadb098fb0c0bfce452b26fcee9d41fc391b8e5257493c7a311169f1d,1,overlap,UM222,NJH0013 NJH0241,UM222
+NJH0014,jh,Dataset/Train/Black Soil/Black_21.jpg,Black Soil,490c112cd0293ebbbf2404d13737674a5182f425bbd6bbee5755aac9047c6d6d,1,overlap,UM223,NJH0014 NJH0242,UM223
+NJH0015,jh,Dataset/Train/Black Soil/Black_22.jpg,Black Soil,fff286d0fb86326eed30ebb624743b666d02c6b96f7e067fd4fe0ef18f02305a,1,overlap,UM224,NJH0015 NJH0243,UM224
+NJH0016,jh,Dataset/Train/Black Soil/Black_23.jpg,Black Soil,f1f23f487a9e25c17128898ff9f8bacabb2d03bab0400240a74267d0fde18b26,1,overlap,UM226,NJH0016 NJH0244,UM226
+NJH0017,jh,Dataset/Train/Black Soil/Black_24.jpg,Black Soil,86bdbf64be7385e5637a4f6742f02ffa2e14552b156a251ae16ebbb9abbd27dc,1,overlap,UM227,NJH0017 NJH0245,UM227
+NJH0018,jh,Dataset/Train/Black Soil/Black_25.jpg,Black Soil,9b55154f310f003d232a7f076ba680bb6469999640fe6faee65a9aa811900591,1,overlap,UM228,NJH0018 NJH0246,UM228
+NJH0019,jh,Dataset/Train/Black Soil/Black_26.jpg,Black Soil,2f17d9ccab8a28b29d881ee5f4f90922cb0650a8099ad565602d7853f73753c5,1,overlap,UM229,NJH0019 NJH0247,UM229
+NJH0020,jh,Dataset/Train/Black Soil/Black_27.jpg,Black Soil,da31cb596fc34293c259cb6b101f5afece90f1994bf933f9b1286247f4008e5b,1,overlap,UM230,NJH0020 NJH0248,UM230
+NJH0021,jh,Dataset/Train/Black Soil/Black_28.jpg,Black Soil,9a097e1b39babed2a2d26b77d7b0917c597f41c2c15b1dc4b8dd0a3f3be9eae0,1,overlap,UM231,NJH0021 NJH0249,UM231
+NJH0022,jh,Dataset/Train/Black Soil/Black_29.jpg,Black Soil,586a67a430294c482f72135829c5f7a6ce29864f062845f0617b6180d7bd7850,1,overlap,UM232,NJH0022 NJH0250,UM232
+NJH0023,jh,Dataset/Train/Black Soil/Black_3.jpg,Black Soil,deed611bab2bd290234fc448d668f53ccf3ced0aa8f4e613378022a07a7f7475,1,overlap,UM204,NJH0023 NJH0251,UM204
+NJH0024,jh,Dataset/Train/Black Soil/Black_30.jpg,Black Soil,1520ee0cb29cb6348cbf37d76afb54f59075e3b2e43cf81995fdd4903ab65be7,1,overlap,UM233,NJH0024 NJH0252,UM233
+NJH0025,jh,Dataset/Train/Black Soil/Black_31.jpg,Black Soil,d283c70d116161404597e2dd726e9a7225580b4a992542952b4044849b173142,1,overlap,UM234,NJH0025 NJH0253,UM234
+NJH0026,jh,Dataset/Train/Black Soil/Black_32.jpg,Black Soil,2088703c0d18bb83153ca035fa50a706b33da2bec870b2058752eed7e83e3266,1,overlap,UM235,NJH0026 NJH0254,UM235
+NJH0027,jh,Dataset/Train/Black Soil/Black_33.jpg,Black Soil,78a0beda778929ccf89e4fa4daddef460ada89b78a5c59e9d603597d6023e993,1,overlap,UM237,NJH0027 NJH0255,UM237
+NJH0028,jh,Dataset/Train/Black Soil/Black_34.jpg,Black Soil,2379519a0aea1e1f9fce0483c55aa82506720bb55ca3d8cac526d808aa0cf470,1,overlap,UM238,NJH0028 NJH0256,UM238
+NJH0029,jh,Dataset/Train/Black Soil/Black_35.jpg,Black Soil,027c1b2ae3b4436b8d7d8e055d5886827c37776100b33bed23c08f5c7aa36484,1,overlap,UM239,NJH0029 NJH0257,UM239
+NJH0030,jh,Dataset/Train/Black Soil/Black_36.jpg,Black Soil,14116add5cc628c36338a6774f6aabc88112d139cf4e725acf1a28a7dcaacdd1,1,overlap,UM240,NJH0030 NJH0258,UM240
+NJH0031,jh,Dataset/Train/Black Soil/Black_37.jpg,Black Soil,b67551d0cf42e6a74d5b1fa17b3a81e3632aabb4adecb377fb9ea8ef6ffa5897,1,overlap,UM241,NJH0031 NJH0259,UM241
+NJH0032,jh,Dataset/Train/Black Soil/Black_38.jpg,Black Soil,e59b9333a3bef4a94ae42d8765faaad2ab3173d6c2d0f8c9431c1fca7fc6b699,1,overlap,UM242,NJH0032 NJH0260,UM242
+NJH0033,jh,Dataset/Train/Black Soil/Black_39.jpg,Black Soil,b6076d55732273ae1bb1143c9e6bb7d129c9fe1010234e40607c2c54c0d17822,1,overlap,UM243,NJH0033 NJH0261,UM243
+NJH0034,jh,Dataset/Train/Black Soil/Black_4.jpg,Black Soil,930d29513b53c054a202772decfdf23a2ec0c8e6f73abfd7be48f06d4b0d33c8,1,overlap,UM205,NJH0034 NJH0262,UM205
+NJH0035,jh,Dataset/Train/Black Soil/Black_40.jpg,Black Soil,6d99632b562d1e7b8e529d71611bc5617a08cdec60c49794aaff80c0fc0132dd,1,overlap,UM244,NJH0035 NJH0263,UM244
+NJH0036,jh,Dataset/Train/Black Soil/Black_41.jpg,Black Soil,e3acf74cc1cebc9002df4e78146c3b9c14d8172f4b50d264d3ddcc32b1f1565a,1,overlap,UM245,NJH0036 NJH0264,UM245
+NJH0037,jh,Dataset/Train/Black Soil/Black_42.jpg,Black Soil,9f84163510dfad94248e86ebfc6194a23a24e764862097303a0a309f52bfc79e,1,overlap,UM246,NJH0037 NJH0265,UM246
+NJH0038,jh,Dataset/Train/Black Soil/Black_43.jpg,Black Soil,2e6fdb7fd0532f0e4c451079bc80cc26423eb34ac788d9096464e1b37c6ef5ff,1,overlap,UM248,NJH0038 NJH0266,UM248
+NJH0039,jh,Dataset/Train/Black Soil/Black_44.jpg,Black Soil,bb5fc88d1a9f40bc1825ba4a31582e7a8888e487a5ef9bc91d26d4469e04e3b1,1,overlap,UM249,NJH0039 NJH0267,UM249
+NJH0040,jh,Dataset/Train/Black Soil/Black_45.jpg,Black Soil,1cb83dbd0e9144a34948bcafbe3dc2ca55fdf38541ca0e890b6e87b1c1f75abc,1,overlap,UM250,NJH0040 NJH0268,UM250
+NJH0041,jh,Dataset/Train/Black Soil/Black_46.jpg,Black Soil,49a143ac69c898f4f494955c450cb00113b739fbfaa1e79053f94f4888bd6bd3,1,overlap,UM251,NJH0041 NJH0269,UM251
+NJH0042,jh,Dataset/Train/Black Soil/Black_47.jpg,Black Soil,ec08606a611eeb36ee32ae32bb82e39018758c641ba978b34bf4bafd76cd4739,1,overlap,UM252,NJH0042 NJH0270,UM252
+NJH0043,jh,Dataset/Train/Black Soil/Black_5.jpg,Black Soil,c0c346fccc1de4e27f31aef9a4185b6b712af864e94128e7103bbe24f2ab0a93,1,overlap,UM206,NJH0043 NJH0271,UM206
+NJH0044,jh,Dataset/Train/Black Soil/Black_6.jpg,Black Soil,084f7100d03c6ccdd2b4d91ef0d49510b57222f046a0acf10720750a60695f36,1,overlap,UM207,NJH0044 NJH0272,UM207
+NJH0045,jh,Dataset/Train/Black Soil/Black_7.jpg,Black Soil,11cb1fd41c13e702ca24d4c9658a4a5a1f06ae539d21cf51e682a7323881092c,1,overlap,UM208,NJH0045 NJH0273,UM208
+NJH0046,jh,Dataset/Train/Black Soil/Black_8.jpg,Black Soil,3d905bfa4a672a7ebc95af95efc05c5175f6453f2970fce5054b9993f9811618,1,overlap,B08,NJH0046 NJH0274 NSIM0006,B08
+NJH0047,jh,Dataset/Train/Black Soil/Black_9.jpg,Black Soil,2e6be3595d08ecdcf1d9bfcb7f8e006e1b4ec5d3b6c54b44d9bcfb85d9137009,1,overlap,UM210,NJH0047 NJH0275,UM210
+NJH0048,jh,Dataset/Train/Black Soil/Copy of Copy of Sample7.0.jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562,1,overlap,UM135,NJH0048 NJH0060 NJH0184 NJH0279,UM135
+NJH0049,jh,Dataset/Train/Black Soil/Copy of Copy of Sample7.30.jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a,1,overlap,UM136,NJH0049 NJH0061 NJH0188 NJH0280,UM136
+NJH0050,jh,Dataset/Train/Black Soil/Copy of Copy of images434.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd,1,overlap,UN044,NJH0050 NJH0174 NJH0225 NJH0313 NJH0343,UN044
+NJH0051,jh,Dataset/Train/Black Soil/Copy of Copy of images435(1).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9,1,overlap,UN026,NJH0051 NJH0052 NJH0175 NJH0176 NJH0276 NJH0314 NJH0315,UN026
+NJH0052,jh,Dataset/Train/Black Soil/Copy of Copy of images435.jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9,1,overlap,UN026,NJH0051 NJH0052 NJH0175 NJH0176 NJH0276 NJH0314 NJH0315,UN026
+NJH0053,jh,Dataset/Train/Black Soil/Copy of Copy of images436(1).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6,1,overlap,UN027,NJH0053 NJH0054 NJH0177 NJH0178 NJH0277 NJH0316 NJH0317,UN027
+NJH0054,jh,Dataset/Train/Black Soil/Copy of Copy of images436.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6,1,overlap,UN027,NJH0053 NJH0054 NJH0177 NJH0178 NJH0277 NJH0316 NJH0317,UN027
+NJH0055,jh,Dataset/Train/Black Soil/Copy of Copy of images437(1).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09,1,overlap,UN028,NJH0055 NJH0056 NJH0179 NJH0180 NJH0318 NJH0319,UN028
+NJH0056,jh,Dataset/Train/Black Soil/Copy of Copy of images437.jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09,1,overlap,UN028,NJH0055 NJH0056 NJH0179 NJH0180 NJH0318 NJH0319,UN028
+NJH0057,jh,Dataset/Train/Black Soil/Copy of Copy of indian-soils-6.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de,1,overlap,UN043,NJH0057 NJH0181 NJH0226 NJH0320 NJH0344,UN043
+NJH0058,jh,Dataset/Train/Black Soil/Copy of Copy of kalimitti2.jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa,1,overlap,UN051,NJH0058 NJH0182 NJH0227 NJH0321,UN051
+NJH0059,jh,Dataset/Train/Black Soil/Copy of Sample4.30.jpg,Black Soil,86c93ccea91d44a45f303c94d5a0eafe83313d5b2059c3aadc98bfce388019a8,1,overlap,UM134,NJH0059 NJH0183 NJH0278,UM134
+NJH0060,jh,Dataset/Train/Black Soil/Copy of Sample7.0.jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562,1,overlap,UM135,NJH0048 NJH0060 NJH0184 NJH0279,UM135
+NJH0061,jh,Dataset/Train/Black Soil/Copy of Sample7.30.jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a,1,overlap,UM136,NJH0049 NJH0061 NJH0188 NJH0280,UM136
+NJH0062,jh,Dataset/Train/Black Soil/Copy of image27(1).jpeg,Black Soil,3a048b4f2ae612163c886c5e7421d4cab3c27db1369fdfa7632f65df5fb6fd38,1,overlap,UM001,NJH0062 NJH0063 NJH0191 NJH0322,UM001
+NJH0063,jh,Dataset/Train/Black Soil/Copy of image27.jpeg,Black Soil,3a048b4f2ae612163c886c5e7421d4cab3c27db1369fdfa7632f65df5fb6fd38,1,overlap,UM001,NJH0062 NJH0063 NJH0191 NJH0322,UM001
+NJH0064,jh,Dataset/Train/Black Soil/Copy of images258(1).jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212,1,overlap,B30,NJH0064 NJH0065 NJH0192 NJH0323 NSIM0040 NSIM0041,B30 UN052
+NJH0065,jh,Dataset/Train/Black Soil/Copy of images258.jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212,1,overlap,B30,NJH0064 NJH0065 NJH0192 NJH0323 NSIM0040 NSIM0041,B30 UN052
+NJH0066,jh,Dataset/Train/Black Soil/Copy of images267(1).jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec,1,overlap,UN053,NJH0066 NJH0067 NJH0193 NJH0281 NJH0324,UN053
+NJH0067,jh,Dataset/Train/Black Soil/Copy of images267.jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec,1,overlap,UN053,NJH0066 NJH0067 NJH0193 NJH0281 NJH0324,UN053
+NJH0068,jh,Dataset/Train/Black Soil/Copy of images271(1).jpg,Black Soil,d586611151f4d52d8039e90e88709c270e80177894a06049de4c3561c4d9f459,1,overlap,UN055,NJH0068 NJH0069 NJH0194,UN055
+NJH0069,jh,Dataset/Train/Black Soil/Copy of images271.jpg,Black Soil,d586611151f4d52d8039e90e88709c270e80177894a06049de4c3561c4d9f459,1,overlap,UN055,NJH0068 NJH0069 NJH0194,UN055
+NJH0070,jh,Dataset/Train/Black Soil/Copy of images274(1).jpg,Black Soil,6bb1fab36164da0a4e063e5b81ca18a5710889f42e56eec6a1a9d47079b6cead,1,overlap,UN056,NJH0070 NJH0071 NJH0195,UN056
+NJH0071,jh,Dataset/Train/Black Soil/Copy of images274.jpg,Black Soil,6bb1fab36164da0a4e063e5b81ca18a5710889f42e56eec6a1a9d47079b6cead,1,overlap,UN056,NJH0070 NJH0071 NJH0195,UN056
+NJH0072,jh,Dataset/Train/Black Soil/Copy of images280(1).jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da,1,overlap,UN001,NJH0072 NJH0073 NJH0196,UN001
+NJH0073,jh,Dataset/Train/Black Soil/Copy of images280.jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da,1,overlap,UN001,NJH0072 NJH0073 NJH0196,UN001
+NJH0074,jh,Dataset/Train/Black Soil/Copy of images281(1).jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39,1,overlap,UN006,NJH0074 NJH0075 NJH0197,UN006
+NJH0075,jh,Dataset/Train/Black Soil/Copy of images281.jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39,1,overlap,UN006,NJH0074 NJH0075 NJH0197,UN006
+NJH0076,jh,Dataset/Train/Black Soil/Copy of images284(1).jpg,Black Soil,a9e18a3fe1eb6e958911843baef0b0e0e0333dc4d7ad1c66d80c914de1110aab,1,overlap,UN005,NJH0076 NJH0077 NJH0198,UN005
+NJH0077,jh,Dataset/Train/Black Soil/Copy of images284.jpg,Black Soil,a9e18a3fe1eb6e958911843baef0b0e0e0333dc4d7ad1c66d80c914de1110aab,1,overlap,UN005,NJH0076 NJH0077 NJH0198,UN005
+NJH0078,jh,Dataset/Train/Black Soil/Copy of images287(1).jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72,1,overlap,UN032,NJH0078 NJH0079 NJH0199,UN032
+NJH0079,jh,Dataset/Train/Black Soil/Copy of images287.jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72,1,overlap,UN032,NJH0078 NJH0079 NJH0199,UN032
+NJH0080,jh,Dataset/Train/Black Soil/Copy of images298(1).jpg,Black Soil,f2acedcce0ddb1563681a99c2a4ee8c6b6b6178e2f1debf7111f32d6c7319a11,1,overlap,UN020,NJH0080 NJH0081 NJH0200,UN020
+NJH0081,jh,Dataset/Train/Black Soil/Copy of images298.jpg,Black Soil,f2acedcce0ddb1563681a99c2a4ee8c6b6b6178e2f1debf7111f32d6c7319a11,1,overlap,UN020,NJH0080 NJH0081 NJH0200,UN020
+NJH0082,jh,Dataset/Train/Black Soil/Copy of images305(1).jpg,Black Soil,59e0e71b33c79ceeb27f2188f1b65d2a70a49ec03a06e896531da4041129cf52,1,overlap,UN033,NJH0082 NJH0083 NJH0201,UN033
+NJH0083,jh,Dataset/Train/Black Soil/Copy of images305.jpg,Black Soil,59e0e71b33c79ceeb27f2188f1b65d2a70a49ec03a06e896531da4041129cf52,1,overlap,UN033,NJH0082 NJH0083 NJH0201,UN033
+NJH0084,jh,Dataset/Train/Black Soil/Copy of images318(1).jpg,Black Soil,61f9112a8aa8d83eedd8e669f8708fb5ce96a77c5f4a72faf0ac9670b100d61c,1,overlap,UN046,NJH0084 NJH0085 NJH0202,UN046
+NJH0085,jh,Dataset/Train/Black Soil/Copy of images318.jpg,Black Soil,61f9112a8aa8d83eedd8e669f8708fb5ce96a77c5f4a72faf0ac9670b100d61c,1,overlap,UN046,NJH0084 NJH0085 NJH0202,UN046
+NJH0086,jh,Dataset/Train/Black Soil/Copy of images337(1).jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91,1,overlap,UN057,NJH0086 NJH0087 NJH0203 NJH0282,UN057
+NJH0087,jh,Dataset/Train/Black Soil/Copy of images337.jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91,1,overlap,UN057,NJH0086 NJH0087 NJH0203 NJH0282,UN057
+NJH0088,jh,Dataset/Train/Black Soil/Copy of images347(1).jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663,1,overlap,UN059,NJH0088 NJH0089 NJH0204 NJH0283 NJH0284,UN059
+NJH0089,jh,Dataset/Train/Black Soil/Copy of images347.jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663,1,overlap,UN059,NJH0088 NJH0089 NJH0204 NJH0283 NJH0284,UN059
+NJH0090,jh,Dataset/Train/Black Soil/Copy of images350(1).jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c,1,overlap,UN060,NJH0090 NJH0091 NJH0205 NJH0285,UN060
+NJH0091,jh,Dataset/Train/Black Soil/Copy of images350.jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c,1,overlap,UN060,NJH0090 NJH0091 NJH0205 NJH0285,UN060
+NJH0092,jh,Dataset/Train/Black Soil/Copy of images359(1).jpg,Black Soil,f88ed24b2b2cadd1e5a0bcd264ba57a33afa878b8edf9e5a50870d81dc768cbd,1,overlap,UN007,NJH0092 NJH0093 NJH0206,UN007
+NJH0093,jh,Dataset/Train/Black Soil/Copy of images359.jpg,Black Soil,f88ed24b2b2cadd1e5a0bcd264ba57a33afa878b8edf9e5a50870d81dc768cbd,1,overlap,UN007,NJH0092 NJH0093 NJH0206,UN007
+NJH0094,jh,Dataset/Train/Black Soil/Copy of images363(1).jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d,1,overlap,UN008,NJH0094 NJH0095 NJH0207 NJH0325,UN008
+NJH0095,jh,Dataset/Train/Black Soil/Copy of images363.jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d,1,overlap,UN008,NJH0094 NJH0095 NJH0207 NJH0325,UN008
+NJH0096,jh,Dataset/Train/Black Soil/Copy of images365(1).jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2,1,overlap,UN009,NJH0096 NJH0097 NJH0208 NJH0326,UN009
+NJH0097,jh,Dataset/Train/Black Soil/Copy of images365.jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2,1,overlap,UN009,NJH0096 NJH0097 NJH0208 NJH0326,UN009
+NJH0098,jh,Dataset/Train/Black Soil/Copy of images371(1).jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800,1,overlap,UN010,NJH0098 NJH0099 NJH0209 NJH0327,UN010
+NJH0099,jh,Dataset/Train/Black Soil/Copy of images371.jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800,1,overlap,UN010,NJH0098 NJH0099 NJH0209 NJH0327,UN010
+NJH0100,jh,Dataset/Train/Black Soil/Copy of images375(1).jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344,1,overlap,UN011,NJH0100 NJH0101 NJH0210 NJH0286 NJH0328,UN011
+NJH0101,jh,Dataset/Train/Black Soil/Copy of images375.jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344,1,overlap,UN011,NJH0100 NJH0101 NJH0210 NJH0286 NJH0328,UN011
+NJH0102,jh,Dataset/Train/Black Soil/Copy of images386.jpg,Black Soil,032d6b4dadf6ec3e2afb5c9b5ded51cc2db95620e9dbf00550d9b5a013ca04f8,1,overlap,UN034,NJH0102 NJH0211 NJH0329,UN034
+NJH0103,jh,Dataset/Train/Black Soil/Copy of images390(1).jpg,Black Soil,d25062aba6e68ead8ff609f49f57a9f63dfa9d89dfde71123a562cdb6359edc2,1,overlap,UN012,NJH0103 NJH0104,UN012
+NJH0104,jh,Dataset/Train/Black Soil/Copy of images390.jpg,Black Soil,d25062aba6e68ead8ff609f49f57a9f63dfa9d89dfde71123a562cdb6359edc2,1,overlap,UN012,NJH0103 NJH0104,UN012
+NJH0105,jh,Dataset/Train/Black Soil/Copy of images391(1).jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173,1,overlap,UN013,NJH0105 NJH0106 NJH0212 NJH0287 NJH0330,UN013
+NJH0106,jh,Dataset/Train/Black Soil/Copy of images391.jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173,1,overlap,UN013,NJH0105 NJH0106 NJH0212 NJH0287 NJH0330,UN013
+NJH0107,jh,Dataset/Train/Black Soil/Copy of images392(1).jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf,1,overlap,UN002,NJH0107 NJH0108 NJH0213 NJH0331,UN002
+NJH0108,jh,Dataset/Train/Black Soil/Copy of images392.jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf,1,overlap,UN002,NJH0107 NJH0108 NJH0213 NJH0331,UN002
+NJH0109,jh,Dataset/Train/Black Soil/Copy of images393(1).jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796,1,overlap,UN003,NJH0109 NJH0110 NJH0214 NJH0332,UN003
+NJH0110,jh,Dataset/Train/Black Soil/Copy of images393.jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796,1,overlap,UN003,NJH0109 NJH0110 NJH0214 NJH0332,UN003
+NJH0111,jh,Dataset/Train/Black Soil/Copy of images394(1).jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86,1,overlap,UN004,NJH0111 NJH0112 NJH0288 NJH0289,UN004
+NJH0112,jh,Dataset/Train/Black Soil/Copy of images394.jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86,1,overlap,UN004,NJH0111 NJH0112 NJH0288 NJH0289,UN004
+NJH0113,jh,Dataset/Train/Black Soil/Copy of images395(1).jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3,1,overlap,UN014,NJH0113 NJH0114 NJH0215 NJH0290 NJH0333,UN014
+NJH0114,jh,Dataset/Train/Black Soil/Copy of images395.jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3,1,overlap,UN014,NJH0113 NJH0114 NJH0215 NJH0290 NJH0333,UN014
+NJH0115,jh,Dataset/Train/Black Soil/Copy of images396(1).jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125,1,overlap,UN025,NJH0115 NJH0116 NJH0216 NJH0334,UN025
+NJH0116,jh,Dataset/Train/Black Soil/Copy of images396.jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125,1,overlap,UN025,NJH0115 NJH0116 NJH0216 NJH0334,UN025
+NJH0117,jh,Dataset/Train/Black Soil/Copy of images397(1).jpg,Black Soil,5a9080affd11187d0637819c92563362f83294bfd87d02998b56dc10febd5bb6,1,overlap,UN018,NJH0117 NJH0118 NJH0291,UN018
+NJH0118,jh,Dataset/Train/Black Soil/Copy of images397.jpg,Black Soil,5a9080affd11187d0637819c92563362f83294bfd87d02998b56dc10febd5bb6,1,overlap,UN018,NJH0117 NJH0118 NJH0291,UN018
+NJH0119,jh,Dataset/Train/Black Soil/Copy of images398(1).jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d,1,overlap,UN030,NJH0119 NJH0120 NJH0217 NJH0292 NJH0293 NJH0335,UN030
+NJH0120,jh,Dataset/Train/Black Soil/Copy of images398.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d,1,overlap,UN030,NJH0119 NJH0120 NJH0217 NJH0292 NJH0293 NJH0335,UN030
+NJH0121,jh,Dataset/Train/Black Soil/Copy of images399.jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11,1,overlap,UN037,NJH0121 NJH0218 NJH0294 NJH0336,UN037
+NJH0122,jh,Dataset/Train/Black Soil/Copy of images400.jpg,Black Soil,cefbba302e61575b5dc302b22d2a1b82c6aaa3eaa70a49255e26e4b509bda987,1,overlap,UN038,NJH0122 NJH0219 NJH0337,UN038
+NJH0123,jh,Dataset/Train/Black Soil/Copy of images401.jpg,Black Soil,9e899dc6927f39d1910d1968e2de9425b884437475d5102c4190e6fdd79c5220,1,overlap,UM065,NJH0123 NJH0220 NJH0338,UM065
+NJH0124,jh,Dataset/Train/Black Soil/Copy of images403.jpg,Black Soil,92db2b934345fc770304645d38c8f13030cb98c9838d523933cabcee1c3e9011,1,overlap,UN039,NJH0124 NJH0221 NJH0339,UN039
+NJH0125,jh,Dataset/Train/Black Soil/Copy of images404.jpg,Black Soil,bfbd9068944d5d415f62de9bc80d31dae2b14b1b0338bf886800dea0293d0f3d,1,overlap,UN040,NJH0125 NJH0222 NJH0340,UN040
+NJH0126,jh,Dataset/Train/Black Soil/Copy of images405(1).jpg,Black Soil,191f7fce7f8a3ad6324fbdd196e9005c1fb16550c69a78cabf6825110c6a3d66,1,overlap,UN042,NJH0126 NJH0127,UN042
+NJH0127,jh,Dataset/Train/Black Soil/Copy of images405.jpg,Black Soil,191f7fce7f8a3ad6324fbdd196e9005c1fb16550c69a78cabf6825110c6a3d66,1,overlap,UN042,NJH0126 NJH0127,UN042
+NJH0128,jh,Dataset/Train/Black Soil/Copy of images406(1).jpg,Black Soil,855b928cd3a5efdc32ef0a218172afbab5efce0466b62b0150c7622456ac1226,1,overlap,UN054,NJH0128 NJH0129,UN054
+NJH0129,jh,Dataset/Train/Black Soil/Copy of images406.jpg,Black Soil,855b928cd3a5efdc32ef0a218172afbab5efce0466b62b0150c7622456ac1226,1,overlap,UN054,NJH0128 NJH0129,UN054
+NJH0130,jh,Dataset/Train/Black Soil/Copy of images408(1).jpg,Black Soil,587684e1b9825a67c6abc8e6656009e64dba7a0495532897a48dd70326b4b411,1,overlap,UN061,NJH0130 NJH0131,UN061
+NJH0131,jh,Dataset/Train/Black Soil/Copy of images408.jpg,Black Soil,587684e1b9825a67c6abc8e6656009e64dba7a0495532897a48dd70326b4b411,1,overlap,UN061,NJH0130 NJH0131,UN061
+NJH0132,jh,Dataset/Train/Black Soil/Copy of images409(1).jpg,Black Soil,665b2a378e852f57770c28aa8788ef7a6f4a4ce39b57d28ae1316e162649f1cb,1,overlap,UN062,NJH0132 NJH0133,UN062
+NJH0133,jh,Dataset/Train/Black Soil/Copy of images409.jpg,Black Soil,665b2a378e852f57770c28aa8788ef7a6f4a4ce39b57d28ae1316e162649f1cb,1,overlap,UN062,NJH0132 NJH0133,UN062
+NJH0134,jh,Dataset/Train/Black Soil/Copy of images410(1).jpg,Black Soil,e6045b6485011d2c7197ce783a5231bcf3619609bd9c2b4352989e25f563a3c4,1,overlap,UN063,NJH0134 NJH0135 NJH0295,UN063
+NJH0135,jh,Dataset/Train/Black Soil/Copy of images410.jpg,Black Soil,e6045b6485011d2c7197ce783a5231bcf3619609bd9c2b4352989e25f563a3c4,1,overlap,UN063,NJH0134 NJH0135 NJH0295,UN063
+NJH0136,jh,Dataset/Train/Black Soil/Copy of images413(1).jpg,Black Soil,1e26d6198f5b272a3d83b59ba967e777cd9dc5e4456da59ccaa688a56fdc6f83,1,overlap,UN064,NJH0136 NJH0137 NJH0296,UN064
+NJH0137,jh,Dataset/Train/Black Soil/Copy of images413.jpg,Black Soil,1e26d6198f5b272a3d83b59ba967e777cd9dc5e4456da59ccaa688a56fdc6f83,1,overlap,UN064,NJH0136 NJH0137 NJH0296,UN064
+NJH0138,jh,Dataset/Train/Black Soil/Copy of images414(1).jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41,1,overlap,UN047,NJH0138 NJH0139 NJH0297 NJH0298,UN047
+NJH0139,jh,Dataset/Train/Black Soil/Copy of images414.jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41,1,overlap,UN047,NJH0138 NJH0139 NJH0297 NJH0298,UN047
+NJH0140,jh,Dataset/Train/Black Soil/Copy of images415(1).jpg,Black Soil,252869bab106725afe9aa2ee5053e5ef0de8c7a7b9bc3699e71237ad4cac788b,1,overlap,UN058,NJH0140 NJH0141,UN058
+NJH0141,jh,Dataset/Train/Black Soil/Copy of images415.jpg,Black Soil,252869bab106725afe9aa2ee5053e5ef0de8c7a7b9bc3699e71237ad4cac788b,1,overlap,UN058,NJH0140 NJH0141,UN058
+NJH0142,jh,Dataset/Train/Black Soil/Copy of images416(1).jpg,Black Soil,033a86a9b547b0cf1c2a9c940fe99688425e416cb946238da7b53928fdbb79b2,1,overlap,UN065,NJH0142 NJH0143,UN065
+NJH0143,jh,Dataset/Train/Black Soil/Copy of images416.jpg,Black Soil,033a86a9b547b0cf1c2a9c940fe99688425e416cb946238da7b53928fdbb79b2,1,overlap,UN065,NJH0142 NJH0143,UN065
+NJH0144,jh,Dataset/Train/Black Soil/Copy of images417(1).jpg,Black Soil,6f43ee0aa1fe09623c59b3a2f556753ee425407f5185799e536d105c08fc7b67,1,overlap,UM088,NJH0144 NJH0145,UM088
+NJH0145,jh,Dataset/Train/Black Soil/Copy of images417.jpg,Black Soil,6f43ee0aa1fe09623c59b3a2f556753ee425407f5185799e536d105c08fc7b67,1,overlap,UM088,NJH0144 NJH0145,UM088
+NJH0146,jh,Dataset/Train/Black Soil/Copy of images418(1).jpg,Black Soil,ea3c24919a68da3b5d1f9494f870dd667cdcc068852ec2cc22ee7952fe3be464,1,overlap,UM090,NJH0146 NJH0147,UM090
+NJH0147,jh,Dataset/Train/Black Soil/Copy of images418.jpg,Black Soil,ea3c24919a68da3b5d1f9494f870dd667cdcc068852ec2cc22ee7952fe3be464,1,overlap,UM090,NJH0146 NJH0147,UM090
+NJH0148,jh,Dataset/Train/Black Soil/Copy of images419(1).jpg,Black Soil,278d9bb3ce5da9b0121741384ec772b1d57354099cc335c524da2330bad777ac,1,overlap,UN066,NJH0148 NJH0149,UN066
+NJH0149,jh,Dataset/Train/Black Soil/Copy of images419.jpg,Black Soil,278d9bb3ce5da9b0121741384ec772b1d57354099cc335c524da2330bad777ac,1,overlap,UN066,NJH0148 NJH0149,UN066
+NJH0150,jh,Dataset/Train/Black Soil/Copy of images420(1).jpg,Black Soil,6170ce81f2df03bdf6cb331ee1fe8808fda81b6e525e1a0ec4184fb758a5ee49,1,overlap,B26,NJH0150 NJH0151 NSIM0003,B26
+NJH0151,jh,Dataset/Train/Black Soil/Copy of images420.jpg,Black Soil,6170ce81f2df03bdf6cb331ee1fe8808fda81b6e525e1a0ec4184fb758a5ee49,1,overlap,B26,NJH0150 NJH0151 NSIM0003,B26
+NJH0152,jh,Dataset/Train/Black Soil/Copy of images421(1).jpg,Black Soil,e805dda516629b6ddf6099da08d061253bc997ffee106c2e9c0a55d32257f273,1,overlap,UN067,NJH0152 NJH0153,UN067
+NJH0153,jh,Dataset/Train/Black Soil/Copy of images421.jpg,Black Soil,e805dda516629b6ddf6099da08d061253bc997ffee106c2e9c0a55d32257f273,1,overlap,UN067,NJH0152 NJH0153,UN067
+NJH0154,jh,Dataset/Train/Black Soil/Copy of images422(1).jpg,Black Soil,2f061d67dbf77dc7dafa0aa45a93949ca123a818964a48b658de0a6a00d1b881,1,overlap,UN068,NJH0154 NJH0155,UN068
+NJH0155,jh,Dataset/Train/Black Soil/Copy of images422.jpg,Black Soil,2f061d67dbf77dc7dafa0aa45a93949ca123a818964a48b658de0a6a00d1b881,1,overlap,UN068,NJH0154 NJH0155,UN068
+NJH0156,jh,Dataset/Train/Black Soil/Copy of images423(1).jpg,Black Soil,443a2732371510a23bd3e6ec4bf9198e20ca8c23dcf2b9c54adaf9b73e4601c0,1,overlap,UN015,NJH0156 NJH0157,UN015
+NJH0157,jh,Dataset/Train/Black Soil/Copy of images423.jpg,Black Soil,443a2732371510a23bd3e6ec4bf9198e20ca8c23dcf2b9c54adaf9b73e4601c0,1,overlap,UN015,NJH0156 NJH0157,UN015
+NJH0158,jh,Dataset/Train/Black Soil/Copy of images424(1).jpg,Black Soil,da47b700e09993734714ac8fa0a65a2d05500262d38bb49481fd6cee430eaff9,1,overlap,UN016,NJH0158 NJH0159,UN016
+NJH0159,jh,Dataset/Train/Black Soil/Copy of images424.jpg,Black Soil,da47b700e09993734714ac8fa0a65a2d05500262d38bb49481fd6cee430eaff9,1,overlap,UN016,NJH0158 NJH0159,UN016
+NJH0160,jh,Dataset/Train/Black Soil/Copy of images425(1).jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d,1,overlap,UN017,NJH0160 NJH0161 NJH0299 NJH0300,UN017
+NJH0161,jh,Dataset/Train/Black Soil/Copy of images425.jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d,1,overlap,UN017,NJH0160 NJH0161 NJH0299 NJH0300,UN017
+NJH0162,jh,Dataset/Train/Black Soil/Copy of images427(1).jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39,1,overlap,UN019,NJH0162 NJH0163 NJH0301 NJH0302,UN019
+NJH0163,jh,Dataset/Train/Black Soil/Copy of images427.jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39,1,overlap,UN019,NJH0162 NJH0163 NJH0301 NJH0302,UN019
+NJH0164,jh,Dataset/Train/Black Soil/Copy of images428(1).jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda,1,overlap,UN021,NJH0164 NJH0165 NJH0303 NJH0304,UN021
+NJH0165,jh,Dataset/Train/Black Soil/Copy of images428.jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda,1,overlap,UN021,NJH0164 NJH0165 NJH0303 NJH0304,UN021
+NJH0166,jh,Dataset/Train/Black Soil/Copy of images429(1).jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300,1,overlap,UN022,NJH0166 NJH0167 NJH0305 NJH0306,UN022
+NJH0167,jh,Dataset/Train/Black Soil/Copy of images429.jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300,1,overlap,UN022,NJH0166 NJH0167 NJH0305 NJH0306,UN022
+NJH0168,jh,Dataset/Train/Black Soil/Copy of images430.jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1,1,overlap,UN041,NJH0168 NJH0223 NJH0307 NJH0341,UN041
+NJH0169,jh,Dataset/Train/Black Soil/Copy of images431(1).jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2,1,overlap,UN023,NJH0169 NJH0170 NJH0308 NJH0309,UN023
+NJH0170,jh,Dataset/Train/Black Soil/Copy of images431.jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2,1,overlap,UN023,NJH0169 NJH0170 NJH0308 NJH0309,UN023
+NJH0171,jh,Dataset/Train/Black Soil/Copy of images432(1).jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4,1,overlap,UN024,NJH0171 NJH0172 NJH0310 NJH0311,UN024
+NJH0172,jh,Dataset/Train/Black Soil/Copy of images432.jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4,1,overlap,UN024,NJH0171 NJH0172 NJH0310 NJH0311,UN024
+NJH0173,jh,Dataset/Train/Black Soil/Copy of images433.jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376,1,overlap,UM123,NJH0173 NJH0224 NJH0312 NJH0342,UM123
+NJH0174,jh,Dataset/Train/Black Soil/Copy of images434.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd,1,overlap,UN044,NJH0050 NJH0174 NJH0225 NJH0313 NJH0343,UN044
+NJH0175,jh,Dataset/Train/Black Soil/Copy of images435(1).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9,1,overlap,UN026,NJH0051 NJH0052 NJH0175 NJH0176 NJH0276 NJH0314 NJH0315,UN026
+NJH0176,jh,Dataset/Train/Black Soil/Copy of images435.jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9,1,overlap,UN026,NJH0051 NJH0052 NJH0175 NJH0176 NJH0276 NJH0314 NJH0315,UN026
+NJH0177,jh,Dataset/Train/Black Soil/Copy of images436(1).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6,1,overlap,UN027,NJH0053 NJH0054 NJH0177 NJH0178 NJH0277 NJH0316 NJH0317,UN027
+NJH0178,jh,Dataset/Train/Black Soil/Copy of images436.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6,1,overlap,UN027,NJH0053 NJH0054 NJH0177 NJH0178 NJH0277 NJH0316 NJH0317,UN027
+NJH0179,jh,Dataset/Train/Black Soil/Copy of images437(1).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09,1,overlap,UN028,NJH0055 NJH0056 NJH0179 NJH0180 NJH0318 NJH0319,UN028
+NJH0180,jh,Dataset/Train/Black Soil/Copy of images437.jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09,1,overlap,UN028,NJH0055 NJH0056 NJH0179 NJH0180 NJH0318 NJH0319,UN028
+NJH0181,jh,Dataset/Train/Black Soil/Copy of indian-soils-6.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de,1,overlap,UN043,NJH0057 NJH0181 NJH0226 NJH0320 NJH0344,UN043
+NJH0182,jh,Dataset/Train/Black Soil/Copy of kalimitti2.jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa,1,overlap,UN051,NJH0058 NJH0182 NJH0227 NJH0321,UN051
+NJH0183,jh,Dataset/Train/Black Soil/Sample4.30.jpg,Black Soil,86c93ccea91d44a45f303c94d5a0eafe83313d5b2059c3aadc98bfce388019a8,1,overlap,UM134,NJH0059 NJH0183 NJH0278,UM134
+NJH0184,jh,Dataset/Train/Black Soil/Sample7.0.jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562,1,overlap,UM135,NJH0048 NJH0060 NJH0184 NJH0279,UM135
+NJH0185,jh,Dataset/Train/Black Soil/Sample7.120.jpg,Black Soil,120401d57a8c96523316af728a3685807d76acbe7472053b913667768336e510,1,overlap,UM184,NJH0185,UM184
+NJH0186,jh,Dataset/Train/Black Soil/Sample7.150.jpg,Black Soil,046fd187eab843d966cb00a7d26ba6e76c19a63cf26bcd9f0c46f60a8d4e587e,1,overlap,UM185,NJH0186,UM185
+NJH0187,jh,Dataset/Train/Black Soil/Sample7.180.jpg,Black Soil,6da04d8a1dbd8377258c348f6e6bbcd88980606592c7dfd49b52718e3cac4ea7,1,overlap,UM186,NJH0187,UM186
+NJH0188,jh,Dataset/Train/Black Soil/Sample7.30.jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a,1,overlap,UM136,NJH0049 NJH0061 NJH0188 NJH0280,UM136
+NJH0189,jh,Dataset/Train/Black Soil/Sample7.60.jpg,Black Soil,1d2f39b68b2a70eab4e0b0e518a50b4fe8737b8709e271c131555843c5f4fade,1,overlap,UM181,NJH0189,UM181
+NJH0190,jh,Dataset/Train/Black Soil/Sample7.90.jpg,Black Soil,4f8a91e9643c8d1209ece7b5ed36a61f95614fdbfab0bb95a6624cf5094acb54,1,overlap,UM182,NJH0190,UM182
+NJH0191,jh,Dataset/Train/Black Soil/image27.jpeg,Black Soil,3a048b4f2ae612163c886c5e7421d4cab3c27db1369fdfa7632f65df5fb6fd38,1,overlap,UM001,NJH0062 NJH0063 NJH0191 NJH0322,UM001
+NJH0192,jh,Dataset/Train/Black Soil/images258.jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212,1,overlap,B30,NJH0064 NJH0065 NJH0192 NJH0323 NSIM0040 NSIM0041,B30 UN052
+NJH0193,jh,Dataset/Train/Black Soil/images267.jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec,1,overlap,UN053,NJH0066 NJH0067 NJH0193 NJH0281 NJH0324,UN053
+NJH0194,jh,Dataset/Train/Black Soil/images271.jpg,Black Soil,d586611151f4d52d8039e90e88709c270e80177894a06049de4c3561c4d9f459,1,overlap,UN055,NJH0068 NJH0069 NJH0194,UN055
+NJH0195,jh,Dataset/Train/Black Soil/images274.jpg,Black Soil,6bb1fab36164da0a4e063e5b81ca18a5710889f42e56eec6a1a9d47079b6cead,1,overlap,UN056,NJH0070 NJH0071 NJH0195,UN056
+NJH0196,jh,Dataset/Train/Black Soil/images280.jpg,Black Soil,01aae6348093970f43373baf6291d36866d4416ea718a34cdd712964d02513da,1,overlap,UN001,NJH0072 NJH0073 NJH0196,UN001
+NJH0197,jh,Dataset/Train/Black Soil/images281.jpg,Black Soil,027c7b4aa77bc131bcc1db91ed6736150966637174a07f2d27c98f98833d3d39,1,overlap,UN006,NJH0074 NJH0075 NJH0197,UN006
+NJH0198,jh,Dataset/Train/Black Soil/images284.jpg,Black Soil,a9e18a3fe1eb6e958911843baef0b0e0e0333dc4d7ad1c66d80c914de1110aab,1,overlap,UN005,NJH0076 NJH0077 NJH0198,UN005
+NJH0199,jh,Dataset/Train/Black Soil/images287.jpg,Black Soil,27def18a99c4e4bb909edaeb34ba1565c18ec2bf117f5225bae8fc436d33bb72,1,overlap,UN032,NJH0078 NJH0079 NJH0199,UN032
+NJH0200,jh,Dataset/Train/Black Soil/images298.jpg,Black Soil,f2acedcce0ddb1563681a99c2a4ee8c6b6b6178e2f1debf7111f32d6c7319a11,1,overlap,UN020,NJH0080 NJH0081 NJH0200,UN020
+NJH0201,jh,Dataset/Train/Black Soil/images305.jpg,Black Soil,59e0e71b33c79ceeb27f2188f1b65d2a70a49ec03a06e896531da4041129cf52,1,overlap,UN033,NJH0082 NJH0083 NJH0201,UN033
+NJH0202,jh,Dataset/Train/Black Soil/images318.jpg,Black Soil,61f9112a8aa8d83eedd8e669f8708fb5ce96a77c5f4a72faf0ac9670b100d61c,1,overlap,UN046,NJH0084 NJH0085 NJH0202,UN046
+NJH0203,jh,Dataset/Train/Black Soil/images337.jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91,1,overlap,UN057,NJH0086 NJH0087 NJH0203 NJH0282,UN057
+NJH0204,jh,Dataset/Train/Black Soil/images347.jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663,1,overlap,UN059,NJH0088 NJH0089 NJH0204 NJH0283 NJH0284,UN059
+NJH0205,jh,Dataset/Train/Black Soil/images350.jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c,1,overlap,UN060,NJH0090 NJH0091 NJH0205 NJH0285,UN060
+NJH0206,jh,Dataset/Train/Black Soil/images359.jpg,Black Soil,f88ed24b2b2cadd1e5a0bcd264ba57a33afa878b8edf9e5a50870d81dc768cbd,1,overlap,UN007,NJH0092 NJH0093 NJH0206,UN007
+NJH0207,jh,Dataset/Train/Black Soil/images363.jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d,1,overlap,UN008,NJH0094 NJH0095 NJH0207 NJH0325,UN008
+NJH0208,jh,Dataset/Train/Black Soil/images365.jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2,1,overlap,UN009,NJH0096 NJH0097 NJH0208 NJH0326,UN009
+NJH0209,jh,Dataset/Train/Black Soil/images371.jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800,1,overlap,UN010,NJH0098 NJH0099 NJH0209 NJH0327,UN010
+NJH0210,jh,Dataset/Train/Black Soil/images375.jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344,1,overlap,UN011,NJH0100 NJH0101 NJH0210 NJH0286 NJH0328,UN011
+NJH0211,jh,Dataset/Train/Black Soil/images386.jpg,Black Soil,032d6b4dadf6ec3e2afb5c9b5ded51cc2db95620e9dbf00550d9b5a013ca04f8,1,overlap,UN034,NJH0102 NJH0211 NJH0329,UN034
+NJH0212,jh,Dataset/Train/Black Soil/images391.jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173,1,overlap,UN013,NJH0105 NJH0106 NJH0212 NJH0287 NJH0330,UN013
+NJH0213,jh,Dataset/Train/Black Soil/images392.jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf,1,overlap,UN002,NJH0107 NJH0108 NJH0213 NJH0331,UN002
+NJH0214,jh,Dataset/Train/Black Soil/images393.jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796,1,overlap,UN003,NJH0109 NJH0110 NJH0214 NJH0332,UN003
+NJH0215,jh,Dataset/Train/Black Soil/images395.jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3,1,overlap,UN014,NJH0113 NJH0114 NJH0215 NJH0290 NJH0333,UN014
+NJH0216,jh,Dataset/Train/Black Soil/images396.jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125,1,overlap,UN025,NJH0115 NJH0116 NJH0216 NJH0334,UN025
+NJH0217,jh,Dataset/Train/Black Soil/images398.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d,1,overlap,UN030,NJH0119 NJH0120 NJH0217 NJH0292 NJH0293 NJH0335,UN030
+NJH0218,jh,Dataset/Train/Black Soil/images399.jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11,1,overlap,UN037,NJH0121 NJH0218 NJH0294 NJH0336,UN037
+NJH0219,jh,Dataset/Train/Black Soil/images400.jpg,Black Soil,cefbba302e61575b5dc302b22d2a1b82c6aaa3eaa70a49255e26e4b509bda987,1,overlap,UN038,NJH0122 NJH0219 NJH0337,UN038
+NJH0220,jh,Dataset/Train/Black Soil/images401.jpg,Black Soil,9e899dc6927f39d1910d1968e2de9425b884437475d5102c4190e6fdd79c5220,1,overlap,UM065,NJH0123 NJH0220 NJH0338,UM065
+NJH0221,jh,Dataset/Train/Black Soil/images403.jpg,Black Soil,92db2b934345fc770304645d38c8f13030cb98c9838d523933cabcee1c3e9011,1,overlap,UN039,NJH0124 NJH0221 NJH0339,UN039
+NJH0222,jh,Dataset/Train/Black Soil/images404.jpg,Black Soil,bfbd9068944d5d415f62de9bc80d31dae2b14b1b0338bf886800dea0293d0f3d,1,overlap,UN040,NJH0125 NJH0222 NJH0340,UN040
+NJH0223,jh,Dataset/Train/Black Soil/images430.jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1,1,overlap,UN041,NJH0168 NJH0223 NJH0307 NJH0341,UN041
+NJH0224,jh,Dataset/Train/Black Soil/images433.jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376,1,overlap,UM123,NJH0173 NJH0224 NJH0312 NJH0342,UM123
+NJH0225,jh,Dataset/Train/Black Soil/images434.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd,1,overlap,UN044,NJH0050 NJH0174 NJH0225 NJH0313 NJH0343,UN044
+NJH0226,jh,Dataset/Train/Black Soil/indian-soils-6.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de,1,overlap,UN043,NJH0057 NJH0181 NJH0226 NJH0320 NJH0344,UN043
+NJH0227,jh,Dataset/Train/Black Soil/kalimitti2.jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa,1,overlap,UN051,NJH0058 NJH0182 NJH0227 NJH0321,UN051
+NJH0228,jh,Dataset/Train/Black Soil/photo_2022-06-01_07-07-32.jpg,Black Soil,19272d73cc74c51d5eafac6d7b1d291a63ab72fb31e2ee228102502db5207615,1,overlap,UM177,NJH0228,UM177
+NJH0229,jh,Dataset/test/Black Soil/Black_1.jpg,Black Soil,cec805a9bd952bd4f11f201a658198fb97c2b60d836b4e7737522ce24125ee23,1,overlap,UM201,NJH0001 NJH0229,UM201
+NJH0230,jh,Dataset/test/Black Soil/Black_10.jpg,Black Soil,1ac6b604f014eb2c7d6013824a7a493cf8af35125fed6b5f9037f9db910bc2a0,1,overlap,UM211,NJH0002 NJH0230,UM211
+NJH0231,jh,Dataset/test/Black Soil/Black_11.jpg,Black Soil,aab803189bc311b11d69589231a2cad908ae06fb0937c82d28db1f489937b141,1,overlap,UM212,NJH0003 NJH0231,UM212
+NJH0232,jh,Dataset/test/Black Soil/Black_12.jpg,Black Soil,9a789346b10aab7c78275c6966580a21860fdf6fc68e13719c70c25782aa7b6b,1,overlap,UM213,NJH0004 NJH0232,UM213
+NJH0233,jh,Dataset/test/Black Soil/Black_13.jpg,Black Soil,3ac8f600e390fa4a5b84f82278639f3e2f3e41ba37531646c6fd396fa2a4b50a,1,overlap,UM215,NJH0005 NJH0233,UM215
+NJH0234,jh,Dataset/test/Black Soil/Black_14.jpg,Black Soil,35376dac3b8b905213747ee422f0609c392a2386a3747bc9779c62eb486be070,1,overlap,UM216,NJH0006 NJH0234,UM216
+NJH0235,jh,Dataset/test/Black Soil/Black_15.jpg,Black Soil,b6f314a21829b45bf0965ce99ad8cadfcae3be6d924d03a26b45d79222bbdc8b,1,overlap,UM217,NJH0007 NJH0235,UM217
+NJH0236,jh,Dataset/test/Black Soil/Black_16.jpg,Black Soil,e58e65b73a639ec57bb4f21b46285ed3502efe4fa5cdf6f5a8aff5250dbaf2f1,1,overlap,UM218,NJH0008 NJH0236,UM218
+NJH0237,jh,Dataset/test/Black Soil/Black_17.jpg,Black Soil,fc8eac0ee560dd476e5febd20f75776e90c9cb2c0d7ac246085dd9fc3c9dec39,1,overlap,UM219,NJH0009 NJH0237,UM219
+NJH0238,jh,Dataset/test/Black Soil/Black_18.jpg,Black Soil,d3c884aa04c2ac6e18f55dd223ca43b0ca06a77a575f1d71e9ed1b7b1c0a8f67,1,overlap,UM220,NJH0010 NJH0238,UM220
+NJH0239,jh,Dataset/test/Black Soil/Black_19.jpg,Black Soil,cc46b338a81a67126e7d1e1eb08ede291bb4978f01c403b73e190cecc78893bb,1,overlap,UM221,NJH0011 NJH0239,UM221
+NJH0240,jh,Dataset/test/Black Soil/Black_2.jpg,Black Soil,fd7b5376d41b8d5e634c232b8bc57d919fec8ed2a29e363639c00bca3acdeafd,1,overlap,UM202,NJH0012 NJH0240,UM202
+NJH0241,jh,Dataset/test/Black Soil/Black_20.jpg,Black Soil,4603ccfaadb098fb0c0bfce452b26fcee9d41fc391b8e5257493c7a311169f1d,1,overlap,UM222,NJH0013 NJH0241,UM222
+NJH0242,jh,Dataset/test/Black Soil/Black_21.jpg,Black Soil,490c112cd0293ebbbf2404d13737674a5182f425bbd6bbee5755aac9047c6d6d,1,overlap,UM223,NJH0014 NJH0242,UM223
+NJH0243,jh,Dataset/test/Black Soil/Black_22.jpg,Black Soil,fff286d0fb86326eed30ebb624743b666d02c6b96f7e067fd4fe0ef18f02305a,1,overlap,UM224,NJH0015 NJH0243,UM224
+NJH0244,jh,Dataset/test/Black Soil/Black_23.jpg,Black Soil,f1f23f487a9e25c17128898ff9f8bacabb2d03bab0400240a74267d0fde18b26,1,overlap,UM226,NJH0016 NJH0244,UM226
+NJH0245,jh,Dataset/test/Black Soil/Black_24.jpg,Black Soil,86bdbf64be7385e5637a4f6742f02ffa2e14552b156a251ae16ebbb9abbd27dc,1,overlap,UM227,NJH0017 NJH0245,UM227
+NJH0246,jh,Dataset/test/Black Soil/Black_25.jpg,Black Soil,9b55154f310f003d232a7f076ba680bb6469999640fe6faee65a9aa811900591,1,overlap,UM228,NJH0018 NJH0246,UM228
+NJH0247,jh,Dataset/test/Black Soil/Black_26.jpg,Black Soil,2f17d9ccab8a28b29d881ee5f4f90922cb0650a8099ad565602d7853f73753c5,1,overlap,UM229,NJH0019 NJH0247,UM229
+NJH0248,jh,Dataset/test/Black Soil/Black_27.jpg,Black Soil,da31cb596fc34293c259cb6b101f5afece90f1994bf933f9b1286247f4008e5b,1,overlap,UM230,NJH0020 NJH0248,UM230
+NJH0249,jh,Dataset/test/Black Soil/Black_28.jpg,Black Soil,9a097e1b39babed2a2d26b77d7b0917c597f41c2c15b1dc4b8dd0a3f3be9eae0,1,overlap,UM231,NJH0021 NJH0249,UM231
+NJH0250,jh,Dataset/test/Black Soil/Black_29.jpg,Black Soil,586a67a430294c482f72135829c5f7a6ce29864f062845f0617b6180d7bd7850,1,overlap,UM232,NJH0022 NJH0250,UM232
+NJH0251,jh,Dataset/test/Black Soil/Black_3.jpg,Black Soil,deed611bab2bd290234fc448d668f53ccf3ced0aa8f4e613378022a07a7f7475,1,overlap,UM204,NJH0023 NJH0251,UM204
+NJH0252,jh,Dataset/test/Black Soil/Black_30.jpg,Black Soil,1520ee0cb29cb6348cbf37d76afb54f59075e3b2e43cf81995fdd4903ab65be7,1,overlap,UM233,NJH0024 NJH0252,UM233
+NJH0253,jh,Dataset/test/Black Soil/Black_31.jpg,Black Soil,d283c70d116161404597e2dd726e9a7225580b4a992542952b4044849b173142,1,overlap,UM234,NJH0025 NJH0253,UM234
+NJH0254,jh,Dataset/test/Black Soil/Black_32.jpg,Black Soil,2088703c0d18bb83153ca035fa50a706b33da2bec870b2058752eed7e83e3266,1,overlap,UM235,NJH0026 NJH0254,UM235
+NJH0255,jh,Dataset/test/Black Soil/Black_33.jpg,Black Soil,78a0beda778929ccf89e4fa4daddef460ada89b78a5c59e9d603597d6023e993,1,overlap,UM237,NJH0027 NJH0255,UM237
+NJH0256,jh,Dataset/test/Black Soil/Black_34.jpg,Black Soil,2379519a0aea1e1f9fce0483c55aa82506720bb55ca3d8cac526d808aa0cf470,1,overlap,UM238,NJH0028 NJH0256,UM238
+NJH0257,jh,Dataset/test/Black Soil/Black_35.jpg,Black Soil,027c1b2ae3b4436b8d7d8e055d5886827c37776100b33bed23c08f5c7aa36484,1,overlap,UM239,NJH0029 NJH0257,UM239
+NJH0258,jh,Dataset/test/Black Soil/Black_36.jpg,Black Soil,14116add5cc628c36338a6774f6aabc88112d139cf4e725acf1a28a7dcaacdd1,1,overlap,UM240,NJH0030 NJH0258,UM240
+NJH0259,jh,Dataset/test/Black Soil/Black_37.jpg,Black Soil,b67551d0cf42e6a74d5b1fa17b3a81e3632aabb4adecb377fb9ea8ef6ffa5897,1,overlap,UM241,NJH0031 NJH0259,UM241
+NJH0260,jh,Dataset/test/Black Soil/Black_38.jpg,Black Soil,e59b9333a3bef4a94ae42d8765faaad2ab3173d6c2d0f8c9431c1fca7fc6b699,1,overlap,UM242,NJH0032 NJH0260,UM242
+NJH0261,jh,Dataset/test/Black Soil/Black_39.jpg,Black Soil,b6076d55732273ae1bb1143c9e6bb7d129c9fe1010234e40607c2c54c0d17822,1,overlap,UM243,NJH0033 NJH0261,UM243
+NJH0262,jh,Dataset/test/Black Soil/Black_4.jpg,Black Soil,930d29513b53c054a202772decfdf23a2ec0c8e6f73abfd7be48f06d4b0d33c8,1,overlap,UM205,NJH0034 NJH0262,UM205
+NJH0263,jh,Dataset/test/Black Soil/Black_40.jpg,Black Soil,6d99632b562d1e7b8e529d71611bc5617a08cdec60c49794aaff80c0fc0132dd,1,overlap,UM244,NJH0035 NJH0263,UM244
+NJH0264,jh,Dataset/test/Black Soil/Black_41.jpg,Black Soil,e3acf74cc1cebc9002df4e78146c3b9c14d8172f4b50d264d3ddcc32b1f1565a,1,overlap,UM245,NJH0036 NJH0264,UM245
+NJH0265,jh,Dataset/test/Black Soil/Black_42.jpg,Black Soil,9f84163510dfad94248e86ebfc6194a23a24e764862097303a0a309f52bfc79e,1,overlap,UM246,NJH0037 NJH0265,UM246
+NJH0266,jh,Dataset/test/Black Soil/Black_43.jpg,Black Soil,2e6fdb7fd0532f0e4c451079bc80cc26423eb34ac788d9096464e1b37c6ef5ff,1,overlap,UM248,NJH0038 NJH0266,UM248
+NJH0267,jh,Dataset/test/Black Soil/Black_44.jpg,Black Soil,bb5fc88d1a9f40bc1825ba4a31582e7a8888e487a5ef9bc91d26d4469e04e3b1,1,overlap,UM249,NJH0039 NJH0267,UM249
+NJH0268,jh,Dataset/test/Black Soil/Black_45.jpg,Black Soil,1cb83dbd0e9144a34948bcafbe3dc2ca55fdf38541ca0e890b6e87b1c1f75abc,1,overlap,UM250,NJH0040 NJH0268,UM250
+NJH0269,jh,Dataset/test/Black Soil/Black_46.jpg,Black Soil,49a143ac69c898f4f494955c450cb00113b739fbfaa1e79053f94f4888bd6bd3,1,overlap,UM251,NJH0041 NJH0269,UM251
+NJH0270,jh,Dataset/test/Black Soil/Black_47.jpg,Black Soil,ec08606a611eeb36ee32ae32bb82e39018758c641ba978b34bf4bafd76cd4739,1,overlap,UM252,NJH0042 NJH0270,UM252
+NJH0271,jh,Dataset/test/Black Soil/Black_5.jpg,Black Soil,c0c346fccc1de4e27f31aef9a4185b6b712af864e94128e7103bbe24f2ab0a93,1,overlap,UM206,NJH0043 NJH0271,UM206
+NJH0272,jh,Dataset/test/Black Soil/Black_6.jpg,Black Soil,084f7100d03c6ccdd2b4d91ef0d49510b57222f046a0acf10720750a60695f36,1,overlap,UM207,NJH0044 NJH0272,UM207
+NJH0273,jh,Dataset/test/Black Soil/Black_7.jpg,Black Soil,11cb1fd41c13e702ca24d4c9658a4a5a1f06ae539d21cf51e682a7323881092c,1,overlap,UM208,NJH0045 NJH0273,UM208
+NJH0274,jh,Dataset/test/Black Soil/Black_8.jpg,Black Soil,3d905bfa4a672a7ebc95af95efc05c5175f6453f2970fce5054b9993f9811618,1,overlap,B08,NJH0046 NJH0274 NSIM0006,B08
+NJH0275,jh,Dataset/test/Black Soil/Black_9.jpg,Black Soil,2e6be3595d08ecdcf1d9bfcb7f8e006e1b4ec5d3b6c54b44d9bcfb85d9137009,1,overlap,UM210,NJH0047 NJH0275,UM210
+NJH0276,jh,Dataset/test/Black Soil/Copy of Copy of images435(1).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9,1,overlap,UN026,NJH0051 NJH0052 NJH0175 NJH0176 NJH0276 NJH0314 NJH0315,UN026
+NJH0277,jh,Dataset/test/Black Soil/Copy of Copy of images436.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6,1,overlap,UN027,NJH0053 NJH0054 NJH0177 NJH0178 NJH0277 NJH0316 NJH0317,UN027
+NJH0278,jh,Dataset/test/Black Soil/Copy of Sample4.30.jpg,Black Soil,86c93ccea91d44a45f303c94d5a0eafe83313d5b2059c3aadc98bfce388019a8,1,overlap,UM134,NJH0059 NJH0183 NJH0278,UM134
+NJH0279,jh,Dataset/test/Black Soil/Copy of Sample7.0.jpg,Black Soil,66a1789eba715069fccb7f3a34f5df40ea5321e3d3584c366ba5be17d3058562,1,overlap,UM135,NJH0048 NJH0060 NJH0184 NJH0279,UM135
+NJH0280,jh,Dataset/test/Black Soil/Copy of Sample7.30.jpg,Black Soil,30239b0e177442808c3838a810f862d5b2132b7e4a03fff49b6a1569680e062a,1,overlap,UM136,NJH0049 NJH0061 NJH0188 NJH0280,UM136
+NJH0281,jh,Dataset/test/Black Soil/Copy of images267(1).jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec,1,overlap,UN053,NJH0066 NJH0067 NJH0193 NJH0281 NJH0324,UN053
+NJH0282,jh,Dataset/test/Black Soil/Copy of images337(1).jpg,Black Soil,65f799cd997b13bf2df0d162f77922b122919aef01c64a4f2c5c69cf9402bc91,1,overlap,UN057,NJH0086 NJH0087 NJH0203 NJH0282,UN057
+NJH0283,jh,Dataset/test/Black Soil/Copy of images347(1).jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663,1,overlap,UN059,NJH0088 NJH0089 NJH0204 NJH0283 NJH0284,UN059
+NJH0284,jh,Dataset/test/Black Soil/Copy of images347.jpg,Black Soil,cfb7f626a480c7665db807d14596554e13a1fded4044ddddafa0a667da355663,1,overlap,UN059,NJH0088 NJH0089 NJH0204 NJH0283 NJH0284,UN059
+NJH0285,jh,Dataset/test/Black Soil/Copy of images350.jpg,Black Soil,542f146d1c379b6b7c74f58c74cbe78ab7d0ecbb159e79430b810cdf14953d7c,1,overlap,UN060,NJH0090 NJH0091 NJH0205 NJH0285,UN060
+NJH0286,jh,Dataset/test/Black Soil/Copy of images375(1).jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344,1,overlap,UN011,NJH0100 NJH0101 NJH0210 NJH0286 NJH0328,UN011
+NJH0287,jh,Dataset/test/Black Soil/Copy of images391.jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173,1,overlap,UN013,NJH0105 NJH0106 NJH0212 NJH0287 NJH0330,UN013
+NJH0288,jh,Dataset/test/Black Soil/Copy of images394(1).jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86,1,overlap,UN004,NJH0111 NJH0112 NJH0288 NJH0289,UN004
+NJH0289,jh,Dataset/test/Black Soil/Copy of images394.jpg,Black Soil,a11edf49434d61d0472e148b2cf1038a401158f1d9ed050f9d84ca002693ea86,1,overlap,UN004,NJH0111 NJH0112 NJH0288 NJH0289,UN004
+NJH0290,jh,Dataset/test/Black Soil/Copy of images395(1).jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3,1,overlap,UN014,NJH0113 NJH0114 NJH0215 NJH0290 NJH0333,UN014
+NJH0291,jh,Dataset/test/Black Soil/Copy of images397(1).jpg,Black Soil,5a9080affd11187d0637819c92563362f83294bfd87d02998b56dc10febd5bb6,1,overlap,UN018,NJH0117 NJH0118 NJH0291,UN018
+NJH0292,jh,Dataset/test/Black Soil/Copy of images398(1).jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d,1,overlap,UN030,NJH0119 NJH0120 NJH0217 NJH0292 NJH0293 NJH0335,UN030
+NJH0293,jh,Dataset/test/Black Soil/Copy of images398.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d,1,overlap,UN030,NJH0119 NJH0120 NJH0217 NJH0292 NJH0293 NJH0335,UN030
+NJH0294,jh,Dataset/test/Black Soil/Copy of images399.jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11,1,overlap,UN037,NJH0121 NJH0218 NJH0294 NJH0336,UN037
+NJH0295,jh,Dataset/test/Black Soil/Copy of images410(1).jpg,Black Soil,e6045b6485011d2c7197ce783a5231bcf3619609bd9c2b4352989e25f563a3c4,1,overlap,UN063,NJH0134 NJH0135 NJH0295,UN063
+NJH0296,jh,Dataset/test/Black Soil/Copy of images413(1).jpg,Black Soil,1e26d6198f5b272a3d83b59ba967e777cd9dc5e4456da59ccaa688a56fdc6f83,1,overlap,UN064,NJH0136 NJH0137 NJH0296,UN064
+NJH0297,jh,Dataset/test/Black Soil/Copy of images414(1).jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41,1,overlap,UN047,NJH0138 NJH0139 NJH0297 NJH0298,UN047
+NJH0298,jh,Dataset/test/Black Soil/Copy of images414.jpg,Black Soil,3c320459d026b848ff97c9694f735b0fc2d1db01efe0493ea3de7c7c67ac6e41,1,overlap,UN047,NJH0138 NJH0139 NJH0297 NJH0298,UN047
+NJH0299,jh,Dataset/test/Black Soil/Copy of images425(1).jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d,1,overlap,UN017,NJH0160 NJH0161 NJH0299 NJH0300,UN017
+NJH0300,jh,Dataset/test/Black Soil/Copy of images425.jpg,Black Soil,abcc108e0ff7ef17852eda89db27d052c62bf764661c7e23b1bfd28eaf3ed20d,1,overlap,UN017,NJH0160 NJH0161 NJH0299 NJH0300,UN017
+NJH0301,jh,Dataset/test/Black Soil/Copy of images427(1).jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39,1,overlap,UN019,NJH0162 NJH0163 NJH0301 NJH0302,UN019
+NJH0302,jh,Dataset/test/Black Soil/Copy of images427.jpg,Black Soil,b50f6eed01bad4397765ec0a4783d1bba403e8cf7708d8bf7d51830f3df14e39,1,overlap,UN019,NJH0162 NJH0163 NJH0301 NJH0302,UN019
+NJH0303,jh,Dataset/test/Black Soil/Copy of images428(1).jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda,1,overlap,UN021,NJH0164 NJH0165 NJH0303 NJH0304,UN021
+NJH0304,jh,Dataset/test/Black Soil/Copy of images428.jpg,Black Soil,131544ea6ebc22e844ae7117c5cb54ab20139a23785ccaa5bbb77dbdb26c8eda,1,overlap,UN021,NJH0164 NJH0165 NJH0303 NJH0304,UN021
+NJH0305,jh,Dataset/test/Black Soil/Copy of images429(1).jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300,1,overlap,UN022,NJH0166 NJH0167 NJH0305 NJH0306,UN022
+NJH0306,jh,Dataset/test/Black Soil/Copy of images429.jpg,Black Soil,f3ea51a967aa0ac4c351ecf5d3ebd487cd14dffddd6c2b338472386d45183300,1,overlap,UN022,NJH0166 NJH0167 NJH0305 NJH0306,UN022
+NJH0307,jh,Dataset/test/Black Soil/Copy of images430.jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1,1,overlap,UN041,NJH0168 NJH0223 NJH0307 NJH0341,UN041
+NJH0308,jh,Dataset/test/Black Soil/Copy of images431(1).jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2,1,overlap,UN023,NJH0169 NJH0170 NJH0308 NJH0309,UN023
+NJH0309,jh,Dataset/test/Black Soil/Copy of images431.jpg,Black Soil,b579a67f02b76a4c5e0d330dc6b75d6947da3f12f8440c3320a2f6e2ed4f87b2,1,overlap,UN023,NJH0169 NJH0170 NJH0308 NJH0309,UN023
+NJH0310,jh,Dataset/test/Black Soil/Copy of images432(1).jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4,1,overlap,UN024,NJH0171 NJH0172 NJH0310 NJH0311,UN024
+NJH0311,jh,Dataset/test/Black Soil/Copy of images432.jpg,Black Soil,6e398214f81392a4176a9349791ed816e20d6413071a18c73cf5ab6069b9bdc4,1,overlap,UN024,NJH0171 NJH0172 NJH0310 NJH0311,UN024
+NJH0312,jh,Dataset/test/Black Soil/Copy of images433.jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376,1,overlap,UM123,NJH0173 NJH0224 NJH0312 NJH0342,UM123
+NJH0313,jh,Dataset/test/Black Soil/Copy of images434.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd,1,overlap,UN044,NJH0050 NJH0174 NJH0225 NJH0313 NJH0343,UN044
+NJH0314,jh,Dataset/test/Black Soil/Copy of images435(1).jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9,1,overlap,UN026,NJH0051 NJH0052 NJH0175 NJH0176 NJH0276 NJH0314 NJH0315,UN026
+NJH0315,jh,Dataset/test/Black Soil/Copy of images435.jpg,Black Soil,d673761e1368b175a1d01370ab0958b269f2e5d1af5864f52075f88314544bc9,1,overlap,UN026,NJH0051 NJH0052 NJH0175 NJH0176 NJH0276 NJH0314 NJH0315,UN026
+NJH0316,jh,Dataset/test/Black Soil/Copy of images436(1).jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6,1,overlap,UN027,NJH0053 NJH0054 NJH0177 NJH0178 NJH0277 NJH0316 NJH0317,UN027
+NJH0317,jh,Dataset/test/Black Soil/Copy of images436.jpg,Black Soil,2065d92095d023c3cbc0b627c21d282dfcaed4ba8b9374476d0125ea36980cf6,1,overlap,UN027,NJH0053 NJH0054 NJH0177 NJH0178 NJH0277 NJH0316 NJH0317,UN027
+NJH0318,jh,Dataset/test/Black Soil/Copy of images437(1).jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09,1,overlap,UN028,NJH0055 NJH0056 NJH0179 NJH0180 NJH0318 NJH0319,UN028
+NJH0319,jh,Dataset/test/Black Soil/Copy of images437.jpg,Black Soil,740cfa25672308b8fd8f8bf742d92c424f612dfdf536bc212b51dd2ec3633e09,1,overlap,UN028,NJH0055 NJH0056 NJH0179 NJH0180 NJH0318 NJH0319,UN028
+NJH0320,jh,Dataset/test/Black Soil/Copy of indian-soils-6.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de,1,overlap,UN043,NJH0057 NJH0181 NJH0226 NJH0320 NJH0344,UN043
+NJH0321,jh,Dataset/test/Black Soil/Copy of kalimitti2.jpg,Black Soil,a021c55aee8f71a5d66f4ae4ba3f096961b33afb21f52f72023d73b760cb68aa,1,overlap,UN051,NJH0058 NJH0182 NJH0227 NJH0321,UN051
+NJH0322,jh,Dataset/test/Black Soil/image27.jpeg,Black Soil,3a048b4f2ae612163c886c5e7421d4cab3c27db1369fdfa7632f65df5fb6fd38,1,overlap,UM001,NJH0062 NJH0063 NJH0191 NJH0322,UM001
+NJH0323,jh,Dataset/test/Black Soil/images258.jpg,Black Soil,d603d4133ccdb2e5273b76c70e2f8f36d3fe7373ac6c71fae6ac8179c5145212,1,overlap,B30,NJH0064 NJH0065 NJH0192 NJH0323 NSIM0040 NSIM0041,B30 UN052
+NJH0324,jh,Dataset/test/Black Soil/images267.jpg,Black Soil,5424fc581ca0bff43f0c7399ae4bcb270e91c79a19418b35e27d93e1bf6c3dec,1,overlap,UN053,NJH0066 NJH0067 NJH0193 NJH0281 NJH0324,UN053
+NJH0325,jh,Dataset/test/Black Soil/images363.jpg,Black Soil,cda81d51af1c8ed00ccca3d0ca7338608147e52ac48476bd5e738311df4c376d,1,overlap,UN008,NJH0094 NJH0095 NJH0207 NJH0325,UN008
+NJH0326,jh,Dataset/test/Black Soil/images365.jpg,Black Soil,31f22eb5d82e4dcdc2d4e95ee000b2f4119e6a6cf7b3aefbb0b23257aa0bbff2,1,overlap,UN009,NJH0096 NJH0097 NJH0208 NJH0326,UN009
+NJH0327,jh,Dataset/test/Black Soil/images371.jpg,Black Soil,9fbca0bee211c087135b5e731d7a7dbdd3e358bc88a007b3b09095489c192800,1,overlap,UN010,NJH0098 NJH0099 NJH0209 NJH0327,UN010
+NJH0328,jh,Dataset/test/Black Soil/images375.jpg,Black Soil,c8ac8f62f6abad047dbea25f2c8e57c4b89bd5321b799311d1e6c5e7ee8c6344,1,overlap,UN011,NJH0100 NJH0101 NJH0210 NJH0286 NJH0328,UN011
+NJH0329,jh,Dataset/test/Black Soil/images386.jpg,Black Soil,032d6b4dadf6ec3e2afb5c9b5ded51cc2db95620e9dbf00550d9b5a013ca04f8,1,overlap,UN034,NJH0102 NJH0211 NJH0329,UN034
+NJH0330,jh,Dataset/test/Black Soil/images391.jpg,Black Soil,443cec711442ac81debfb7e957d218d82bbe66dac362cd60827aae3b11f4c173,1,overlap,UN013,NJH0105 NJH0106 NJH0212 NJH0287 NJH0330,UN013
+NJH0331,jh,Dataset/test/Black Soil/images392.jpg,Black Soil,7d06e7b87cb8c999af25ca9c95e48d9c05e854cf64f17640ef245e3777afb5bf,1,overlap,UN002,NJH0107 NJH0108 NJH0213 NJH0331,UN002
+NJH0332,jh,Dataset/test/Black Soil/images393.jpg,Black Soil,df3a061c87387290019c3b249ceffb7f7652d1ce9224a4737de4ee7f71a69796,1,overlap,UN003,NJH0109 NJH0110 NJH0214 NJH0332,UN003
+NJH0333,jh,Dataset/test/Black Soil/images395.jpg,Black Soil,c5f5efb82fee7844b0ac3dc87e4a373ded872a7289aa7f987bf40f4086b866a3,1,overlap,UN014,NJH0113 NJH0114 NJH0215 NJH0290 NJH0333,UN014
+NJH0334,jh,Dataset/test/Black Soil/images396.jpg,Black Soil,7ffac753b1b9444d8d07c3a84186662c8fba34ef6eb79e5b4bcebee63f7b8125,1,overlap,UN025,NJH0115 NJH0116 NJH0216 NJH0334,UN025
+NJH0335,jh,Dataset/test/Black Soil/images398.jpg,Black Soil,7f04e1c061e715f2b7616415f8859cbf796032490f181c3d59c75d449ca1258d,1,overlap,UN030,NJH0119 NJH0120 NJH0217 NJH0292 NJH0293 NJH0335,UN030
+NJH0336,jh,Dataset/test/Black Soil/images399.jpg,Black Soil,3225ca7ef0ea0ff1592a0f80efbe9fa66bb2bf6fed8336542cf626f60a788f11,1,overlap,UN037,NJH0121 NJH0218 NJH0294 NJH0336,UN037
+NJH0337,jh,Dataset/test/Black Soil/images400.jpg,Black Soil,cefbba302e61575b5dc302b22d2a1b82c6aaa3eaa70a49255e26e4b509bda987,1,overlap,UN038,NJH0122 NJH0219 NJH0337,UN038
+NJH0338,jh,Dataset/test/Black Soil/images401.jpg,Black Soil,9e899dc6927f39d1910d1968e2de9425b884437475d5102c4190e6fdd79c5220,1,overlap,UM065,NJH0123 NJH0220 NJH0338,UM065
+NJH0339,jh,Dataset/test/Black Soil/images403.jpg,Black Soil,92db2b934345fc770304645d38c8f13030cb98c9838d523933cabcee1c3e9011,1,overlap,UN039,NJH0124 NJH0221 NJH0339,UN039
+NJH0340,jh,Dataset/test/Black Soil/images404.jpg,Black Soil,bfbd9068944d5d415f62de9bc80d31dae2b14b1b0338bf886800dea0293d0f3d,1,overlap,UN040,NJH0125 NJH0222 NJH0340,UN040
+NJH0341,jh,Dataset/test/Black Soil/images430.jpg,Black Soil,d3aa6b978abcc219fc7207cd86c588e9837ec78231ad5fe30e990c0766360fe1,1,overlap,UN041,NJH0168 NJH0223 NJH0307 NJH0341,UN041
+NJH0342,jh,Dataset/test/Black Soil/images433.jpg,Black Soil,0c5c44a6e453c028bd2820af8b9991822deca1a3f203c35df008840d7c340376,1,overlap,UM123,NJH0173 NJH0224 NJH0312 NJH0342,UM123
+NJH0343,jh,Dataset/test/Black Soil/images434.jpg,Black Soil,c3f082dae16a0af3338c9a9ffda2410d91d6087eddc7a77f65d74fd41d0f80dd,1,overlap,UN044,NJH0050 NJH0174 NJH0225 NJH0313 NJH0343,UN044
+NJH0344,jh,Dataset/test/Black Soil/indian-soils-6.jpg,Black Soil,27257e29e7629fabed77ac6fd8864e04f496f76785b11e260bb59f6ebefe17de,1,overlap,UN043,NJH0057 NJH0181 NJH0226 NJH0320 NJH0344,UN043
+NSIM0001,sim,test/Black Soil/12_jpg.rf.fb534694e8fdaeddf81582d0668a635b.jpg,Black Soil,75c43072bc92c21d3c26573ec6aa0e71b7e48dfd4f7910d1b58779ea81a4b6db,1,overlap,B12,NSIM0001,B12
+NSIM0002,sim,test/Black Soil/15_jpg.rf.2456cd12542512acd6f463285e747b4a.jpg,Black Soil,be76910835fb8ca61c08b34ca114bef81c951d889bb68665869c22d43dc15d67,1,overlap,B15,NSIM0002,B15
+NSIM0003,sim,test/Black Soil/26_jpg.rf.a2aa82760697e7cc0070661d4fb4849c.jpg,Black Soil,bed23fc131d9d7aea7f5df9c8735415437492266eddaa3d1a62428bb160bb080,1,overlap,B26,NJH0150 NJH0151 NSIM0003,B26
+NSIM0004,sim,test/Black Soil/27_jpg.rf.d97142cdeb78b0c26d6a11cc3dc23808.jpg,Black Soil,5e169e30fe2499da4c00c9df6bf3a3f0adbc3db8d14338d6e25ad10f18ef2fbd,1,overlap,B27,NSIM0004,B27
+NSIM0005,sim,test/Black Soil/31_jpg.rf.5e9e80cc096d8874a79bb6d168befc53.jpg,Black Soil,bb7bf544ea3b88835aaed7f8112ee78be7dbaf0d7e5e7cf7d8bcca0c4c1fcae7,1,overlap,B31,NSIM0005,B31
+NSIM0006,sim,test/Black Soil/8_jpg.rf.d226c014a403ab466462f2711944c175.jpg,Black Soil,007a1a4baba71f8a357e2ec94eb4151143928bce62c4e25dcd25a5998e398fde,1,overlap,B08,NJH0046 NJH0274 NSIM0006,B08
+NSIM0007,sim,test/Laterite Soil/10_jpg.rf.fe995fcb7c79f672174ff93d5c47b752.jpg,Laterite Soil,e351025b52ce145dbabe88b0f8b39f299702466e183ca74efa1886e44669a31d,1,overlap,L10,NSIM0007 NSIM0100 NSIM0101,L10
+NSIM0008,sim,test/Laterite Soil/14_jpg.rf.72194ed5e80ba81d3f460d182fb84dc0.jpg,Laterite Soil,97f97b6eb855a1ef3401871fc18036220bedade520e113b316b75823be2b9c1b,1,overlap,L14,NSIM0008,L14 UR005
+NSIM0009,sim,test/Laterite Soil/28_jpg.rf.b375807d86d3f9e1f1a1393a61aff755.jpg,Laterite Soil,b081ff5adeee14e2fa8365a4a39cd823180229d5356c77a35eae05aa93c302d1,1,overlap,L28,NSIM0009,L28
+NSIM0010,sim,train/Black Soil/10_jpg.rf.b707ba46e79107fbb2f9b427a80b53de.jpg,Black Soil,b7b559faa3745419e3ae56788224fd18af9f1382f105c0b37a5b82256a44bb0a,1,overlap,B10,NSIM0010 NSIM0011,B10
+NSIM0011,sim,train/Black Soil/10_jpg.rf.bdc445e1005b3d378c14308fbab3d369.jpg,Black Soil,2c0ad61d8d7b2b0de1e8ad08a214ee402ee2cd83fcccfbd6fb7fc35ce0bd2aac,1,overlap,B10,NSIM0010 NSIM0011,B10
+NSIM0012,sim,train/Black Soil/13_jpg.rf.0a771216e15b6801d9b2a0a2a195b6fe.jpg,Black Soil,47454e91ece5ea7a918a306d93460ef30cf69bc203701c5339181d57d6fb1fb5,1,overlap,B13,NSIM0012 NSIM0013,B13
+NSIM0013,sim,train/Black Soil/13_jpg.rf.163359091df28a33d12d7a07cb68803d.jpg,Black Soil,24e7f263d1e5e4f82a2d6e0a753bf2decac64e394cab52d8f0f5ca1d2b51f3f6,1,overlap,B13,NSIM0012 NSIM0013,B13
+NSIM0014,sim,train/Black Soil/14_jpg.rf.0989187716611f4f40aaa86ab10cc195.jpg,Black Soil,678340bc4cfad70d348c2ec28d6257dddffbc847502f8bfec1cb7445e547a063,1,overlap,B14,NSIM0014 NSIM0015,B14
+NSIM0015,sim,train/Black Soil/14_jpg.rf.7c8159b7db7fa794d0232152e2cdeebd.jpg,Black Soil,1c7635de803bb98c8d897c7cb22f0d709576f98c87e3a7b70f97a513bb876b4b,1,overlap,B14,NSIM0014 NSIM0015,B14
+NSIM0016,sim,train/Black Soil/16_jpg.rf.1d9543e13f8a1c665d9ca5acb1a08d66.jpg,Black Soil,72908ca291d456a35b2a42e5e6b862bab7c6a50802058324fbfdf36481e5fe85,1,overlap,B16,NSIM0016 NSIM0017,B16
+NSIM0017,sim,train/Black Soil/16_jpg.rf.a1652e8d2c23f3064329855295bfe607.jpg,Black Soil,b1a9e0a9fdd2898dc4d3457f2a39a875e716c4292177c418f1068a770e4e4411,1,overlap,B16,NSIM0016 NSIM0017,B16
+NSIM0018,sim,train/Black Soil/17_jpg.rf.32673bff464c55d6ba530b159d44623e.jpg,Black Soil,bb265692539c70f7d4ab51d94b321fff2db2778cd4f625f24c50e60af2607f3f,1,overlap,B17,NSIM0018 NSIM0019,B17
+NSIM0019,sim,train/Black Soil/17_jpg.rf.d564d0f83ceb4ca41860dca58e6bac39.jpg,Black Soil,ddf857f9db148781fbb27a92ef6cd89ab2145ee1d75e4976603c9031efa25053,1,overlap,B17,NSIM0018 NSIM0019,B17
+NSIM0020,sim,train/Black Soil/18_jpg.rf.17110c2539ee4e3da32aa6a4c460b24d.jpg,Black Soil,e82714439275fda02a016468ddb580cc3c8e2f58a5c9b41c6ca694aee7372a37,1,overlap,B18,NSIM0020 NSIM0021,B18
+NSIM0021,sim,train/Black Soil/18_jpg.rf.411cf74fdb98981445b26609a05d52f6.jpg,Black Soil,15296815e2f11d41bf64381795f447ca9fbf2c501829dc08ab6dfecbad718529,1,overlap,B18,NSIM0020 NSIM0021,B18
+NSIM0022,sim,train/Black Soil/20_jpg.rf.c2014f2af36bbf415a2210bda3ddc3bd.jpg,Black Soil,928d0dc258c0c20b86c17061f9339a5389fe13cace31cdaa1b40e800d59fb2fe,1,overlap,B20,NSIM0022 NSIM0023,B20
+NSIM0023,sim,train/Black Soil/20_jpg.rf.de38f2d28defcde8a4d7046627569d91.jpg,Black Soil,b035e388709a36b1039cf1ce496add7f8ecc9f459f5aca7ea337ecd23576bb60,1,overlap,B20,NSIM0022 NSIM0023,B20
+NSIM0024,sim,train/Black Soil/21_jpg.rf.23e485baf78db839ca7b9017fc5b2b80.jpg,Black Soil,555036a530127a00e510709f7b70f6cefc4e020d1901d4a76ae442f6f65f5483,1,overlap,B21,NSIM0024 NSIM0025,B21
+NSIM0025,sim,train/Black Soil/21_jpg.rf.cddaf821e99d6749afef802040a4cc48.jpg,Black Soil,510746842341908d4dbd66f2494714229af09b725f507900dd9f37e0f8bcfac2,1,overlap,B21,NSIM0024 NSIM0025,B21
+NSIM0026,sim,train/Black Soil/22_jpg.rf.380761201b59a3ded2fb3ed8fc6acafe.jpg,Black Soil,be01fb063b897038915e938f828a12598fa34c40298d345705d79a2898a7427b,1,overlap,B22,NSIM0026 NSIM0027,B22
+NSIM0027,sim,train/Black Soil/22_jpg.rf.6c2966cb8fcb93dfd085c4bc1e252507.jpg,Black Soil,5e1b19dcb189837531e17b6e6da994c159b6b49c069b426a125f157a22ef6108,1,overlap,B22,NSIM0026 NSIM0027,B22
+NSIM0028,sim,train/Black Soil/23_jpg.rf.6ceea05293c619a3a81b20e1fc3c22c8.jpg,Black Soil,297418930dc307a10279e506d490c078c5252ea8223b7ce3ef5e4e24ba9dfba9,1,overlap,B23,NSIM0028 NSIM0029,B23
+NSIM0029,sim,train/Black Soil/23_jpg.rf.d26de1137423e79b2941a9aa3bd7aa84.jpg,Black Soil,87e1c38446d1863413f438178522725c25aedbf63a1d7890ec969985b30239ab,1,overlap,B23,NSIM0028 NSIM0029,B23
+NSIM0030,sim,train/Black Soil/24_jpg.rf.9246fa16e4192185d40f4a3f3c6ec403.jpg,Black Soil,6cdb9938db196789ae8edf24d1b311bd7568b026b6ce3f8818fb91cccc507dd5,1,overlap,B24,NSIM0030 NSIM0031,B24
+NSIM0031,sim,train/Black Soil/24_jpg.rf.abdbb9efcd97b30afb3beeba3c821a7e.jpg,Black Soil,c05aac28d281741958ee709ff37aebb4ec78500eef8d215c0ea6e326bf0e99cb,1,overlap,B24,NSIM0030 NSIM0031,B24
+NSIM0032,sim,train/Black Soil/25_jpg.rf.8a0da75f8cdd4990babc906032aa5a46.jpg,Black Soil,1eb3067cf603e466595fcbf779296563cf022aadb6a8dfd6ac1904044b18649a,1,overlap,B25,NSIM0032 NSIM0033,B25
+NSIM0033,sim,train/Black Soil/25_jpg.rf.8bca4c64706d227c4afe90a54d32b743.jpg,Black Soil,f9d5f13d2b5cc5ae04e32a204a08debb110d3966fc50d98fab1ae64c2d688b27,1,overlap,B25,NSIM0032 NSIM0033,B25
+NSIM0034,sim,train/Black Soil/28_jpg.rf.38ab66e6f0333d74cb650e8de1411df3.jpg,Black Soil,11f173a2b5ec930b337b71e25b35f8766ed56347eca8bbd9a48b5121f86356e7,1,overlap,B28,NSIM0034 NSIM0035,B28
+NSIM0035,sim,train/Black Soil/28_jpg.rf.fa73c3c0581877fcc09768b06fd6354e.jpg,Black Soil,df3f8e39dbfa5c1ab3aca2e90ec243c54a659e84444801c38442b24767f90d0d,1,overlap,B28,NSIM0034 NSIM0035,B28
+NSIM0036,sim,train/Black Soil/29_jpg.rf.2df72b6f9bd01e076ea543fbb0c05345.jpg,Black Soil,3a3f7da0af6887bbaf015e19f60e7a1c8bb167463f700ec6d24c778242cb91ea,1,overlap,B29,NSIM0036 NSIM0037,B29
+NSIM0037,sim,train/Black Soil/29_jpg.rf.c1183431fe551af89ecdbc1032059159.jpg,Black Soil,c3dc308dfeee1cc3d92cafddc7256b37c9e38d7d1553e2f11222ae401939a51b,1,overlap,B29,NSIM0036 NSIM0037,B29
+NSIM0038,sim,train/Black Soil/2_jpg.rf.2edafa1cec598fa98ed774fee30b7f38.jpg,Black Soil,64b6210d38eea44c85549deb15da0e305434b41a8da647a0cc15bbdea24b270a,1,overlap,B02,NSIM0038 NSIM0039,B02
+NSIM0039,sim,train/Black Soil/2_jpg.rf.94ce7a8eee012b4b6cb2372848554f8a.jpg,Black Soil,056e1f4cc98b77bc62dd4fb698ca4407293c4429dafa1c22c79549d224bd98c9,1,overlap,B02,NSIM0038 NSIM0039,B02
+NSIM0040,sim,train/Black Soil/30_jpg.rf.5170ab37d588ff10bc11c678893393a0.jpg,Black Soil,e8ab3c73c890c3b957250c52f03f6c622f7004140afb3449abf2b5b889f8c962,1,overlap,B30,NJH0064 NJH0065 NJH0192 NJH0323 NSIM0040 NSIM0041,B30 UN052
+NSIM0041,sim,train/Black Soil/30_jpg.rf.6a8052dd4c4c7ca011b611e5a564aa21.jpg,Black Soil,518c21d4e8e71b7f8677729628177815b033933d8f61cae99b8ccceb9ac9e3a4,1,overlap,B30,NJH0064 NJH0065 NJH0192 NJH0323 NSIM0040 NSIM0041,B30 UN052
+NSIM0042,sim,train/Black Soil/35_jpg.rf.49245fa0c82fda4cd292b3efe6f3ef3c.jpg,Black Soil,9c9914a7b6161dd2f85b17205555916ea57ee90aedea0ee0b8ebba8c87c31e0e,1,overlap,B35,NSIM0042 NSIM0043,B35
+NSIM0043,sim,train/Black Soil/35_jpg.rf.b0ba282f5e322ac44a386595d1d70ebf.jpg,Black Soil,5e2b85678bf18bf8771c0cee8514dd76c64330362c709e95729b2269f1906806,1,overlap,B35,NSIM0042 NSIM0043,B35
+NSIM0044,sim,train/Black Soil/37_jpg.rf.df986a0820217e386e98a413af0de730.jpg,Black Soil,ae21c2b7a7f916c0ce28a69e6f14913c602e8f1e2a403a9d917b734caf1deaea,1,overlap,B37,NSIM0044 NSIM0045,B37
+NSIM0045,sim,train/Black Soil/37_jpg.rf.eafd3f7b0126fbacd155f28760ca2e69.jpg,Black Soil,7fed37e7f85e95a5dfbedf0dcd7b8c6e8105051c6ad981d530a0d0b2575d06b5,1,overlap,B37,NSIM0044 NSIM0045,B37
+NSIM0046,sim,train/Black Soil/38_jpg.rf.196576591c5d3604eb3e990a199a3374.jpg,Black Soil,9dc111b13e108f1e4d89675a5730e755a1d3fd8c40792c83c1b6368fe846e510,1,overlap,B38,NSIM0046 NSIM0047,B38
+NSIM0047,sim,train/Black Soil/38_jpg.rf.db79426ba772a771bf672603461daac5.jpg,Black Soil,86136d4ddaa6f3a3f0b05ddc7825ef4bf8851406d47db009c08442cd9dc926e9,1,overlap,B38,NSIM0046 NSIM0047,B38
+NSIM0048,sim,train/Black Soil/3_jpg.rf.82c4aa8c9754a8e590cc10b010b51e45.jpg,Black Soil,3c1720bdbedbbc8706ecec1b5206ef2495f0e0e1afd3e24e6a08325bec9efe67,1,overlap,B03,NSIM0048 NSIM0049,B03
+NSIM0049,sim,train/Black Soil/3_jpg.rf.c5da7529a2c9a92178585624e8770ff1.jpg,Black Soil,4ef4c8cd2c04b7f908dd008172c4e371d5b7ad9d9112683dd80805b180129502,1,overlap,B03,NSIM0048 NSIM0049,B03
+NSIM0050,sim,train/Black Soil/40_jpg.rf.353bdbec9e09d978b833356251366617.jpg,Black Soil,5920589c6d7c156c56cd2e9009d8267358e2988975f4f0d3788438cb3fb2641d,1,overlap,B40,NSIM0050 NSIM0051,B40
+NSIM0051,sim,train/Black Soil/40_jpg.rf.9c518ca308e49d4b8fa7c3f406d92704.jpg,Black Soil,0450a8fa262a755365c9f530988f28fb7b870eff2dc40d27baacf72b627a8071,1,overlap,B40,NSIM0050 NSIM0051,B40
+NSIM0052,sim,train/Black Soil/5_jpg.rf.7ffa90dfc9be070bbf01d4931ba3358e.jpg,Black Soil,101e9b40cf03d68fdf3127b2fafaf52592eedaca5abca9aae9ebd5d41bb94a1b,1,overlap,B05,NSIM0052 NSIM0053,B05
+NSIM0053,sim,train/Black Soil/5_jpg.rf.d8e3d74493adf6d547e878c063886beb.jpg,Black Soil,18fdb7eafd4646db861b9d731428f14474606999b1894b135fc7f9ad13f2ed8a,1,overlap,B05,NSIM0052 NSIM0053,B05
+NSIM0054,sim,train/Black Soil/6_jpg.rf.cc1061f1b409635f274f9adfab2f4aa2.jpg,Black Soil,3b121c20ab04d0d1077bfebce42f1629c0a8581079b33472e5c0d7e36a0eed51,1,overlap,B06,NSIM0054 NSIM0055,B06
+NSIM0055,sim,train/Black Soil/6_jpg.rf.d0aeed81dc72eb8a446b8a072af85f21.jpg,Black Soil,7aa1e9bc85a3331f5f2c3e1b5260eec1bfc0624231ae515bf7ce2ef9c04b0d91,1,overlap,B06,NSIM0054 NSIM0055,B06
+NSIM0056,sim,train/Black Soil/9_jpg.rf.9ccfb33d1036079bb7c5a17c6c507efe.jpg,Black Soil,ec3df3617af26c1e016ab45b6213e0a7f7fca8a36f8dd8c290e37c21f78947f3,1,overlap,B09,NSIM0056 NSIM0057,B09
+NSIM0057,sim,train/Black Soil/9_jpg.rf.d2fa759e54a633a310ef3d1d47e64a54.jpg,Black Soil,bc6ec75f4b6a06ea60195193e72bc6cbc1a1b85d0aaf32d20d1e8ead3ebc0e05,1,overlap,B09,NSIM0056 NSIM0057,B09
+NSIM0058,sim,train/Laterite Soil/11_jpg.rf.7b06c9fb8127a24d665c28eeb691371a.jpg,Laterite Soil,825a321d4433962b22b0869c649aea4080217bfb0fe5cbf9822c8bb68a745567,1,overlap,L11,NSIM0058 NSIM0059,L11
+NSIM0059,sim,train/Laterite Soil/11_jpg.rf.93bf732b0edd5b03da43e7c1fb1e8bd7.jpg,Laterite Soil,dee3a76820fd3f7d6023a7476db99581bd3c905db755c12f22da36525df143aa,1,overlap,L11,NSIM0058 NSIM0059,L11
+NSIM0060,sim,train/Laterite Soil/12_jpg.rf.cb7269202e1317ad47dbf794436bdc09.jpg,Laterite Soil,995ecc2c37d988698a6d38c9c019e508da9024cffb53ea73d9a149604eb748d2,1,overlap,L12,NSIM0060 NSIM0061,L12
+NSIM0061,sim,train/Laterite Soil/12_jpg.rf.ed42fe66664be2ef842a127e034ace2d.jpg,Laterite Soil,2bbdb668f481a781e36694eecab96fd7aad7e520269655576b71ababead497df,1,overlap,L12,NSIM0060 NSIM0061,L12
+NSIM0062,sim,train/Laterite Soil/13_jpg.rf.60553f86099977b60cc7aa148b047f99.jpg,Laterite Soil,bfa47f1de16a2f4a8f6c93f903c4cc7735aca01c697a67dbd0a53ad7e73f5bc1,1,overlap,L13,NSIM0062 NSIM0063,L13
+NSIM0063,sim,train/Laterite Soil/13_jpg.rf.e2b0156c1c4664a5b8ccc064f36a0840.jpg,Laterite Soil,8762db385bba6707fc334898ca4315ef62a54d22808cfd84257218a919a61536,1,overlap,L13,NSIM0062 NSIM0063,L13
+NSIM0064,sim,train/Laterite Soil/15_jpg.rf.1f12a3a37d2aa55d670490aa37a806ed.jpg,Laterite Soil,d8fa739e39689f26b1a990ba25fc76501d9aadb40d311d5988e9b88e129e459a,1,overlap,L15,NSIM0064 NSIM0065,L15
+NSIM0065,sim,train/Laterite Soil/15_jpg.rf.f05adf2d8d38cd83884b856745a1f640.jpg,Laterite Soil,25aa38c485c9d8b77d209c5a283795e2e99f2e33aaa94f281a5809d7598ae18e,1,overlap,L15,NSIM0064 NSIM0065,L15
+NSIM0066,sim,train/Laterite Soil/16_jpg.rf.be14744b377b7f273c1dea448dadef18.jpg,Laterite Soil,77ab93c8a67c97b66f849aa498b442de183878aa56731d826fd1aa93972236e7,1,overlap,L16,NSIM0066 NSIM0067,L16
+NSIM0067,sim,train/Laterite Soil/16_jpg.rf.e16de41d4c501468a4bbf83be2b32561.jpg,Laterite Soil,37932e2a897cfce98d349ed0506fb40eea6f0556d1d9a64a3ac8ea555fcb26ca,1,overlap,L16,NSIM0066 NSIM0067,L16
+NSIM0068,sim,train/Laterite Soil/19_jpg.rf.49e0a1b87d144bbf7d64362e9bd77f77.jpg,Laterite Soil,5e6409fd1b43fb71fd05e97f820474f19d71ea1133d5f5b040c19dd909f00e0b,1,overlap,L19,NSIM0068 NSIM0069,L19
+NSIM0069,sim,train/Laterite Soil/19_jpg.rf.95dee9d7887cbbedf28490fa8a7314de.jpg,Laterite Soil,37b0f0850d08d1c0f93f6e8a7088522bcf145e3a75dc160dae9a0794e66e0741,1,overlap,L19,NSIM0068 NSIM0069,L19
+NSIM0070,sim,train/Laterite Soil/1_jpg.rf.9eda99b8b6f767b02a8d5516f614e385.jpg,Laterite Soil,acaca450f76a0fae9d0a00e51876761a36a9a9c9465989c4e4b2aa128d400ad3,1,overlap,L01,NSIM0070 NSIM0071 NSIM0076 NSIM0077,L01
+NSIM0071,sim,train/Laterite Soil/1_jpg.rf.c06cfae32e2809f8c6c685814be2c14b.jpg,Laterite Soil,1753b18968ca7e95db1445d17313c9e17fa49088bddf6a82bdefea76def8a51e,1,overlap,L01,NSIM0070 NSIM0071 NSIM0076 NSIM0077,L01
+NSIM0072,sim,train/Laterite Soil/21_jpg.rf.18b5b19dc55d5ed9994bc62e65464890.jpg,Laterite Soil,5df52423cca12dd1ac8e4dd64ba2acbe88ccc344f542cf1fbc9ec2d788cdf8f5,1,overlap,L21,NLS0136 NLS0182 NSIM0072 NSIM0073,L21 EL008
+NSIM0073,sim,train/Laterite Soil/21_jpg.rf.ee43f1f1aa0051df708710bf016e7b16.jpg,Laterite Soil,2a8e96da7e446d3bf9655cca274487ae6134085a421f1ab5277b727064fd9190,1,overlap,L21,NLS0136 NLS0182 NSIM0072 NSIM0073,L21 EL008
+NSIM0074,sim,train/Laterite Soil/22_jpg.rf.0b34ba443cb8afcc02232c797b3d7522.jpg,Laterite Soil,441e049593828d2dcf7873101e55e60c861e33de11b2d0a816100232457c7711,1,overlap,L22,NSIM0074 NSIM0075,L22
+NSIM0075,sim,train/Laterite Soil/22_jpg.rf.26f2a909c82840ba32a7b3bcf2685a3c.jpg,Laterite Soil,3c6a88442db7d048e8d4f672b9fd9007fe9ef87e1338eb48664747367c767843,1,overlap,L22,NSIM0074 NSIM0075,L22
+NSIM0076,sim,train/Laterite Soil/24_jpg.rf.755a7f3d31af8788a36ef94e7a0948bc.jpg,Laterite Soil,8824863f04efac15e7980fb2ae2d2c8484a388e53789a44e3d3fdce7f532a003,1,overlap,L01,NSIM0070 NSIM0071 NSIM0076 NSIM0077,L01
+NSIM0077,sim,train/Laterite Soil/24_jpg.rf.dcbf03ae48d13d5252d86131655d369f.jpg,Laterite Soil,864ee96cd78300c80ab067f00c0ef3793051c373b15819687023f6015b03b872,1,overlap,L01,NSIM0070 NSIM0071 NSIM0076 NSIM0077,L01
+NSIM0078,sim,train/Laterite Soil/25_jpg.rf.5ba9369089183f44db43a89f1428e768.jpg,Laterite Soil,1af2ef965bde132675416ab07dad2c7c52572620a0c3facfc7dc39f5e2ab3497,1,overlap,L25,NSIM0078 NSIM0079,L25
+NSIM0079,sim,train/Laterite Soil/25_jpg.rf.afe8104d5447800cfc7002bbae247684.jpg,Laterite Soil,e6c87d4f5a6a481f769ee02519cc23063be68ae1823f2831d67a627c19bc1b99,1,overlap,L25,NSIM0078 NSIM0079,L25
+NSIM0080,sim,train/Laterite Soil/26_jpg.rf.dca40abd24e01121c783186dfe711113.jpg,Laterite Soil,df1d9efdc5037a9b103cf97a057eccafee74263627c7b7e2f4e345bc54e44947,1,overlap,L26,NSIM0080 NSIM0081,L26
+NSIM0081,sim,train/Laterite Soil/26_jpg.rf.fd42869ec2819f8aef0bdae5266bd95d.jpg,Laterite Soil,6409d09d2db61f2adb5149dcea733ee590a72e58036f991c80d481a6caa4d053,1,overlap,L26,NSIM0080 NSIM0081,L26
+NSIM0082,sim,train/Laterite Soil/27_jpg.rf.088c584a26feef5f89f977253e104c50.jpg,Laterite Soil,672ba1bbc72e138cc5029eb05c5984a0450f97bf5de428c2df2a4047f846e66b,1,overlap,L27,NSIM0082 NSIM0083,L27
+NSIM0083,sim,train/Laterite Soil/27_jpg.rf.a70b438b90dc2099c7199253cece5130.jpg,Laterite Soil,8c71eba757bc7c51b6b1dc804f0f5575169af7905a3730cddb57bcd8bfbf60cf,1,overlap,L27,NSIM0082 NSIM0083,L27
+NSIM0084,sim,train/Laterite Soil/29_jpg.rf.70d07937d6311a7f4f8b405218c79d99.jpg,Laterite Soil,6bb360ea5a48510676370b65e78c3092247872cc2684e3f71f64c877f12be925,1,overlap,L29,NSIM0084 NSIM0085,L29
+NSIM0085,sim,train/Laterite Soil/29_jpg.rf.ec3d5ee7f2c489c5ec36bd5a9de06b45.jpg,Laterite Soil,e2221edfabef9cdf64d7ee1029b75e1c3d4cddc3c0755e5f7937171e45cc75ee,1,overlap,L29,NSIM0084 NSIM0085,L29
+NSIM0086,sim,train/Laterite Soil/2_jpg.rf.517bb9dc64dd8be548ff37fc0e2cbcb2.jpg,Laterite Soil,168ae57b397ff762ebf781d37b19a1c1915d96b43052dbdff7809898f87d8e1e,1,overlap,L02,NSIM0086 NSIM0087 NSIM0096 NSIM0097,L02
+NSIM0087,sim,train/Laterite Soil/2_jpg.rf.77307aa40a3bef7d530e8cd6d2d36a98.jpg,Laterite Soil,f1164e1d773da4b018295e8d6ebd71c20bab0bdb7ec02c383df3c1e695113e8c,1,overlap,L02,NSIM0086 NSIM0087 NSIM0096 NSIM0097,L02
+NSIM0088,sim,train/Laterite Soil/30_jpg.rf.432bc87a63b12d5fafe9d547b0a1a1be.jpg,Laterite Soil,e6480a3288f1ca516041104a293aea9deac8e5ada0f6441194f4532d6dedd1b1,1,overlap,L30,NSIM0088 NSIM0089,L30
+NSIM0089,sim,train/Laterite Soil/30_jpg.rf.5a8e39e714fad02ac7a6573540b311ec.jpg,Laterite Soil,0a26749ee540489a31d885cca2af35e121be6d388cc4bbf78b83d9a1e6ca5bb7,1,overlap,L30,NSIM0088 NSIM0089,L30
+NSIM0090,sim,train/Laterite Soil/3_jpg.rf.724d69b203a5670427d6721a560cf426.jpg,Laterite Soil,79d35adaa38882234dfb4c3c593cd9a9b37a569d76c1016532713c214f222e2d,1,overlap,L03,NSIM0090 NSIM0091,L03 UR021
+NSIM0091,sim,train/Laterite Soil/3_jpg.rf.e71bca086d9ee690c91dcd0f46a5f7f5.jpg,Laterite Soil,7500b64759a8c5a3422389242171f96605de6d83ed402b6b712f3b42336e46b1,1,overlap,L03,NSIM0090 NSIM0091,L03 UR021
+NSIM0092,sim,train/Laterite Soil/4_jpg.rf.29dac1fe9d903c9fe0c584bd24974e1d.jpg,Laterite Soil,3510a1e3abcb3ded1a4136737ed2c399407d1536da05cb5a0fc3dbe905047225,1,overlap,L04,NSIM0092 NSIM0093,L04
+NSIM0093,sim,train/Laterite Soil/4_jpg.rf.b3635e6749d1667ffc4665e59f0be2b4.jpg,Laterite Soil,1322d8180e26c0257f5f2368eeaaea0c754bf91e477337805761e89b6d59de1a,1,overlap,L04,NSIM0092 NSIM0093,L04
+NSIM0094,sim,train/Laterite Soil/5_jpg.rf.7fb364273ae43f99c0a3e357e8953eb1.jpg,Laterite Soil,db7c353a405740f91e9e26bd137c5ab3940b98f1a2f62d0fcb5b2647f8408287,1,overlap,L05,NSIM0094 NSIM0095,L05
+NSIM0095,sim,train/Laterite Soil/5_jpg.rf.c4e550a75d84edfd5309fbc00b075b96.jpg,Laterite Soil,dd0df8140a7ec65c8111543801237cd42e85e5effd1c2e8295431584ee41096f,1,overlap,L05,NSIM0094 NSIM0095,L05
+NSIM0096,sim,train/Laterite Soil/6_jpg.rf.630d71280f5469e0ffeed6deeccc0714.jpg,Laterite Soil,1e096c2ee83ad7ad92255b5d58c0e99024156af81ec3386b5e6aa0f63ccf5e96,1,overlap,L02,NSIM0086 NSIM0087 NSIM0096 NSIM0097,L02
+NSIM0097,sim,train/Laterite Soil/6_jpg.rf.65186d13d9f2fbd018383cb6040be28e.jpg,Laterite Soil,235af86bb7fade02a62d20c258b35ac1260bce005ed2d49c45ff65bc2b1b5e04,1,overlap,L02,NSIM0086 NSIM0087 NSIM0096 NSIM0097,L02
+NSIM0098,sim,train/Laterite Soil/7_jpg.rf.05705908e41607aa0fb63c80a31d8020.jpg,Laterite Soil,60efa257aeee61183b34c771d5da078ae54913335703b7e1d530af4d2603569f,1,overlap,L07,NSIM0098 NSIM0099,L07
+NSIM0099,sim,train/Laterite Soil/7_jpg.rf.6636fe966a1b242b8f28f6f547b9c6ff.jpg,Laterite Soil,3d2e37c70f7ff74c37c0d05bed9b545e8452743636cdeccac4914fd122f1f499,1,overlap,L07,NSIM0098 NSIM0099,L07
+NSIM0100,sim,train/Laterite Soil/8_jpg.rf.48ac107cc0bbc2003b0fed6db185b1b5.jpg,Laterite Soil,5dbef98fd72c4fea3b4ec2e7be42257b7cc69eb08f3da4d48650831e3733f896,1,overlap,L10,NSIM0007 NSIM0100 NSIM0101,L10
+NSIM0101,sim,train/Laterite Soil/8_jpg.rf.91abc1117d563f024fc8b932408ad773.jpg,Laterite Soil,fee94257ba40783901373a7d9c74e12f43e32c0b1611f927b4d413e3e9402685,1,overlap,L10,NSIM0007 NSIM0100 NSIM0101,L10
+NSIM0102,sim,train/Laterite Soil/9_jpg.rf.01c5ad1abe8c11e131e963ff51597b44.jpg,Laterite Soil,b6840dc3e3f6347810248f4479031a9d354fbfd657ed5dee6bf15d58ed699696,1,overlap,L09,NSIM0102 NSIM0103,L09
+NSIM0103,sim,train/Laterite Soil/9_jpg.rf.135923a4128730841f37f3b1ddde6d91.jpg,Laterite Soil,b30283854bd8aacee33fdd946f56e6fa2272322fcd74c9f3632f621a18961f1c,1,overlap,L09,NSIM0102 NSIM0103,L09
+NSIM0104,sim,valid/Black Soil/11_jpg.rf.0265d36683cbfff0af5ac768c8a65b38.jpg,Black Soil,db25216c53978114c5819899cbed0f44d58222f816ffd696e739624000973eb8,1,overlap,B11,NSIM0104,B11
+NSIM0105,sim,valid/Black Soil/19_jpg.rf.2b2fbb5e18f771580b159523ad85be53.jpg,Black Soil,22f602b37a4b7fd93753792512b62069b0e7fdb514c68ec512e7fd1fbe571cc1,1,overlap,B19,NSIM0105,B19
+NSIM0106,sim,valid/Black Soil/32_jpg.rf.271b5e7e9c897e46dc76f85c0f0380f4.jpg,Black Soil,445eee6330c29e18e0942b29dd88a56bbfbd33b60ce05eb12ea1d2c77599c450,1,overlap,B32,NSIM0106,B32
+NSIM0107,sim,valid/Black Soil/36_jpg.rf.a5d7eb0b033523bc499a12f6523074e3.jpg,Black Soil,c2aa360de5cdaabeb6bdd209832f41cd1a491d415c49e3e6455f19a61afea814,1,overlap,B36,NSIM0107,B36
+NSIM0108,sim,valid/Black Soil/39_jpg.rf.ff696464ca5b3116c2cdd28b2f29c5ec.jpg,Black Soil,65e05b0a7972fed88b66ce845e6e2f5d02c7bd222462086688113977e1ee8cbf,1,overlap,B39,NSIM0108,B39
+NSIM0109,sim,valid/Black Soil/4_jpg.rf.9a590779b89208fa5f8f1fe3ca5e5c3f.jpg,Black Soil,88bd8e5b738be7a2939b8492197fa94ecace5f8da4a790bb7f77c8fc1807241c,1,overlap,B04,NSIM0109,B04 UF115
+NSIM0110,sim,valid/Black Soil/7_jpg.rf.b31d6226a453c0e535c275888897258f.jpg,Black Soil,95994a705bd2d36b9720a3463aa6e75221dddd4d108bd850a73e5c30402fbbb2,1,overlap,B07,NSIM0110,B07
+NSIM0111,sim,valid/Laterite Soil/17_jpg.rf.73802b1e149d47ad2528f3fe79d6a92c.jpg,Laterite Soil,de31fdec88f7bf1b3d715afeb7fb5986300dc4541921703a0029396b0f8fd570,1,overlap,L17,NSIM0111,L17 UR008
+NSIM0112,sim,valid/Laterite Soil/18_jpg.rf.3d0f0de30c7b9d12294646130f6b7bc4.jpg,Laterite Soil,3e82102fd3948bcce69d140305449c5676068d1d1a29afe0f60891c3518e3559,1,overlap,L18,NSIM0112,L18 UR009
+NSIM0113,sim,valid/Laterite Soil/23_jpg.rf.cc9bce5acf63c3bac8c9c8c2a9809426.jpg,Laterite Soil,65913e6d172268a7c8a81fc1cbb9d1e0defe30271a1f9e3ce59bf03527646de8,1,overlap,L23,NSIM0113,L23 EL230 UR014

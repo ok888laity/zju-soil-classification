@@ -1,0 +1,9 @@
+a,b,reason
+EB100,EB113,matched_mirrored_crop
+EL134,EL238,same_scene_landscape
+EL082,EL125,possible_same_hills
+EL082,EL134,possible_same_hills
+EL034,EL060,possible_same_bank
+L19,EL111,possible_shared_scene
+L15,EL066,possible_shared_scene
+Y09,EY004,possible_shared_scene

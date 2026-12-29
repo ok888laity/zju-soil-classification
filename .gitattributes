@@ -1,0 +1,10 @@
+# Keep the proof manifests byte-identical across checkouts.
+protocol/** -text
+reference/protocol/** -text
+*.csv -text
+*.py text eol=lf
+*.command text eol=lf
+*.npz binary
+*.png binary
+*.pdf binary
+*.docx binary
