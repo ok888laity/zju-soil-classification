@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>土壤图像五分类 · 逐图核验</title>
+<style>
+:root{--ink:#152f31;--sub:#516766;--brand:#08675e;--line:#d7dfdb;--rust:#ab4025;--paper:#fff;--soft:#f1f5f1}
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1210px;padding:28px 28px 55px;margin:auto}
+header,.split,.actions,.flex,.pills{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.16em;font-weight:700;color:var(--brand)}
+header{padding-bottom:18px;border-bottom:1px solid #becfc6}h1,h2,h3,p,figure{margin:0}h1{font:700 clamp(26px,3vw,36px)/1.4 "Songti SC",SimSun,serif;margin:8px 0 4px}h2{font-size:18px;letter-spacing:.015em}h3{font-size:15px}small,.small,footer,.tip{font-size:13px;color:var(--sub)}.tip{line-height:1.75}.tiny{color:#5b6c69;font-size:12px}
+select,button,input{font:inherit;color:inherit;min-height:36px;border:1px solid #c6d3cd;background:white;border-radius:6px;padding:6px 12px;max-width:100%}
+select,button{cursor:pointer}button:hover{background:#e6f1ea;border-color:#8eafa2}button:disabled{cursor:default;opacity:.42}button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #eeaa4d;outline-offset:2px}
+#dataset{background:var(--brand);color:white;font-weight:600;font-size:16px;min-width:220px;height:43px}
+#picker{display:grid;gap:4px}.overview{display:grid;grid-template-columns:repeat(4,1fr);margin:22px 0 8px;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.metric{padding:18px 22px;position:relative}.metric+.metric{border-left:1px solid var(--line)}
+.metric strong{display:block;font:650 clamp(24px,3vw,36px)/1.32 ui-sans-serif,-apple-system,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.metric:first-of-type{background:#123f3e;color:white}.metric:first-of-type small{color:#d3e7e3}.metric:nth-child(3) strong{color:var(--brand)}.metric:nth-child(4) strong{color:var(--rust)}
+#context{min-height:26px;margin:9px 1px 14px}.content{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,1fr);align-items:start;gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:21px;min-width:0}.stack{display:grid;gap:16px;min-width:0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button,.nav button{font-size:13px;min-height:32px;padding:4px 10px}
+.current,button.current:hover{background:var(--brand);color:white;border-color:var(--brand)}.filters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-top:15px}.filters>*{min-width:0;width:100%;font-size:14px;padding:5px 7px}
+.full{width:100%}#records{margin-top:10px;max-height:430px;overflow:auto;overscroll-behavior:contain;scrollbar-color:#b1c3b8 white}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:center;font-size:14px}
+th{font-weight:500;color:var(--sub);background:var(--soft);padding:7px 1px;font-size:12px}
+td{padding:8px 2px;border-bottom:1px solid #eef1ef}thead th{position:sticky;top:0;z-index:1}
+tr.chosen td{background:#e1f2eb}tr.chosen td:first-child{box-shadow:inset 3px 0 var(--brand)}
+#records tr[data-row-id]:hover td{background:#ecf5ef;cursor:pointer}
+.id{border:none;padding:0;min-height:23px;font-size:13px;font-weight:650;letter-spacing:.02em;background:none;text-decoration:underline;text-underline-offset:3px}
+.wrong{color:var(--rust);font-weight:650}.right{color:var(--brand);font-weight:650}
+.summary{display:flex;justify-content:space-between;margin:11px 0 2px;align-items:center}.clear{border:none;color:var(--brand);padding:0;min-height:20px;font-size:13px}
+#details{margin-top:14px}.detail-row{background:#f4f6f3;padding:11px 15px;border-radius:7px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:9px}#sid{font-size:24px;letter-spacing:.015em}.nav{display:flex;gap:6px}
+.bar{display:grid;grid-template-columns:66px 1fr 58px;align-items:center;height:29px;font-size:14px;gap:8px}.bar b{text-align:right;font-weight:500}.bar .axis{height:15px;border-radius:2px;background:linear-gradient(90deg,transparent 49.8%,#849691 49.8% 50.2%,transparent 50.2%),#f0f3f0;position:relative}
+.fill{display:block;position:absolute;top:3px;height:9px;border-radius:2px}.bar.win{font-weight:650}.bar.win b{font-weight:700}
+#where{margin-top:7px}.rule{border-top:1px solid var(--line);margin:16px 0 11px}.mini-title{font-weight:600;margin:14px 0 6px}
+#variants{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}#variants button{padding:4px 0;min-height:29px;font-size:12px;white-space:nowrap;border:1px solid transparent;background:#e7f3ed;color:#145b53}
+#variants button.bad{background:#fbe5dd;color:#98371b}#variants button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+#variants button:hover{border-color:var(--brand)}.legend{display:flex;align-items:center;flex-wrap:wrap;gap:11px;font-size:12px;margin-top:10px;color:var(--sub)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:4px}#map{width:100%;display:block;margin:7px 0 5px;min-height:165px;max-height:265px}
+#map circle[data-id]{cursor:pointer;transition:stroke-width .12s}#map circle[data-id]:hover{stroke:#101b1a;stroke-width:2}
+[hidden]{display:none!important}#matrix{margin:12px 0 9px}#matrix td{padding:0;border:1px solid white}#matrix button{width:100%;border:0;border-radius:2px;background:none;font-size:14px;min-height:34px;padding:0}
+#matrix button:hover:not(:disabled){outline:2px solid var(--brand);outline-offset:-2px}#matrix .hot{color:var(--rust);font-weight:650}.dim{opacity:.36}
+#empty{padding:25px 0;color:var(--sub);font-size:14px}footer{margin-top:20px;padding-top:14px;border-top:1px solid #c4d0c8;line-height:1.8}
+@media(max-width:920px){main{padding:20px}.content{grid-template-columns:1fr}.stack{display:contents}.card{padding:18px}#left{order:1}#inspect{order:2}#confusion{order:3}#projection{order:4}#records{max-height:240px}.metric{padding:14px}#variants{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:560px){main{padding:14px 12px 35px}.overview{grid-template-columns:1fr 1fr;margin-top:14px}.metric{padding:13px}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid var(--line)}#picker,#dataset{width:100%}h2{font-size:17px}.card{padding:15px 12px}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}#records{max-height:202px}table{font-size:13px}.id{font-size:12px}.content{gap:12px}.bar{grid-template-columns:55px 1fr 54px;gap:6px}.tabs button{padding:4px 8px}#variants{grid-template-columns:repeat(4,1fr)}.detail-row{font-size:14px}.tip{font-size:12px}#sid{font-size:20px}.summary span,#reset{font-size:12px}.legend{gap:8px}header{gap:9px;padding-bottom:12px}.metric small{font-size:12px}}
+</style></head>
+<body><main>
+<header><div><div class="brand"><svg width="32" height="23" viewBox="0 0 32 23" aria-hidden="true"><path d="M0 0H32V8C18 1 14 12 0 6Z" fill="#236a59"/><path d="M0 9C14 15 18 4 32 11V15C21 12 12 21 0 15Z" fill="#c47e45"/><path d="M0 18C12 23 21 14 32 18V23H0Z" fill="#583f35"/></svg>ZJU · SOIL CLASSIFICATION</div>
+<h1>土壤图像五分类</h1><p class="small">逐组核对分类结果，比较两版模型与拍摄条件的影响。</p></div>
+<label id="picker"><span class="tiny">选择测试条件或图库</span><select id="dataset"></select></label></header>
+<section class="overview" aria-live="polite">
+<div class="metric"><small>优化版 V3 准确率</small><strong id="acc"></strong><small id="right"></small></div>
+<div class="metric"><small>原方案 V2 准确率</small><strong id="prev"></strong><small id="oldright"></small></div>
+<div class="metric"><small>V3 改对</small><strong id="fixed"></strong><small>同一组图由错变对</small></div>
+<div class="metric"><small>V3 新增误判</small><strong id="lost"></strong><small>同一组图由对变错</small></div>
+</section>
+<p class="tip" id="context"></p>
+<div class="content">
+<div class="stack">
+<section class="card" id="left">
+<div class="split"><h2>逐组预测</h2><div class="tabs" id="modes"><button data-m="all" class="current">全部</button><button data-m="bad">误判</button><button data-m="fix">改对</button><button data-m="lost">新增误判</button></div></div>
+<div class="filters"><select id="truth" aria-label="图库标签"></select><select id="guess" aria-label="预测类别"></select><input id="query" aria-label="搜索图组编号" placeholder="搜索编号，如 C20" autocomplete="off"></div>
+<div class="summary"><span class="small" id="count"></span><button id="reset" class="clear">清除筛选</button></div>
+<div id="records">
+<table aria-label="逐图结果"><thead><tr><th>编号</th><th>标签</th><th>V2</th><th>V3</th><th>分差</th></tr></thead><tbody id="list"></tbody></table>
+<p hidden id="empty">没有符合筛选条件的图组。</p></div>
+</section>
+<section class="card" id="confusion">
+<div class="split"><h2>V3 混淆矩阵</h2><small>行是标签，列是预测</small></div>
+<table id="matrix" aria-label="混淆矩阵"></table>
+<p class="tip">选择非零格可筛出相应图组。顶部指标与矩阵始终按当前测试集全部图组计算。</p>
+</section>
+</div>
+<div class="stack">
+<section class="card" id="inspect"><div class="split"><h2 id="sid">样本</h2><div class="nav"><button id="back">上一组</button><button id="next">下一组</button></div></div>
+<div id="details"><div id="choice" class="detail-row"></div>
+<div class="flex"><h3>五类输出分数</h3><small id="gap"></small></div>
+<div id="bars"></div><p class="tiny">中线为 0，范围为 −1.7 至 +1.7。最高分决定预测，分数未校准为概率。</p>
+<div class="rule"></div><p class="tip" id="where"></p>
+<div id="related"><div class="split"><div class="mini-title">同一图组在各条件下的表现</div></div><div id="variants"></div>
+<p class="tiny" style="margin-top:8px">✓ 判对　× 误判　选择条件可查看同一图组在该条件下的五项输出。</p></div>
+</div></section>
+<section class="card" id="projection"><div class="split"><h2>原图五维分数的 t-SNE</h2><div class="tabs" id="perp"><button data-k="0">困惑度 10</button><button data-k="2" class="current">困惑度 30</button></div></div>
+<div id="labels" class="legend"></div><svg id="map" viewBox="0 0 465 238" aria-label="折外分数投影"></svg>
+<p class="tip">颜色表示图库标签，黑圈标出原图误判，外环跟随当前选择。可点选任意点。两种投影只用于观察局部关系。</p></section>
+</div></div>
+<footer>实验采用 156 个原始文件，按同源关系保留 149 个计分组。配对变换与重复划分共享原图。来源标签仅表示文件目录中的类别，无法代替理化鉴定。<br>本页可离线使用，数据来自逐图预测、换划分结果和 t-SNE 坐标。分差按未舍入数值计算，显示时保留三位小数。</footer>
+</main>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const {soils:S, names:N,rows:R,projection:P}=JSON.parse(document.getElementById('payload').textContent);
+const $=id=>document.getElementById(id),txt=(id,v)=>$(id).textContent=v;
+const keys=Object.keys(N),courses=keys.slice(0,19),colors=['#2b4050','#2780bb','#c15028','#288263','#dda427'];
+const short=['原图','灰度','暗光','强光','偏暖','偏冷','模糊','旋转','JPEG','幂 0.75','幂 1.35','暗暖','亮冷','阴影','偏绿','雾化','缩图','裁剪','冷暗'];
+const option=(key,s)=>new Option(s,key);
+function group(label,k){
+  const g=document.createElement("optgroup");g.label=label;
+  for(const x of k){g.append(option(x,N[x]))}
+  $('dataset').append(g);
+}
+group("课程图及原有变化",keys.slice(0,13));group("新增拍摄变化",keys.slice(13,19));group("外部来源",keys.slice(19));
+group("新增图库的画面分层",[]);
+['近景','场景','图文'].forEach(x=>$('dataset').lastChild.append(option(x,'新增图库 · '+x)));
+for(const id of ['truth','guess']){$(id).append(option('',id==='truth'?'全部标签':'全部预测'));S.forEach((s,i)=>$(id).append(option(i,s)))}
+$('labels').innerHTML=S.map((s,i)=>'<span><i class="dot" style="background:'+colors[i]+'"></i>'+s+'</span>').join('');
+let setName='original', pool=[], filtered=[], mode='all', picked='C20', k=2;
+const isCourse=()=>courses.includes(setName);
+const ok=a=>a[1]===a[2], prev=a=>a[1]===a[3];
+const status={all:a=>true,bad:a=>!ok(a),fix:a=>ok(a)&&!prev(a),lost:a=>!ok(a)&&prev(a)};
+function clear(){mode='all';for(const id of ['guess','truth','query'])$(id).value=''}
+function className(test){return test?'right':'wrong'}
+function summary(){
+  const n=pool.length,good=pool.filter(ok).length,old=pool.filter(prev).length;
+  txt('acc',(good*100/n).toFixed(2)+'%');txt('right',good+' / '+n+' 组判对');
+  txt('prev',(old*100/n).toFixed(2)+'%');txt('oldright',old+' / '+n+' 组判对');
+  txt('fixed',pool.filter(status.fix).length);txt('lost',pool.filter(status.lost).length);
+  const c=isCourse()? (setName==='original'?'主五折按图组留出，每组只计一次。全部原图中，V2 与 V3 错在相同四组。':'变换条件下仍使用同一组原图的留出折模型，变换后的图片不增加独立样本数。'):
+        (['external','fresh','proxy'].includes(setName)?'这些历史来源已用于开发比较，分别只覆盖部分参考标签。预测仍在五类中完成。':
+           '新增图库只含红土和泥炭土两种目录标签，仍在五类中预测。近景、场景和图文按画面主体事先区分。');
+  txt('context',c);
+  let mat = S.map(()=>S.map(()=>0));for(const a of pool)mat[a[1]][a[2]]++;
+  const top=Math.max(...mat.flat());
+  $('matrix').innerHTML='<thead><tr><th>标签 ↓</th>'+S.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+mat.map((row,i)=>'<tr><th>'+S[i]+'</th>'+row.map((v,j)=>{
+     let bg=i===j?'rgba(34,145,121,'+(.05+.4*v/top)+')':'#fde8de';
+     return '<td style="background:'+(v?bg:'#f4f6f4')+'"><button '+(v?'':'disabled ')+'class="'+(i!==j?'hot':'')+'" data-x="'+i+'" data-y="'+j+'" aria-label="'+S[i]+'预测为'+S[j]+'，'+v+'组">'+v+'</button></td>'
+  }).join('')+'</tr>').join('')+'</tbody>';
+}
+
+function showProjection(){
+  $('projection').hidden=!isCourse();
+  if(!isCourse())return;
+  const base=R.original, x=base.map(a=>P[a[0]][k]),y=base.map(a=>P[a[0]][k+1]);
+  const minx=Math.min(...x),miny=Math.min(...y),sx=425/(Math.max(...x)-minx),sy=200/(Math.max(...y)-miny);
+  const cx=i=>20+(x[i]-minx)*sx,cy=i=>218-(y[i]-miny)*sy;
+  const focus=base.findIndex(a=>a[0]===picked);
+  const sel=new Set(filtered.map(a=>a[0]));
+  $('map').innerHTML='<rect width="465" height="238" rx="6" fill="#f5f7f5"/>'+
+     base.map((a,i)=>'<circle data-id="'+a[0]+'" cx="'+cx(i)+'" cy="'+cy(i)+'" r="'+(ok(a)?4.1:5.2)+'" stroke="'+(ok(a)?'white':'#102c2e')+'" stroke-width="'+(ok(a)?0.7:2)+'" fill="'+colors[a[1]]+'" opacity="'+(sel.has(a[0]) ? 0.91 : 0.19)+'"><title>'+a[0]+'　'+S[a[1]]+' → '+S[a[2]]+'</title></circle>').join('')+
+     (focus<0?'':'<circle cx="'+cx(focus)+'" cy="'+cy(focus)+'" r="9.5" stroke="#0d3031" fill="none" pointer-events="none" stroke-width="1.8"/><text x="'+(cx(focus)>391?cx(focus)-13:cx(focus)+13)+'" y="'+(cy(focus)+4)+'" text-anchor="'+(cx(focus)>391?'end':'start')+'" font-size="13" fill="#122f30" stroke="#f5f7f5" stroke-width="3" paint-order="stroke" font-weight="700" pointer-events="none">'+picked+'</text>');
+}
+function inspect(scroll=false){
+  const n=filtered.findIndex(a=>a[0]===picked),a=filtered[n];
+  $('details').hidden=!a;
+  $('back').disabled=n<1;$('next').disabled=n<0||n>=filtered.length-1;
+  for(const tr of document.querySelectorAll('#list tr'))tr.classList.toggle('chosen',tr.dataset.rowId===picked);
+  showProjection();
+  if(!a){txt('sid','暂无匹配图组');return}
+  if(scroll){
+    const el=document.querySelector('#list tr.chosen'), box=$('records');
+    if(el){const diff=el.getBoundingClientRect().top-box.getBoundingClientRect().top;
+    if(diff<35||diff+el.offsetHeight>box.clientHeight){
+      const h=el.offsetHeight, head=box.querySelector('thead').offsetHeight;
+      box.scrollTop=Math.max(0,(el.sectionRowIndex-Math.floor((box.clientHeight-head)/h/2))*h);
+    }}
+  }
+  txt('sid',a[0]+'  ·  '+(isCourse()?'留出折 '+a[4]:a[6]||N[setName]));
+  $('choice').innerHTML='<span>标签　<b>'+S[a[1]]+'</b></span><span>V2　<b class="'+className(prev(a))+'">'+S[a[3]]+'</b></span><span>V3　<b class="'+className(ok(a))+'">'+S[a[2]]+(ok(a)?' ✓':' ×')+'</b></span>';
+  txt('gap','前两名分差 '+a[8].toFixed(3));
+  $('bars').innerHTML=a[5].map((s,i)=>'<div class="bar '+(a[2]===i?'win':'')+'"><span>'+S[i]+'</span><div class="axis"><i class="fill" style="left:'+(50+Math.min(0,s)*50/1.7)+'%;width:'+Math.abs(s)*50/1.7+'%;background:'+(i===a[2]?'#087869':s<0?'#bd7458':'#849d9a')+'"></i></div><b>'+(s>=0?'+':'')+s.toFixed(3)+'</b></div>').join('');
+  let explain=a[7]?'此图走灰度分支。':'增强分类器的组合权重为 '+(a[10]*100).toFixed(1)+'%。';
+  if(a[9])explain+='与训练图库差异较大，已触发提醒。';
+  if(isCourse())explain+='这组原图在新增 50 次划分中判对 '+P[a[0]][4]+' 次。';
+  txt('where',explain);
+  $('related').hidden=!isCourse();
+  if(isCourse())$('variants').innerHTML=courses.map((key,i)=>{
+    const b=R[key].find(z=>z[0]===picked);
+    return '<button class="'+(ok(b)?'':'bad')+'" data-jump="'+key+'" aria-pressed="'+(key === setName)+'" title="'+N[key]+'　'+S[b[2]]+'">'+(ok(b)?'✓ ':'× ')+short[i]+'</button>'
+  }).join('');
+}
+function filter(keep=true){
+  let u=$('truth').value,v=$('guess').value,q=$('query').value.trim().toUpperCase();
+  filtered=pool.filter(a=>status[mode](a)&&(u===''||a[1]===+u)&&(v===''||a[2]===+v)&&a[0].toUpperCase().includes(q));
+  if(!keep||!filtered.some(a=>a[0]===picked))picked=filtered[0]?.[0]||'';
+  for(const b of document.querySelectorAll('#modes button')){
+    b.classList.toggle('current',b.dataset.m===mode);b.setAttribute('aria-pressed',String(b.dataset.m===mode));
+  }
+  txt('count','显示 '+filtered.length+' / '+pool.length+' 组');
+  $('empty').hidden=filtered.length>0;
+  $('list').innerHTML=filtered.map(a=>'<tr data-row-id="'+a[0]+'"><td><button class="id">'+a[0]+'</button></td><td>'+S[a[1]]+'</td><td class="'+(prev(a)?'':'wrong')+'">'+S[a[3]]+'</td><td class="'+className(ok(a))+'">'+S[a[2]]+(ok(a)?' ✓':' ×')+'</td><td>'+a[8].toFixed(3)+'</td></tr>').join('');
+  const box=$('records'), row=$('list').firstElementChild;
+  if(row){
+    const h=row.offsetHeight,head=box.querySelector('thead').offsetHeight;
+    const visible=innerWidth<=560?4:innerWidth<=920?5:10;
+    box.style.maxHeight=(head+h*visible)+'px';
+  }
+  box.scrollTop=0;
+  inspect(true);
+}
+function load(key,focus=''){
+  setName=key;$('dataset').value=key;
+  pool=R[key]||R.unseen.filter(a=>a[6]===key);clear();
+  picked=focus||pool.find(a=>!ok(a))?.[0]||pool[0][0];
+  summary();filter(true)
+}
+$('dataset').onchange=e=>load(e.target.value);
+$('reset').onclick=()=>{clear();filter(false)};
+$('modes').onclick=e=>{const m=e.target.dataset.m;if(m){mode=m;filter(false)}};
+$('truth').onchange=$('guess').onchange=$('query').oninput=()=>filter(false);
+$('matrix').onclick=e=>{const t=e.target;if(!t.dataset.x)return;clear();$('truth').value=t.dataset.x;$('guess').value=t.dataset.y;filter(false)};
+$('list').onclick=e=>{const r=e.target.closest('tr[data-row-id]');if(r){picked=r.dataset.rowId;inspect()}};
+$('back').onclick=()=>{const i=filtered.findIndex(a=>a[0]===picked);if(i>0){picked=filtered[i-1][0];inspect(true)}};
+$('next').onclick=()=>{const i=filtered.findIndex(a=>a[0]===picked);if(i+1<filtered.length){picked=filtered[i+1][0];inspect(true)}};
+$('variants').onclick=e=>{let key = e.target.dataset.jump;if(key)load(key,picked)};
+$('perp').onclick=e=>{if(e.target.dataset.k===undefined)return;k=+e.target.dataset.k;for(const b of $('perp').children)b.classList.toggle('current',+b.dataset.k===k);showProjection()};
+$('map').onclick=e=>{const id=e.target.dataset.id;if(id){clear();picked=id;filter(true)}};
+load("original","C20");
+</script></body></html>

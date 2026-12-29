@@ -4,6 +4,10 @@
 
 [阅读 11 页报告](土壤图像五分类与泛化检验.pdf) · [下载 Word](土壤图像五分类与泛化检验.docx) · [逐图预测](results/predictions.csv) · [误判明细](results/errors.csv) · [数据来源](SOURCES.md)
 
+[按步骤运行实验笔记本](土壤分类复现实验.ipynb) · [查看离线结果页文件](results/index.html)
+
+下载仓库后，用浏览器打开本地的 `results/index.html`。可按类别、误判和拍摄条件筛选图组，点击混淆矩阵或 t-SNE 散点查看每张图的预测。结果页无需联网。
+
 **课程图库五折准确率为 97.32%（145/149），换 50 组新划分后均值为 95.68%。** 换图库后性能下降明显。新增来源只覆盖泥炭土与红土，152 组中判对 49 组。跨来源五类准确率仍没有充分证据支持达到 95%。
 
 ![使用不同训练集规模的学习曲线和五折混淆矩阵](figures/learning.png)
@@ -25,13 +29,15 @@
 
 初始三层 CNN 在同一课程划分上判对 122/149。V3 主要改进灰度识别和速度，原图表现与 V2 持平。六种新变化中全部答对的图组从 117 增到 122。照明、视角与外部来源仍会影响准确率。
 
+主五折的四组误判在重复实验中也很突出。新增 50 次划分里，煤渣土 C20 和泥炭土 P05、P07 每次都分错，黑土 B32 分错 47 次。四组共占全部 322 次错判中的 197 次。建议优先核对这些照片中的背景、混合材料和目录标注。原始标签与计分均保留。[逐次验证记录](results/split_predictions.csv)
+
 原始 156 张照片按同源关系归入 149 组，各组只计一张。所有变体跟随原图进入同一折。训练仅用该折的训练图，每组只接受对应留出模型的打分。完整的 149 组全量模型只用于新照片或外部测试。所有测试始终在五类中选择，文件名、目录、来源和真值均不进入特征。目录标签未经土壤学鉴定。
 
 [实验计划](protocol/plan.md) · [模型与评估约定](protocol/freeze.md) · [新增图库筛选规则](protocol/newprotocol.md) · [分组清单](reference/protocol/manifest.csv) · [697 个外测候选](protocol/audit/groups.csv)
 
 ## 用缓存重训和复核
 
-建议使用 Python 3.12。在仓库根目录执行以下命令，macOS 和 Linux 可直接使用。Windows 在 PowerShell 下用 `.venv\Scripts\Activate.ps1` 激活环境。
+建议使用 Python 3.12。在仓库根目录执行以下命令，macOS 和 Linux 可直接使用。Windows 在 PowerShell 下用 `.\.venv\Scripts\Activate.ps1` 激活环境。
 
 ~~~bash
 python3.12 -m venv .venv
@@ -47,8 +53,12 @@ python code/run.py
 | `python code/run.py --repeat` | 30 组历史划分、50 组新划分、3 种整簇留出及 10 次外折内选参 |
 | `python code/run.py --full` | 包含前项，另算 18 项图像变换和 4 批外部对照，逐行核对分类结果 |
 | `python code/newaudit.py` | 从摘要与匹配记录重建新增图库分组，核对重复、冲突和保留数 |
+| `python -m unittest discover -s tests -v` | 检查留出数据隔离、输入校验、灰度路由、顺序一致性及逐图分数 |
+| `python code/viewer.py --out work/index.html` | 用逐图预测记录重新生成离线结果页 |
 
 GitHub 完整仓库及本地完整复现包支持 `--full`。课程提交压缩包精简了部分特征，可运行默认命令和 `--repeat`。每个复算目录独立，指定 `--out` 时请使用新目录。
+
+如需逐节执行笔记本，可在同一环境内另装 JupyterLab 和 ipykernel，运行 `python -m jupyterlab` 后打开 `土壤分类复现实验.ipynb`。笔记本重训主五折，并从明细表重新统计泛化结果。
 
 ## 预测新照片
 
@@ -93,7 +103,7 @@ python code/report.py --figures work/figures --out work/report.docx
 <details>
 <summary>可选的全部原始数据重编码步骤</summary>
 
-下列命令下载约数 GB 的照片与模型，需要网络和较长的推理时间。第三方图片链接或上游文件如已变动，程序会停止并提示版本校验问题。不同硬件可能产生浮点差异，仓库附带的冻结数值特征用于复核原实验。
+下列命令下载数 GB 的照片与模型，需要网络和较长的推理时间。第三方图片链接或上游文件如已变动，程序会停止并提示版本校验问题。不同硬件可能产生浮点差异，仓库附带的冻结数值特征用于复核原实验。
 
 ~~~bash
 python reference/code/assets.py course images split text external proxy extra
