@@ -1,0 +1,28 @@
+# Original image archives and the encoders are downloaded separately.
+/data/
+/reference/data/
+/work/
+/reference/work/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.raw
+*.zip
+*.part
+
+# Local runtimes, credentials, editor files and temporary exports
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+kaggle.json
+~$*
+*.log
