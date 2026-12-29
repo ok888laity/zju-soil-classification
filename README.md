@@ -1,5 +1,7 @@
 # ZJU 土壤图像五分类与泛化检验
 
+**作者** ldy · **学校** zju
+
 使用 [Soil Types](https://www.kaggle.com/datasets/prasanshasatpathy/soil-types) 完成五分类课程实验。输入一张照片，模型给出黑土、煤渣土、红土、泥炭土和黄土的五个分数。本仓库为个人课程项目。
 
 [阅读 11 页报告](土壤图像五分类与泛化检验.pdf) · [下载 Word](土壤图像五分类与泛化检验.docx) · [逐图预测](results/predictions.csv) · [误判明细](results/errors.csv) · [数据来源](SOURCES.md)
