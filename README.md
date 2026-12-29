@@ -72,6 +72,8 @@ python code/predict.py "photo.jpg" --save work/new.csv
 
 五个分数只表示同一张图内的相对排序，未校准成概率。模型会标出接近灰度或与训练图外观差异较大的照片，提示不影响预测和计分。建议优先使用自然光下清晰、土样占画面大部分的近景。
 
+模型对每张待测图计算最接近的训练图相似度，低于训练图留一近邻相似度的第 5 百分位时提示补拍。新增图库触发提醒的 134 组中判对了 39 组，未触发的 18 组中也只判对 10 组。提醒仅用于检查拍摄条件，不能用来保证预测可靠。[查看相似度提醒的检验结果](results/similarity.csv)
+
 ## 网络学到了什么
 
 V3 冻结 SigLIP 2 B/16 与 DINOv3 ViT-B/16，共用原图、翻转和中心裁剪三个视图。将视觉特征、颜色直方图和文本相似度用于分类。一个支持向量机使用原图，另一个还看四种增益变换。预测时按光照变化迹象与两者的领先分差组合，极低饱和度图片另走灰度分支。具体公式见 [robust.py](code/robust.py)。
@@ -114,6 +116,28 @@ python code/challenge.py --out work/extra
 python code/newdata.py download
 python code/newdata.py encode --out work/extra
 python code/run.py --full --cache work/raw --cache3 work/extra --atol 1e-5
+~~~
+
+</details>
+
+<details>
+<summary>复核历史分组与三层 CNN 对照</summary>
+
+按以下顺序复查三批数据的分组决定。默认读取已归档的证据，不需要下载图片。
+
+~~~bash
+python reference/code/audit.py
+python reference/code/audit_extra.py
+python code/newaudit.py
+~~~
+
+若已准备原始数据和完整依赖，可用以下命令重新计算第一批图片的镜像匹配，重新训练初始三层 CNN，并用其全量模型复算历史外部图和园艺材料图。各阶段输出均在工作目录下。V3 的主流程直接使用固定图组与历史对照表，无需执行这几步。
+
+~~~bash
+python reference/code/assets.py course external proxy
+python reference/code/audit.py --rescan work/mirror --mirror
+python reference/code/v1/train.py
+python reference/code/baseline.py --out work/v1_external
 ~~~
 
 </details>
